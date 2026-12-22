@@ -114,3 +114,13 @@ export function isInPreMarketWindow(date = new Date()) {
   // 08:05 = 485, 08:55 = 535
   return totalMinutes >= 485 && totalMinutes <= 535;
 }
+
+/**
+ * Returns true if NY local time is within regular US trading hours + close settle (09:30 - 16:15 ET).
+ * @param {Date} [date=new Date()]
+ */
+export function isInIntradayWindow(date = new Date()) {
+  const { totalMinutes } = getNYTimeParts(date);
+  // 09:30 = 570, 16:15 = 975
+  return totalMinutes >= 570 && totalMinutes <= 975;
+}

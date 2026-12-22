@@ -23,6 +23,7 @@ import { screenCandidates } from '../src/screener.mjs';
 import { runAdversarialAnalysis } from '../src/analyzer.mjs';
 import { updateScorecard } from '../src/scorecard.mjs';
 import { sendNotifications } from '../src/notifier.mjs';
+import { generateAllTimeframeIndicators } from '../src/indicatorsJob.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -65,8 +66,8 @@ async function main() {
   const poolSymbols = [...new Set([...universe.corePool, ...(watchlistConfig.watchlist || [])])];
   const allSymbols = [...new Set([...macroSymbols, ...sectorSymbols, ...poolSymbols])];
 
-  console.log(`[Radar] 正在拉取 ${allSymbols.length} 个标的的实时/盘前行情与技术指标...`);
-  const snapshotsMap = await fetchQuoteSnapshots(allSymbols, '3mo');
+  console.log(`[Radar] 正在拉取 ${allSymbols.length} 个标的的实时/盘前行情与技术指标（含 6 个月历史用于 EMA52/MACD）...`);
+  const snapshotsMap = await fetchQuoteSnapshots(allSymbols, '6mo');
   console.log(`[Radar] 成功获取 ${snapshotsMap.size} 个标的的数据。`);
 
   const macroSnapshots = universe.macro
@@ -126,11 +127,21 @@ async function main() {
       sma50: c.sma50,
       aboveSma20: c.aboveSma20,
       aboveSma50: c.aboveSma50,
+      macdEma52: c.macdEma52 ? {
+        signal: c.macdEma52.signal,
+        bias: c.macdEma52.bias,
+        ema52: c.macdEma52.ema52,
+        distToEma52Pct: c.macdEma52.distToEma52Pct,
+        dif: c.macdEma52.dif,
+        dea: c.macdEma52.dea,
+        hist: c.macdEma52.hist
+      } : null,
       opportunityScore: c.opportunityScore,
       riskScore: c.riskScore
     }))
   };
 
+  const watchlistSet = new Set((watchlistConfig.watchlist || []).map((s) => s.toUpperCase()));
   const dataDir = path.join(ROOT, 'site', 'data');
   const historyDir = path.join(dataDir, 'history');
   await fs.mkdir(historyDir, { recursive: true });
@@ -142,6 +153,15 @@ async function main() {
 
   await fs.writeFile(historyPath, JSON.stringify(report, null, 2), 'utf-8');
   await fs.writeFile(latestPath, JSON.stringify(report, null, 2), 'utf-8');
+
+  await generateAllTimeframeIndicators({
+    poolSymbols,
+    watchlistSet,
+    snapshots1dMap: snapshotsMap,
+    dataDir,
+    dateStr: ny.dateStr,
+    nyFormatted: ny.formatted
+  });
 
   const historyFiles = (await fs.readdir(historyDir))
     .filter((f) => f.endsWith('.json'))

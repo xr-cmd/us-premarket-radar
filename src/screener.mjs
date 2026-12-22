@@ -105,6 +105,18 @@ export function scoreStock(stock, watchlistSet = new Set()) {
     oppReasons.push('接近52周新高突破区');
   }
 
+  // --- MACD(12,26,9) + EMA 52 Resonance ---
+  if (stock.macdEma52) {
+    const sig = stock.macdEma52.signal;
+    if (sig === '多头共振上行' || sig === '刚金叉启动') {
+      opportunityScore += 8;
+      oppReasons.push(`MACD×EMA52: ${sig}`);
+    } else if (sig === '空头共振下行' || sig === '高位回调预警') {
+      riskScore += 8;
+      riskReasons.push(`MACD×EMA52: ${sig}`);
+    }
+  }
+
   const isWatchlist = watchlistSet.has(stock.symbol);
   if (isWatchlist) {
     opportunityScore += 6;

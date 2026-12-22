@@ -77,6 +77,9 @@
       <button class="tab-btn" data-tab="screener" role="tab" aria-selected="false">
         🔍 量化初筛池 <span class="count-badge" id="count-screener">0</span>
       </button>
+      <button class="tab-btn" data-tab="macd-ema" role="tab" aria-selected="false">
+        📈 MACD × EMA52 趋势研判 <span class="count-badge" id="count-macd">0</span>
+      </button>
     </nav>
 
     <main>
@@ -124,11 +127,79 @@
                 <th>RSI(14)</th>
                 <th>ATR%</th>
                 <th>均线位置</th>
+                <th>MACD×EMA52</th>
                 <th>机会分</th>
                 <th>风险分</th>
               </tr>
             </thead>
             <tbody id="screener-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="tab-macd-ema">
+        <div class="tf-bar">
+          <div class="tf-switcher" id="macd-tf-switcher" role="group" aria-label="选择K线时间周期">
+            <button type="button" class="tf-btn" data-tf="15m">15M</button>
+            <button type="button" class="tf-btn" data-tf="30m">30M</button>
+            <button type="button" class="tf-btn" data-tf="1h">1H</button>
+            <button type="button" class="tf-btn" data-tf="4h">4H</button>
+            <button type="button" class="tf-btn active" data-tf="1d">1D</button>
+          </div>
+          <span class="tf-updated-tag" id="macd-tf-updated">周期: 日线 (1D)</span>
+        </div>
+
+        <div class="macd-toolbar">
+          <div class="macd-search-group">
+            <input type="text" id="macd-search-input" placeholder="输入股票代码筛选 (如 NVDA, TSLA, AAPL)..." aria-label="搜索股票代码" />
+            <select id="macd-stock-select" aria-label="选择股票"></select>
+          </div>
+          <div class="macd-quick-picks" id="macd-quick-picks"></div>
+        </div>
+
+        <div class="macd-detail-card" id="macd-detail-card">
+          <div class="empty-state">正在加载 MACD × EMA52 全池指标数据...</div>
+        </div>
+
+        <div class="macd-chart-box">
+          <div class="macd-chart-header">
+            <div class="macd-legend">
+              <span><i class="dot" style="background:#60a5fa"></i>收盘价</span>
+              <span><i class="dot" style="background:#f59e0b"></i>EMA 52</span>
+              <span><i class="dot" style="background:#38bdf8"></i>DIF (12,26)</span>
+              <span><i class="dot" style="background:#c084fc"></i>DEA (9)</span>
+              <span><i class="dot" style="background:#10b981"></i>MACD 柱</span>
+            </div>
+            <div class="macd-hover-readout" id="macd-hover-readout">移动鼠标至图表可查看每日精确数值</div>
+          </div>
+          <div class="macd-chart-wrap" id="macd-chart-wrap"></div>
+        </div>
+
+        <div class="macd-filter-bar" id="macd-filter-bar">
+          <button class="filter-pill active" data-signal="ALL" type="button">全部信号</button>
+          <button class="filter-pill" data-signal="多头共振上行" type="button">🟢 多头共振上行</button>
+          <button class="filter-pill" data-signal="刚金叉启动" type="button">🚀 刚金叉启动</button>
+          <button class="filter-pill" data-signal="高位回调预警" type="button">⚠️ 高位回调预警</button>
+          <button class="filter-pill" data-signal="底部酝酿反弹" type="button">🔄 底部酝酿反弹</button>
+          <button class="filter-pill" data-signal="空头共振下行" type="button">🔴 空头共振下行</button>
+        </div>
+
+        <div class="table-wrap">
+          <table class="data-table" id="macd-pool-table">
+            <thead>
+              <tr>
+                <th>代码 (点击切换图表)</th>
+                <th>现价</th>
+                <th>涨跌幅</th>
+                <th>EMA 52</th>
+                <th>距 EMA52</th>
+                <th>DIF</th>
+                <th>DEA</th>
+                <th>MACD 柱</th>
+                <th>趋势走向预测</th>
+              </tr>
+            </thead>
+            <tbody id="macd-pool-tbody"></tbody>
           </table>
         </div>
       </section>

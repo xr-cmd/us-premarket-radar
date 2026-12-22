@@ -64,6 +64,12 @@ export function applyRiskJudge(stage1, stage2, candidateMap) {
       changePct: snap.changePct ?? null,
       rvol: snap.rvol ?? null,
       rsi14: snap.rsi14 ?? null,
+      macdEma52: snap.macdEma52 ? {
+        signal: snap.macdEma52.signal,
+        bias: snap.macdEma52.bias,
+        ema52: snap.macdEma52.ema52,
+        distToEma52Pct: snap.macdEma52.distToEma52Pct
+      } : null,
       thesis: opp.thesis,
       catalysts: opp.catalysts || [],
       technicalSetup: opp.technicalSetup || '',
@@ -102,6 +108,12 @@ export function applyRiskJudge(stage1, stage2, candidateMap) {
       changePct: snap.changePct ?? null,
       rvol: snap.rvol ?? null,
       rsi14: snap.rsi14 ?? null,
+      macdEma52: snap.macdEma52 ? {
+        signal: snap.macdEma52.signal,
+        bias: snap.macdEma52.bias,
+        ema52: snap.macdEma52.ema52,
+        distToEma52Pct: snap.macdEma52.distToEma52Pct
+      } : null,
       avoidReason: av.avoidReason,
       riskTags: av.riskTags || [],
       dangerLevel: clamp(Number(av.dangerLevel) || 7, 1, 10),
@@ -229,6 +241,10 @@ function runQuantFallback({ macroSnapshots, sectorSnapshots, candidates, newsMap
       if (c.gapPct > 2.5) {
         risks.push(`盘前/开盘跳空幅度较大(+${c.gapPct}%)，短线盈亏比已被提前透支`);
         severity += 2;
+      }
+      if (c.macdEma52 && (c.macdEma52.signal === '高位回调预警' || !c.macdEma52.aboveEma52)) {
+        risks.push(`MACD×EMA52 发出「${c.macdEma52.signal}」信号（距 EMA52 ${c.macdEma52.distToEma52Pct}%），趋势支撑尚不稳固`);
+        severity += 1;
       }
       if (risks.length === 0) {
         risks.push('若大盘开盘走弱或板块轮动切换，个股独立行情往往难以持续，需防范跟随回撤');

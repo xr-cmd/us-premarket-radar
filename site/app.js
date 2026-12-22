@@ -19,6 +19,12 @@ function escapeHtml(str = '') {
     .replace(/"/g, '&quot;');
 }
 
+function signalBadgeHtml(macdEma52) {
+  if (!macdEma52) return '<span class="sig-badge sig-Neutral">--</span>';
+  const bias = macdEma52.bias || 'Neutral';
+  return `<span class="sig-badge sig-${escapeHtml(bias)}">${escapeHtml(macdEma52.signal)}</span>`;
+}
+
 async function fetchJson(url) {
   const res = await fetch(url, { cache: 'no-store' });
   if (!res.ok) throw new Error(`HTTP ${res.status} for ${url}`);
@@ -100,6 +106,7 @@ function renderOpportunities(opportunities = []) {
               <span class="metric-chip">RVOL ${o.rvol ?? '--'}x</span>
               <span class="metric-chip">RSI ${o.rsi14 ?? '--'}</span>
               <span class="metric-chip">周期 ${escapeHtml(o.horizon || '1-5D')}</span>
+              ${o.macdEma52 ? signalBadgeHtml(o.macdEma52) : ''}
             </div>
           </div>
           ${verdictPill}
@@ -248,11 +255,321 @@ function renderScreener(pool = []) {
         <td style="font-family:var(--mono)">${c.rsi14 ?? '--'}</td>
         <td style="font-family:var(--mono)">${c.atrPct ?? '--'}%</td>
         <td style="font-family:var(--mono)">${c.aboveSma20 ? 'SMA20↑' : 'SMA20↓'} / ${c.aboveSma50 ? 'SMA50↑' : 'SMA50↓'}</td>
+        <td>${signalBadgeHtml(c.macdEma52)}</td>
         <td class="pos" style="font-family:var(--mono);font-weight:700">${c.opportunityScore}</td>
         <td class="neg" style="font-family:var(--mono);font-weight:700">${c.riskScore}</td>
       </tr>`
     )
     .join('');
+}
+
+function renderMacdEmaChart(stock) {
+  const wrap = $('#macd-chart-wrap');
+  const readout = $('#macd-hover-readout');
+  const series = (stock?.series || []).filter((d) => d.close !== null);
+
+  if (series.length < 5) {
+    wrap.innerHTML = '<div class="empty-state">该标的历史K线数据不足，暂无法绘制图表。</div>';
+    return;
+  }
+
+  const W = 900;
+  const H = 360;
+  const padL = 54;
+  const padR = 16;
+  const topY = 16;
+  const topH = 185;
+  const gap = 28;
+  const botY = topY + topH + gap;
+  const botH = 110;
+  const plotW = W - padL - padR;
+
+  const priceVals = [];
+  const macdVals = [0];
+  for (const d of series) {
+    priceVals.push(d.close);
+    if (d.ema52 !== null) priceVals.push(d.ema52);
+    if (d.dif !== null) macdVals.push(d.dif);
+    if (d.dea !== null) macdVals.push(d.dea);
+    if (d.hist !== null) macdVals.push(d.hist);
+  }
+
+  let pMin = Math.min(...priceVals);
+  let pMax = Math.max(...priceVals);
+  if (pMax === pMin) { pMax += 1; pMin -= 1; }
+  const pPad = (pMax - pMin) * 0.08;
+  pMin -= pPad;
+  pMax += pPad;
+
+  const mAbs = Math.max(...macdVals.map((v) => Math.abs(v)), 0.01) * 1.15;
+  const xAt = (i) => padL + (i / Math.max(series.length - 1, 1)) * plotW;
+  const yPrice = (v) => topY + ((pMax - v) / (pMax - pMin)) * topH;
+  const yMacd = (v) => botY + ((mAbs - v) / (2 * mAbs)) * botH;
+  const yZero = yMacd(0);
+
+  const buildPath = (getter, yFn) => {
+    let dStr = '';
+    let started = false;
+    series.forEach((pt, idx) => {
+      const val = getter(pt);
+      if (val === null || val === undefined) return;
+      dStr += `${started ? 'L' : 'M'}${xAt(idx).toFixed(1)},${yFn(val).toFixed(1)} `;
+      started = true;
+    });
+    return dStr.trim();
+  };
+
+  const closePath = buildPath((p) => p.close, yPrice);
+  const emaPath = buildPath((p) => p.ema52, yPrice);
+  const difPath = buildPath((p) => p.dif, yMacd);
+  const deaPath = buildPath((p) => p.dea, yMacd);
+
+  const barW = Math.max(2, (plotW / series.length) * 0.62);
+  const barsSvg = series
+    .map((pt, idx) => {
+      if (pt.hist === null || pt.hist === undefined) return '';
+      const x = xAt(idx) - barW / 2;
+      const y = pt.hist >= 0 ? yMacd(pt.hist) : yZero;
+      const h = Math.max(1, Math.abs(yMacd(pt.hist) - yZero));
+      const color = pt.hist >= 0 ? 'rgba(16,185,129,0.75)' : 'rgba(239,68,68,0.75)';
+      return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${barW.toFixed(1)}" height="${h.toFixed(1)}" fill="${color}" />`;
+    })
+    .join('');
+
+  const hitCols = series
+    .map((pt, idx) => {
+      const colW = plotW / series.length;
+      const x = xAt(idx) - colW / 2;
+      return `<rect class="chart-hit" data-idx="${idx}" x="${x.toFixed(1)}" y="${topY}" width="${colW.toFixed(1)}" height="${botY + botH - topY}" fill="transparent" />`;
+    })
+    .join('');
+
+  wrap.innerHTML = `
+    <svg viewBox="0 0 ${W} ${H}" role="img" aria-label="${escapeHtml(stock.symbol)} MACD 与 EMA52 走势图">
+      <line x1="${padL}" y1="${topY}" x2="${W - padR}" y2="${topY}" stroke="var(--border)" stroke-dasharray="3,3" />
+      <line x1="${padL}" y1="${topY + topH}" x2="${W - padR}" y2="${topY + topH}" stroke="var(--border)" />
+      <text x="6" y="${topY + 11}" fill="var(--muted)" font-size="11" font-family="var(--mono)">$${pMax.toFixed(1)}</text>
+      <text x="6" y="${topY + topH}" fill="var(--muted)" font-size="11" font-family="var(--mono)">$${pMin.toFixed(1)}</text>
+
+      <path d="${closePath}" fill="none" stroke="#60a5fa" stroke-width="2" />
+      <path d="${emaPath}" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5,3" />
+
+      <line x1="${padL}" y1="${yZero.toFixed(1)}" x2="${W - padR}" y2="${yZero.toFixed(1)}" stroke="var(--border)" />
+      <text x="6" y="${botY + 10}" fill="var(--muted)" font-size="10.5" font-family="var(--mono)">+${mAbs.toFixed(2)}</text>
+      <text x="6" y="${botY + botH}" fill="var(--muted)" font-size="10.5" font-family="var(--mono)">-${mAbs.toFixed(2)}</text>
+
+      ${barsSvg}
+      <path d="${difPath}" fill="none" stroke="#38bdf8" stroke-width="1.6" />
+      <path d="${deaPath}" fill="none" stroke="#c084fc" stroke-width="1.6" />
+
+      <text x="${padL}" y="${H - 6}" fill="var(--muted)" font-size="11" font-family="var(--mono)">${series[0].date}</text>
+      <text x="${W - padR}" y="${H - 6}" text-anchor="end" fill="var(--muted)" font-size="11" font-family="var(--mono)">${series[series.length - 1].date}</text>
+
+      <line id="macd-crosshair" x1="0" y1="${topY}" x2="0" y2="${botY + botH}" stroke="var(--muted)" stroke-dasharray="2,2" visibility="hidden" />
+      ${hitCols}
+    </svg>
+  `;
+
+  const last = series[series.length - 1];
+  const showPoint = (pt) => {
+    readout.textContent = `${pt.date} | 收盘:$${pt.close} | EMA52:${pt.ema52 ?? '--'} | DIF:${pt.dif ?? '--'} | DEA:${pt.dea ?? '--'} | 柱:${pt.hist ?? '--'}`;
+  };
+  showPoint(last);
+
+  const crosshair = wrap.querySelector('#macd-crosshair');
+  wrap.querySelectorAll('.chart-hit').forEach((el) => {
+    el.addEventListener('mouseenter', () => {
+      const idx = Number(el.dataset.idx);
+      const pt = series[idx];
+      if (!pt) return;
+      crosshair.setAttribute('x1', xAt(idx).toFixed(1));
+      crosshair.setAttribute('x2', xAt(idx).toFixed(1));
+      crosshair.setAttribute('visibility', 'visible');
+      showPoint(pt);
+    });
+  });
+}
+
+function renderMacdDetail(stock) {
+  const card = $('#macd-detail-card');
+  if (!stock || !stock.macdEma52) {
+    card.innerHTML = '<div class="empty-state">未找到该标的的 MACD × EMA52 数据。</div>';
+    return;
+  }
+  const m = stock.macdEma52;
+  card.innerHTML = `
+    <div class="macd-detail-top">
+      <div>
+        <div class="ticker-title">
+          <span class="ticker-sym">${escapeHtml(stock.symbol)} ${stock.isWatchlist ? '⭐' : ''}</span>
+          <span class="ticker-price">$${stock.price ?? '--'}</span>
+          <span class="kpi-chg ${pctClass(stock.changePct)}">${fmtPct(stock.changePct)}</span>
+        </div>
+        <div class="metrics-row" style="margin-top:8px">
+          <span class="metric-chip">EMA 52: $${m.ema52} (${fmtPct(m.distToEma52Pct)})</span>
+          <span class="metric-chip">DIF: ${m.dif}</span>
+          <span class="metric-chip">DEA: ${m.dea}</span>
+          <span class="metric-chip">MACD柱: ${m.hist}</span>
+          <span class="metric-chip">RSI(14): ${stock.rsi14 ?? '--'}</span>
+        </div>
+      </div>
+      <div>${signalBadgeHtml(m)}</div>
+    </div>
+    <div class="macd-forecast-grid">
+      <div class="side-panel side-bull">
+        <div class="side-title"><span>📈 趋势走向预测 (${escapeHtml(m.signal)})</span></div>
+        <div>${escapeHtml(m.forecastSummary)}</div>
+      </div>
+      <div class="side-panel side-bear">
+        <div class="side-title"><span>🔴 反方风控提醒</span></div>
+        <div>${escapeHtml(m.counterWarning)}</div>
+      </div>
+    </div>
+  `;
+  renderMacdEmaChart(stock);
+}
+
+function initMacdEmaTab(initialData) {
+  const timeframeCache = { '1d': initialData };
+  let activeTimeframe = '1d';
+  let stocks = initialData?.stocks || [];
+
+  $('#count-macd').textContent = stocks.length;
+
+  let selectedSymbol = stocks[0]?.symbol || 'NVDA';
+  let activeSignal = 'ALL';
+  let searchQuery = '';
+
+  const selectEl = $('#macd-stock-select');
+  const searchEl = $('#macd-search-input');
+  const quickEl = $('#macd-quick-picks');
+  const tfUpdatedEl = $('#macd-tf-updated');
+
+  const updateTfBadge = (data) => {
+    const label = data?.label || activeTimeframe.toUpperCase();
+    const time = data?.nyTimeFormatted || data?.date || '';
+    tfUpdatedEl.textContent = `当前周期: ${label}${time ? ` · 更新于 ${time}` : ''}`;
+  };
+
+  const renderQuickPicks = () => {
+    const watchlistStocks = stocks.filter((s) => s.isWatchlist).slice(0, 8);
+    const quickList = watchlistStocks.length > 0 ? watchlistStocks : stocks.slice(0, 6);
+    quickEl.innerHTML = quickList
+      .map(
+        (s) =>
+          `<button type="button" class="quick-chip ${s.symbol === selectedSymbol ? 'active' : ''}" data-sym="${escapeHtml(s.symbol)}">${escapeHtml(s.symbol)}</button>`
+      )
+      .join('');
+    quickEl.querySelectorAll('.quick-chip').forEach((btn) => {
+      btn.addEventListener('click', () => selectStock(btn.dataset.sym));
+    });
+  };
+
+  const populateDropdown = (list) => {
+    selectEl.innerHTML = list
+      .map(
+        (s) =>
+          `<option value="${escapeHtml(s.symbol)}" ${s.symbol === selectedSymbol ? 'selected' : ''}>${escapeHtml(s.symbol)} · ${escapeHtml(s.macdEma52?.signal || '')}</option>`
+      )
+      .join('');
+  };
+
+  const renderPoolTable = () => {
+    const filtered = stocks.filter((s) => {
+      const matchSearch = !searchQuery || s.symbol.includes(searchQuery);
+      const matchSignal = activeSignal === 'ALL' || s.macdEma52?.signal === activeSignal;
+      return matchSearch && matchSignal;
+    });
+
+    $('#macd-pool-tbody').innerHTML = filtered
+      .map((s) => {
+        const m = s.macdEma52 || {};
+        return `
+          <tr class="clickable-row ${s.symbol === selectedSymbol ? 'selected-row' : ''}" data-sym="${escapeHtml(s.symbol)}">
+            <td style="font-family:var(--mono);font-weight:700">${escapeHtml(s.symbol)} ${s.isWatchlist ? '⭐' : ''}</td>
+            <td style="font-family:var(--mono)">$${s.price ?? '--'}</td>
+            <td class="${pctClass(s.changePct)}" style="font-family:var(--mono)">${fmtPct(s.changePct)}</td>
+            <td style="font-family:var(--mono)">$${m.ema52 ?? '--'}</td>
+            <td class="${pctClass(m.distToEma52Pct)}" style="font-family:var(--mono)">${fmtPct(m.distToEma52Pct)}</td>
+            <td style="font-family:var(--mono)">${m.dif ?? '--'}</td>
+            <td style="font-family:var(--mono)">${m.dea ?? '--'}</td>
+            <td class="${pctClass(m.hist)}" style="font-family:var(--mono)">${m.hist ?? '--'}</td>
+            <td>${signalBadgeHtml(m)}</td>
+          </tr>`;
+      })
+      .join('');
+
+    $('#macd-pool-tbody').querySelectorAll('.clickable-row').forEach((row) => {
+      row.addEventListener('click', () => selectStock(row.dataset.sym));
+    });
+  };
+
+  const selectStock = (sym) => {
+    const found = stocks.find((s) => s.symbol === sym) || stocks[0];
+    if (!found) return;
+    selectedSymbol = found.symbol;
+    selectEl.value = found.symbol;
+    renderMacdDetail(found);
+    renderQuickPicks();
+    renderPoolTable();
+  };
+
+  const applyTimeframeData = (data) => {
+    stocks = data?.stocks || [];
+    $('#count-macd').textContent = stocks.length;
+    updateTfBadge(data);
+    const matched = stocks.filter((s) => !searchQuery || s.symbol.includes(searchQuery));
+    populateDropdown(matched.length > 0 ? matched : stocks);
+    selectStock(selectedSymbol);
+  };
+
+  const switchTimeframe = async (tf) => {
+    activeTimeframe = tf;
+    document.querySelectorAll('#macd-tf-switcher .tf-btn').forEach((b) => {
+      b.classList.toggle('active', b.dataset.tf === tf);
+    });
+
+    if (!timeframeCache[tf]) {
+      tfUpdatedEl.textContent = `正在加载 ${tf.toUpperCase()} 周期数据...`;
+      try {
+        timeframeCache[tf] = await fetchJson(`./data/indicators-${tf}.json`);
+      } catch (err) {
+        tfUpdatedEl.textContent = `加载 ${tf.toUpperCase()} 失败: ${err.message}`;
+        return;
+      }
+    }
+    applyTimeframeData(timeframeCache[tf]);
+  };
+
+  document.querySelectorAll('#macd-tf-switcher .tf-btn').forEach((btn) => {
+    btn.addEventListener('click', () => switchTimeframe(btn.dataset.tf));
+  });
+
+  selectEl.addEventListener('change', (e) => selectStock(e.target.value));
+
+  searchEl.addEventListener('input', (e) => {
+    searchQuery = e.target.value.trim().toUpperCase();
+    const matched = stocks.filter((s) => !searchQuery || s.symbol.includes(searchQuery));
+    populateDropdown(matched.length > 0 ? matched : stocks);
+    if (matched.length === 1) {
+      selectStock(matched[0].symbol);
+    } else {
+      renderPoolTable();
+    }
+  });
+
+  document.querySelectorAll('#macd-filter-bar .filter-pill').forEach((pill) => {
+    pill.addEventListener('click', () => {
+      document.querySelectorAll('#macd-filter-bar .filter-pill').forEach((p) => p.classList.remove('active'));
+      pill.classList.add('active');
+      activeSignal = pill.dataset.signal;
+      renderPoolTable();
+    });
+  });
+
+  if (stocks.length > 0) {
+    applyTimeframeData(initialData);
+  }
 }
 
 function initTabs() {
@@ -298,9 +615,10 @@ async function init() {
   initTheme();
 
   try {
-    const [indexData, scorecardData] = await Promise.all([
+    const [indexData, scorecardData, indicatorsData] = await Promise.all([
       fetchJson('./data/index.json').catch(() => ({ dates: [] })),
-      fetchJson('./data/scorecard.json').catch(() => ({ summary: {}, records: [] }))
+      fetchJson('./data/scorecard.json').catch(() => ({ summary: {}, records: [] })),
+      fetchJson('./data/indicators-1d.json').catch(() => fetchJson('./data/indicators.json')).catch(() => ({ stocks: [] }))
     ]);
 
     const select = $('#date-select');
@@ -317,6 +635,7 @@ async function init() {
     }
 
     renderScorecard(scorecardData);
+    initMacdEmaTab(indicatorsData);
   } catch (err) {
     $('#timestamp-line').textContent = `加载报告失败: ${err.message}（请先运行 node scripts/run-daily.mjs --force）`;
   }

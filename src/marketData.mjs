@@ -104,6 +104,183 @@ function calcATRPercent(bars, period = 14) {
 }
 
 /**
+ * Calculate Exponential Moving Average (EMA) series aligned with input values.
+ * Seeds with SMA of first `period` values; earlier indices are null.
+ * @param {number[]} values
+ * @param {number} period
+ */
+export function calcEMASeries(values, period) {
+  const out = new Array(values.length).fill(null);
+  if (!Array.isArray(values) || values.length < period || period <= 0) return out;
+
+  let seedSum = 0;
+  for (let i = 0; i < period; i++) {
+    seedSum += values[i];
+  }
+  let ema = seedSum / period;
+  out[period - 1] = ema;
+
+  const k = 2 / (period + 1);
+  for (let i = period; i < values.length; i++) {
+    ema = values[i] * k + ema * (1 - k);
+    out[i] = ema;
+  }
+  return out;
+}
+
+/**
+ * Calculate classic MACD (12, 26, 9) series aligned with closes.
+ * Returns { dif: (number|null)[], dea: (number|null)[], hist: (number|null)[] }
+ * @param {number[]} closes
+ * @param {number} [fast=12]
+ * @param {number} [slow=26]
+ * @param {number} [signal=9]
+ */
+export function calcMACDSeries(closes, fast = 12, slow = 26, signal = 9) {
+  const len = closes.length;
+  const dif = new Array(len).fill(null);
+  const dea = new Array(len).fill(null);
+  const hist = new Array(len).fill(null);
+
+  if (len < slow + signal) {
+    return { dif, dea, hist };
+  }
+
+  const emaFast = calcEMASeries(closes, fast);
+  const emaSlow = calcEMASeries(closes, slow);
+
+  const validDif = [];
+  const validIndices = [];
+  for (let i = slow - 1; i < len; i++) {
+    if (emaFast[i] !== null && emaSlow[i] !== null) {
+      const val = emaFast[i] - emaSlow[i];
+      dif[i] = val;
+      validDif.push(val);
+      validIndices.push(i);
+    }
+  }
+
+  const deaValid = calcEMASeries(validDif, signal);
+  for (let j = 0; j < validIndices.length; j++) {
+    const idx = validIndices[j];
+    if (deaValid[j] !== null) {
+      dea[idx] = deaValid[j];
+      hist[idx] = dif[idx] - deaValid[j];
+    }
+  }
+
+  return { dif, dea, hist };
+}
+
+/**
+ * Classify MACD(12,26,9) + EMA 52 trend direction and generate forecast + counter-warning.
+ */
+export function classifyMacdEma52Trend(bars, ema52Series, macdSeries) {
+  const n = bars.length;
+  if (n < 5) return null;
+
+  const latestClose = bars[n - 1].close;
+  const ema52 = ema52Series[n - 1];
+  const dif = macdSeries.dif[n - 1];
+  const dea = macdSeries.dea[n - 1];
+  const hist = macdSeries.hist[n - 1];
+
+  if (ema52 === null || dif === null || dea === null || hist === null) {
+    return null;
+  }
+
+  const aboveEma52 = latestClose > ema52;
+  const distToEma52Pct = ((latestClose - ema52) / ema52) * 100;
+  const ema52Prev5 = ema52Series[Math.max(0, n - 6)];
+  const ema52SlopePct = ema52Prev5 ? ((ema52 - ema52Prev5) / ema52Prev5) * 100 : 0;
+
+  let goldenCross = false;
+  let deathCross = false;
+  const lookbackStart = Math.max(1, n - 3);
+  for (let i = lookbackStart; i < n; i++) {
+    const prevDif = macdSeries.dif[i - 1];
+    const prevDea = macdSeries.dea[i - 1];
+    const curDif = macdSeries.dif[i];
+    const curDea = macdSeries.dea[i];
+    if (prevDif !== null && prevDea !== null && curDif !== null && curDea !== null) {
+      if (prevDif <= prevDea && curDif > curDea) goldenCross = true;
+      if (prevDif >= prevDea && curDif < curDea) deathCross = true;
+    }
+  }
+
+  const prevHist = macdSeries.hist[n - 2];
+  const prev2Hist = macdSeries.hist[n - 3];
+  const histShrinking2 =
+    prevHist !== null &&
+    prev2Hist !== null &&
+    hist > 0 &&
+    hist < prevHist &&
+    prevHist < prev2Hist;
+  const histRising2 =
+    prevHist !== null &&
+    prev2Hist !== null &&
+    hist < 0 &&
+    hist > prevHist &&
+    prevHist > prev2Hist;
+
+  let signal = '横盘震荡观望';
+  let bias = 'Neutral';
+  let forecastSummary = '';
+  let counterWarning = '';
+
+  if (goldenCross && (aboveEma52 || distToEma52Pct >= -2)) {
+    signal = '刚金叉启动';
+    bias = 'Bullish';
+    forecastSummary = `MACD 近3日金叉向上且股价位于 EMA52 (${round(ema52, 2)}) 附近/上方，短线动能刚启动，偏多看涨。`;
+    counterWarning = `反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($${round(ema52, 2)}) 作为止损参考。`;
+  } else if (aboveEma52 && dif > dea && hist > 0 && !histShrinking2) {
+    signal = '多头共振上行';
+    bias = 'Bullish';
+    forecastSummary = `股价稳居 EMA52 (+${round(distToEma52Pct, 2)}%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。`;
+    counterWarning =
+      distToEma52Pct > 10
+        ? `反方提示：股价偏离 EMA52 已达 +${round(distToEma52Pct, 2)}%，乖离率偏大，谨防高位获利回吐向均线回踩。`
+        : `反方提示：多头趋势中需防 MACD 红柱后续缩量背离，若收盘跌破 EMA52 则共振破坏。`;
+  } else if (aboveEma52 && (deathCross || dif < dea || histShrinking2)) {
+    signal = '高位回调预警';
+    bias = 'Caution';
+    forecastSummary = `股价虽仍在 EMA52 上方，但 MACD ${deathCross ? '出现死叉' : '动能柱连续收缩/走弱'}，短线有高位回踩确认支撑需求。`;
+    counterWarning = `反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。`;
+  } else if (!aboveEma52 && (goldenCross || (dif > dea && hist > 0) || histRising2)) {
+    signal = '底部酝酿反弹';
+    bias = 'Rebound';
+    forecastSummary = `股价仍处 EMA52 下方 (${round(distToEma52Pct, 2)}%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。`;
+    counterWarning = `反方提示：EMA52 之下反弹常受均线反压，未放量收复 $${round(ema52, 2)} 前仍属弱势反抽，切忌重仓抄底。`;
+  } else if (!aboveEma52 && dif <= dea && hist <= 0) {
+    signal = '空头共振下行';
+    bias = 'Bearish';
+    forecastSummary = `股价受压于 EMA52 (${round(distToEma52Pct, 2)}%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。`;
+    counterWarning = `反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。`;
+  } else {
+    signal = '横盘震荡观望';
+    bias = 'Neutral';
+    forecastSummary = `股价与 EMA52 ($${round(ema52, 2)}) 缠绕且 MACD 信号未明朗，短线缺乏单边方向性。`;
+    counterWarning = `反方提示：震荡区间内均线反复交叉易产生左右打脸信号，建议等待放量突破方向后再介入。`;
+  }
+
+  return {
+    signal,
+    bias,
+    forecastSummary,
+    counterWarning,
+    ema52: round(ema52, 2),
+    distToEma52Pct: round(distToEma52Pct, 2),
+    ema52SlopePct: round(ema52SlopePct, 2),
+    dif: round(dif, 3),
+    dea: round(dea, 3),
+    hist: round(hist, 3),
+    goldenCross,
+    deathCross,
+    aboveEma52
+  };
+}
+
+/**
  * Parse Yahoo Finance v8 Chart payload into a clean technical snapshot.
  */
 function parseChartSnapshot(symbol, payload) {
@@ -175,6 +352,23 @@ function parseChartSnapshot(symbol, payload) {
   const rsi14 = calcRSI(closeSeries, 14);
   const atrPct = calcATRPercent(bars, 14);
 
+  const ema52Series = calcEMASeries(closeSeries, 52);
+  const macdSeries = calcMACDSeries(closeSeries, 12, 26, 9);
+  const macdEma52 = classifyMacdEma52Trend(bars, ema52Series, macdSeries);
+
+  const seriesStart = Math.max(0, bars.length - 60);
+  const series60 = [];
+  for (let i = seriesStart; i < bars.length; i++) {
+    series60.push({
+      date: bars[i].date,
+      close: round(bars[i].close, 2),
+      ema52: ema52Series[i] !== null ? round(ema52Series[i], 2) : null,
+      dif: macdSeries.dif[i] !== null ? round(macdSeries.dif[i], 3) : null,
+      dea: macdSeries.dea[i] !== null ? round(macdSeries.dea[i], 3) : null,
+      hist: macdSeries.hist[i] !== null ? round(macdSeries.hist[i], 3) : null
+    });
+  }
+
   const fiveDayIdx = Math.max(0, bars.length - 6);
   const fiveDayChangePct =
     bars[fiveDayIdx].close > 0
@@ -210,16 +404,18 @@ function parseChartSnapshot(symbol, payload) {
     high52w: round(high52w, 2),
     low52w: round(low52w, 2),
     distFromHigh52wPct: round(distFromHigh52wPct, 2),
-    latestBarDate: latestBar.date
+    latestBarDate: latestBar.date,
+    macdEma52,
+    series60
   };
 }
 
 /**
  * Fetch Yahoo Finance chart snapshots in polite batches.
  * @param {string[]} symbols
- * @param {string} [range='3mo']
+ * @param {string} [range='6mo']
  */
-export async function fetchQuoteSnapshots(symbols, range = '3mo') {
+export async function fetchQuoteSnapshots(symbols, range = '6mo') {
   const unique = [...new Set(symbols)];
   const results = new Map();
   const batchSize = 5;
@@ -257,6 +453,177 @@ export async function fetchQuoteSnapshots(symbols, range = '3mo') {
   }
 
   return results;
+}
+
+/**
+ * Format Unix timestamp in America/New_York timezone.
+ */
+function formatNYTimestamp(unixSec, includeTime = false) {
+  const dateObj = new Date(unixSec * 1000);
+  if (!includeTime) {
+    return new Intl.DateTimeFormat('en-CA', {
+      timeZone: 'America/New_York',
+      year: 'numeric',
+      month: '2-digit',
+      day: '2-digit'
+    }).format(dateObj);
+  }
+  const parts = Object.fromEntries(
+    new Intl.DateTimeFormat('en-US', {
+      timeZone: 'America/New_York',
+      month: '2-digit',
+      day: '2-digit',
+      hour: '2-digit',
+      minute: '2-digit',
+      hour12: false
+    })
+      .formatToParts(dateObj)
+      .map((p) => [p.type, p.value])
+  );
+  const hh = parts.hour === '24' ? '00' : parts.hour;
+  return `${parts.month}-${parts.day} ${hh}:${parts.minute}`;
+}
+
+/**
+ * Aggregate OHLCV bars into larger timeframe bars (e.g., 4 x 60m -> 4h).
+ * @param {Array<{date:string,open:number,high:number,low:number,close:number,volume:number}>} bars
+ * @param {number} [groupSize=4]
+ */
+export function aggregateBars(bars, groupSize = 4) {
+  if (!Array.isArray(bars) || bars.length === 0 || groupSize <= 1) return bars || [];
+  const out = [];
+  for (let i = 0; i < bars.length; i += groupSize) {
+    const chunk = bars.slice(i, i + groupSize);
+    if (chunk.length === 0) continue;
+    out.push({
+      date: chunk[chunk.length - 1].date,
+      open: chunk[0].open,
+      high: Math.max(...chunk.map((b) => b.high)),
+      low: Math.min(...chunk.map((b) => b.low)),
+      close: chunk[chunk.length - 1].close,
+      volume: chunk.reduce((sum, b) => sum + (b.volume || 0), 0)
+    });
+  }
+  return out;
+}
+
+/**
+ * Build a compact indicator snapshot (price, changePct, rsi14, macdEma52, last 60 bars).
+ */
+function buildIndicatorSnapshot(symbol, bars) {
+  if (!bars || bars.length < 15) return null;
+  const latestBar = bars[bars.length - 1];
+  const prevBar = bars[bars.length - 2];
+  const changePct =
+    prevBar && prevBar.close > 0
+      ? ((latestBar.close - prevBar.close) / prevBar.close) * 100
+      : 0;
+
+  const closeSeries = bars.map((b) => b.close);
+  const rsi14 = calcRSI(closeSeries, 14);
+  const ema52Series = calcEMASeries(closeSeries, 52);
+  const macdSeries = calcMACDSeries(closeSeries, 12, 26, 9);
+  const macdEma52 = classifyMacdEma52Trend(bars, ema52Series, macdSeries);
+  if (!macdEma52) return null;
+
+  const seriesStart = Math.max(0, bars.length - 60);
+  const series = [];
+  for (let i = seriesStart; i < bars.length; i++) {
+    series.push({
+      date: bars[i].date,
+      close: round(bars[i].close, 2),
+      ema52: ema52Series[i] !== null ? round(ema52Series[i], 2) : null,
+      dif: macdSeries.dif[i] !== null ? round(macdSeries.dif[i], 3) : null,
+      dea: macdSeries.dea[i] !== null ? round(macdSeries.dea[i], 3) : null,
+      hist: macdSeries.hist[i] !== null ? round(macdSeries.hist[i], 3) : null
+    });
+  }
+
+  return {
+    symbol,
+    price: round(latestBar.close, 2),
+    changePct: round(changePct, 2),
+    rsi14: round(rsi14, 1),
+    macdEma52,
+    series
+  };
+}
+
+/**
+ * Fetch intraday timeframe bars (15m, 30m, 60m) in polite batches.
+ * When interval === '60m', also computes 4h aggregated snapshots in the same pass.
+ * Returns { primary: Map, fourHour: Map | null }
+ * @param {string[]} symbols
+ * @param {'15m'|'30m'|'60m'} interval
+ * @param {string} range
+ */
+export async function fetchIntradayTimeframeSnapshots(symbols, interval, range) {
+  const unique = [...new Set(symbols)];
+  const primary = new Map();
+  const fourHour = interval === '60m' ? new Map() : null;
+  const batchSize = 6;
+  let networkSuccesses = 0;
+
+  for (let i = 0; i < unique.length; i += batchSize) {
+    const batch = unique.slice(i, i + batchSize);
+    await Promise.allSettled(
+      batch.map(async (sym) => {
+        const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(
+          sym
+        )}?interval=${interval}&range=${range}&includePrePost=false`;
+        const json = await fetchJsonWithRetry(url);
+        const result = json?.chart?.result?.[0];
+        if (!result) return;
+
+        const timestamps = result.timestamp || [];
+        const quote = result.indicators?.quote?.[0] || {};
+        const opens = quote.open || [];
+        const highs = quote.high || [];
+        const lows = quote.low || [];
+        const closes = quote.close || [];
+        const volumes = quote.volume || [];
+
+        const bars = [];
+        for (let k = 0; k < timestamps.length; k++) {
+          const c = closes[k];
+          const h = highs[k];
+          const l = lows[k];
+          const o = opens[k];
+          if (c == null || h == null || l == null || o == null) continue;
+          bars.push({
+            date: formatNYTimestamp(timestamps[k], true),
+            open: o,
+            high: h,
+            low: l,
+            close: c,
+            volume: volumes[k] ?? 0
+          });
+        }
+
+        const snap = buildIndicatorSnapshot(sym, bars);
+        if (snap) {
+          primary.set(sym, snap);
+          networkSuccesses++;
+        }
+
+        if (fourHour) {
+          const bars4h = aggregateBars(bars, 4);
+          const snap4h = buildIndicatorSnapshot(sym, bars4h);
+          if (snap4h) fourHour.set(sym, snap4h);
+        }
+      })
+    );
+
+    if (i + batchSize < unique.length) {
+      await sleep(120);
+    }
+  }
+
+  if (unique.length > 0 && networkSuccesses === 0) {
+    throw new Error(`无法拉取 ${interval} 周期行情数据（所有请求均失败）。`);
+  }
+
+  return { primary, fourHour };
 }
 
 /**

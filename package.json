@@ -6,6 +6,7 @@
   "scripts": {
     "run": "node scripts/run-daily.mjs",
     "run:force": "node scripts/run-daily.mjs --force",
+    "indicators": "node scripts/run-indicators.mjs --force",
     "serve": "node scripts/serve.mjs",
     "test": "node scripts/test-smoke.mjs"
   },

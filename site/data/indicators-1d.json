@@ -2,26 +2,26 @@
   "timeframe": "1d",
   "label": "日线 (1D)",
   "date": "2026-12-22",
-  "nyTimeFormatted": "2026-12-22 11:17 ET",
-  "generatedAtUtc": "2026-12-22T16:17:11.478Z",
+  "nyTimeFormatted": "2026-12-22 11:31 ET",
+  "generatedAtUtc": "2026-12-22T16:31:40.006Z",
   "stocks": [
     {
       "symbol": "AAPL",
       "isWatchlist": true,
-      "price": 341.43,
-      "changePct": 14.95,
-      "rsi14": 41.6,
+      "price": 341.18,
+      "changePct": 14.87,
+      "rsi14": 41.4,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-0.13%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $341.88 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 341.88,
-        "distToEma52Pct": -0.13,
+        "forecastSummary": "股价仍处 EMA52 下方 (-0.2%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $341.87 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 341.87,
+        "distToEma52Pct": -0.2,
         "ema52SlopePct": -0.39,
-        "dif": -3.156,
-        "dea": -2.503,
-        "hist": -0.653,
+        "dif": -3.175,
+        "dea": -2.507,
+        "hist": -0.669,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -501,31 +501,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 341.42,
-          "ema52": 341.88,
-          "dif": -3.156,
-          "dea": -2.503,
-          "hist": -0.653
+          "close": 341.18,
+          "ema52": 341.87,
+          "dif": -3.175,
+          "dea": -2.507,
+          "hist": -0.669
         }
       ]
     },
     {
       "symbol": "AMD",
       "isWatchlist": true,
-      "price": 468.91,
-      "changePct": -15,
-      "rsi14": 51.7,
+      "price": 469.36,
+      "changePct": -14.91,
+      "rsi14": 51.8,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-3.34%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $485.13 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 485.13,
-        "distToEma52Pct": -3.34,
+        "forecastSummary": "股价仍处 EMA52 下方 (-3.25%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $485.15 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 485.15,
+        "distToEma52Pct": -3.25,
         "ema52SlopePct": 0.21,
-        "dif": -1.918,
-        "dea": -12.379,
-        "hist": 10.462,
+        "dif": -1.882,
+        "dea": -12.372,
+        "hist": 10.49,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -1005,31 +1005,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 468.91,
-          "ema52": 485.13,
-          "dif": -1.918,
-          "dea": -12.379,
-          "hist": 10.462
+          "close": 469.36,
+          "ema52": 485.15,
+          "dif": -1.882,
+          "dea": -12.372,
+          "hist": 10.49
         }
       ]
     },
     {
       "symbol": "NVDA",
       "isWatchlist": true,
-      "price": 135.42,
-      "changePct": -35.1,
-      "rsi14": 38.5,
+      "price": 135.24,
+      "changePct": -35.19,
+      "rsi14": 38.4,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-17.41%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $163.96 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 163.96,
-        "distToEma52Pct": -17.41,
+        "forecastSummary": "股价仍处 EMA52 下方 (-17.51%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $163.95 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 163.95,
+        "distToEma52Pct": -17.51,
         "ema52SlopePct": -3.49,
-        "dif": -9.86,
-        "dea": -12.814,
-        "hist": 2.955,
+        "dif": -9.874,
+        "dea": -12.817,
+        "hist": 2.943,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -1509,31 +1509,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 135.41,
-          "ema52": 163.96,
-          "dif": -9.86,
-          "dea": -12.814,
-          "hist": 2.955
+          "close": 135.24,
+          "ema52": 163.95,
+          "dif": -9.874,
+          "dea": -12.817,
+          "hist": 2.943
         }
       ]
     },
     {
       "symbol": "PLTR",
       "isWatchlist": true,
-      "price": 204.28,
-      "changePct": 70.95,
-      "rsi14": 66.1,
+      "price": 204.06,
+      "changePct": 70.76,
+      "rsi14": 65.9,
       "macdEma52": {
         "signal": "多头共振上行",
         "bias": "Bullish",
-        "forecastSummary": "股价稳居 EMA52 (+13.85%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
-        "counterWarning": "反方提示：股价偏离 EMA52 已达 +13.85%，乖离率偏大，谨防高位获利回吐向均线回踩。",
-        "ema52": 179.44,
-        "distToEma52Pct": 13.85,
-        "ema52SlopePct": 2.38,
-        "dif": 7.107,
-        "dea": 3.745,
-        "hist": 3.362,
+        "forecastSummary": "股价稳居 EMA52 (+13.73%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
+        "counterWarning": "反方提示：股价偏离 EMA52 已达 +13.73%，乖离率偏大，谨防高位获利回吐向均线回踩。",
+        "ema52": 179.43,
+        "distToEma52Pct": 13.73,
+        "ema52SlopePct": 2.37,
+        "dif": 7.09,
+        "dea": 3.742,
+        "hist": 3.348,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -2013,31 +2013,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 204.28,
-          "ema52": 179.44,
-          "dif": 7.107,
-          "dea": 3.745,
-          "hist": 3.362
+          "close": 204.06,
+          "ema52": 179.43,
+          "dif": 7.09,
+          "dea": 3.742,
+          "hist": 3.348
         }
       ]
     },
     {
       "symbol": "TSLA",
       "isWatchlist": true,
-      "price": 387.51,
-      "changePct": -4.33,
-      "rsi14": 36.1,
+      "price": 389.37,
+      "changePct": -3.87,
+      "rsi14": 36.6,
       "macdEma52": {
         "signal": "刚金叉启动",
         "bias": "Bullish",
-        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (379.25) 附近/上方，短线动能刚启动，偏多看涨。",
-        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($379.25) 作为止损参考。",
-        "ema52": 379.25,
-        "distToEma52Pct": 2.18,
-        "ema52SlopePct": 0.2,
-        "dif": -1.019,
-        "dea": -2.595,
-        "hist": 1.575,
+        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (379.32) 附近/上方，短线动能刚启动，偏多看涨。",
+        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($379.32) 作为止损参考。",
+        "ema52": 379.32,
+        "distToEma52Pct": 2.65,
+        "ema52SlopePct": 0.22,
+        "dif": -0.87,
+        "dea": -2.565,
+        "hist": 1.694,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": true
@@ -2517,19 +2517,19 @@
         },
         {
           "date": "2026-12-22",
-          "close": 387.51,
-          "ema52": 379.25,
-          "dif": -1.019,
-          "dea": -2.595,
-          "hist": 1.575
+          "close": 389.37,
+          "ema52": 379.32,
+          "dif": -0.87,
+          "dea": -2.565,
+          "hist": 1.694
         }
       ]
     },
     {
       "symbol": "ABBV",
       "isWatchlist": false,
-      "price": 288.82,
-      "changePct": 25.57,
+      "price": 288.81,
+      "changePct": 25.56,
       "rsi14": 54.5,
       "macdEma52": {
         "signal": "高位回调预警",
@@ -2537,9 +2537,9 @@
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
         "ema52": 284.59,
-        "distToEma52Pct": 1.49,
+        "distToEma52Pct": 1.48,
         "ema52SlopePct": 0.12,
-        "dif": -0.446,
+        "dif": -0.447,
         "dea": -0.061,
         "hist": -0.386,
         "goldenCross": false,
@@ -3021,9 +3021,9 @@
         },
         {
           "date": "2026-12-22",
-          "close": 288.82,
+          "close": 288.81,
           "ema52": 284.59,
-          "dif": -0.446,
+          "dif": -0.447,
           "dea": -0.061,
           "hist": -0.386
         }
@@ -3032,20 +3032,20 @@
     {
       "symbol": "ABNB",
       "isWatchlist": false,
-      "price": 184.51,
-      "changePct": 32.56,
-      "rsi14": 50.2,
+      "price": 184.28,
+      "changePct": 32.39,
+      "rsi14": 49.9,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 177.92,
-        "distToEma52Pct": 3.71,
-        "ema52SlopePct": 0.71,
-        "dif": 1.916,
-        "dea": 2.212,
-        "hist": -0.296,
+        "ema52": 177.91,
+        "distToEma52Pct": 3.58,
+        "ema52SlopePct": 0.7,
+        "dif": 1.898,
+        "dea": 2.208,
+        "hist": -0.311,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -3525,31 +3525,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 184.51,
-          "ema52": 177.92,
-          "dif": 1.916,
-          "dea": 2.212,
-          "hist": -0.296
+          "close": 184.27,
+          "ema52": 177.91,
+          "dif": 1.898,
+          "dea": 2.208,
+          "hist": -0.311
         }
       ]
     },
     {
       "symbol": "ADBE",
       "isWatchlist": false,
-      "price": 205.28,
-      "changePct": 5.32,
-      "rsi14": 34.7,
+      "price": 204.86,
+      "changePct": 5.11,
+      "rsi14": 34.3,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-9.11%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $225.86 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 225.86,
-        "distToEma52Pct": -9.11,
-        "ema52SlopePct": -2.06,
-        "dif": -8.633,
-        "dea": -8.69,
-        "hist": 0.057,
+        "forecastSummary": "股价仍处 EMA52 下方 (-9.29%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $225.84 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 225.84,
+        "distToEma52Pct": -9.29,
+        "ema52SlopePct": -2.07,
+        "dif": -8.666,
+        "dea": -8.697,
+        "hist": 0.03,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -4029,31 +4029,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 205.27,
-          "ema52": 225.86,
-          "dif": -8.633,
-          "dea": -8.69,
-          "hist": 0.057
+          "close": 204.86,
+          "ema52": 225.84,
+          "dif": -8.666,
+          "dea": -8.697,
+          "hist": 0.03
         }
       ]
     },
     {
       "symbol": "AMZN",
       "isWatchlist": false,
-      "price": 271.46,
-      "changePct": 16.61,
-      "rsi14": 59,
+      "price": 271.21,
+      "changePct": 16.5,
+      "rsi14": 58.8,
       "macdEma52": {
         "signal": "刚金叉启动",
         "bias": "Bullish",
-        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (256.99) 附近/上方，短线动能刚启动，偏多看涨。",
-        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($256.99) 作为止损参考。",
-        "ema52": 256.99,
-        "distToEma52Pct": 5.63,
+        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (256.98) 附近/上方，短线动能刚启动，偏多看涨。",
+        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($256.98) 作为止损参考。",
+        "ema52": 256.98,
+        "distToEma52Pct": 5.53,
         "ema52SlopePct": 0.53,
-        "dif": 2.002,
-        "dea": 0.216,
-        "hist": 1.786,
+        "dif": 1.982,
+        "dea": 0.212,
+        "hist": 1.77,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": true
@@ -4533,31 +4533,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 271.46,
-          "ema52": 256.99,
-          "dif": 2.002,
-          "dea": 0.216,
-          "hist": 1.786
+          "close": 271.2,
+          "ema52": 256.98,
+          "dif": 1.982,
+          "dea": 0.212,
+          "hist": 1.77
         }
       ]
     },
     {
       "symbol": "ANET",
       "isWatchlist": false,
-      "price": 224.25,
-      "changePct": 28.47,
-      "rsi14": 67.5,
+      "price": 223.82,
+      "changePct": 28.22,
+      "rsi14": 67.1,
       "macdEma52": {
         "signal": "多头共振上行",
         "bias": "Bullish",
-        "forecastSummary": "股价稳居 EMA52 (+15.79%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
-        "counterWarning": "反方提示：股价偏离 EMA52 已达 +15.79%，乖离率偏大，谨防高位获利回吐向均线回踩。",
-        "ema52": 193.67,
-        "distToEma52Pct": 15.79,
-        "ema52SlopePct": 3.13,
-        "dif": 9.496,
-        "dea": 5.333,
-        "hist": 4.163,
+        "forecastSummary": "股价稳居 EMA52 (+15.58%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
+        "counterWarning": "反方提示：股价偏离 EMA52 已达 +15.58%，乖离率偏大，谨防高位获利回吐向均线回踩。",
+        "ema52": 193.65,
+        "distToEma52Pct": 15.58,
+        "ema52SlopePct": 3.12,
+        "dif": 9.462,
+        "dea": 5.326,
+        "hist": 4.135,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -5037,31 +5037,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 224.25,
-          "ema52": 193.67,
-          "dif": 9.496,
-          "dea": 5.333,
-          "hist": 4.163
+          "close": 223.82,
+          "ema52": 193.65,
+          "dif": 9.462,
+          "dea": 5.326,
+          "hist": 4.135
         }
       ]
     },
     {
       "symbol": "APP",
       "isWatchlist": false,
-      "price": 498.09,
-      "changePct": 6.11,
-      "rsi14": 71.2,
+      "price": 497.39,
+      "changePct": 5.96,
+      "rsi14": 71.1,
       "macdEma52": {
         "signal": "多头共振上行",
         "bias": "Bullish",
-        "forecastSummary": "股价稳居 EMA52 (+27.9%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
-        "counterWarning": "反方提示：股价偏离 EMA52 已达 +27.9%，乖离率偏大，谨防高位获利回吐向均线回踩。",
-        "ema52": 389.45,
-        "distToEma52Pct": 27.9,
+        "forecastSummary": "股价稳居 EMA52 (+27.72%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
+        "counterWarning": "反方提示：股价偏离 EMA52 已达 +27.72%，乖离率偏大，谨防高位获利回吐向均线回踩。",
+        "ema52": 389.42,
+        "distToEma52Pct": 27.72,
         "ema52SlopePct": 5.06,
-        "dif": 32.635,
-        "dea": 27.868,
-        "hist": 4.767,
+        "dif": 32.579,
+        "dea": 27.857,
+        "hist": 4.722,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -5541,31 +5541,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 498.09,
-          "ema52": 389.45,
-          "dif": 32.635,
-          "dea": 27.868,
-          "hist": 4.767
+          "close": 497.39,
+          "ema52": 389.42,
+          "dif": 32.579,
+          "dea": 27.857,
+          "hist": 4.722
         }
       ]
     },
     {
       "symbol": "ARM",
       "isWatchlist": false,
-      "price": 185.99,
-      "changePct": -54.38,
+      "price": 186.06,
+      "changePct": -54.37,
       "rsi14": 55.3,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-4.85%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-4.81%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $195.47 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 195.47,
-        "distToEma52Pct": -4.85,
+        "distToEma52Pct": -4.81,
         "ema52SlopePct": -0.74,
-        "dif": -1.286,
-        "dea": -7.26,
-        "hist": 5.974,
+        "dif": -1.281,
+        "dea": -7.259,
+        "hist": 5.978,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -6045,18 +6045,18 @@
         },
         {
           "date": "2026-12-22",
-          "close": 185.99,
+          "close": 186.06,
           "ema52": 195.47,
-          "dif": -1.286,
-          "dea": -7.26,
-          "hist": 5.974
+          "dif": -1.281,
+          "dea": -7.259,
+          "hist": 5.978
         }
       ]
     },
     {
       "symbol": "AVGO",
       "isWatchlist": false,
-      "price": 382.75,
+      "price": 382.77,
       "changePct": -2.39,
       "rsi14": 64.2,
       "macdEma52": {
@@ -6067,9 +6067,9 @@
         "ema52": 344.96,
         "distToEma52Pct": 10.96,
         "ema52SlopePct": 2.53,
-        "dif": 14.666,
+        "dif": 14.668,
         "dea": 7.049,
-        "hist": 7.618,
+        "hist": 7.619,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -6549,31 +6549,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 382.75,
+          "close": 382.77,
           "ema52": 344.96,
-          "dif": 14.666,
+          "dif": 14.668,
           "dea": 7.049,
-          "hist": 7.618
+          "hist": 7.619
         }
       ]
     },
     {
       "symbol": "BA",
       "isWatchlist": false,
-      "price": 160.64,
-      "changePct": -27.26,
-      "rsi14": 34.4,
+      "price": 160.57,
+      "changePct": -27.29,
+      "rsi14": 34.3,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-6.17%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-6.2%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $171.2 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 171.2,
-        "distToEma52Pct": -6.17,
+        "distToEma52Pct": -6.2,
         "ema52SlopePct": -1.8,
-        "dif": -4.183,
-        "dea": -4.582,
-        "hist": 0.399,
+        "dif": -4.188,
+        "dea": -4.583,
+        "hist": 0.395,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -7053,31 +7053,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 160.64,
+          "close": 160.57,
           "ema52": 171.2,
-          "dif": -4.183,
-          "dea": -4.582,
-          "hist": 0.399
+          "dif": -4.188,
+          "dea": -4.583,
+          "hist": 0.395
         }
       ]
     },
     {
       "symbol": "BAC",
       "isWatchlist": false,
-      "price": 46.59,
-      "changePct": -18.8,
-      "rsi14": 36.9,
+      "price": 46.55,
+      "changePct": -18.87,
+      "rsi14": 36.7,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-5.64%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-5.72%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $49.37 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 49.37,
-        "distToEma52Pct": -5.64,
-        "ema52SlopePct": -1.33,
-        "dif": -0.988,
-        "dea": -1.222,
-        "hist": 0.234,
+        "distToEma52Pct": -5.72,
+        "ema52SlopePct": -1.34,
+        "dif": -0.991,
+        "dea": -1.223,
+        "hist": 0.232,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -7557,32 +7557,32 @@
         },
         {
           "date": "2026-12-22",
-          "close": 46.58,
+          "close": 46.54,
           "ema52": 49.37,
-          "dif": -0.988,
-          "dea": -1.222,
-          "hist": 0.234
+          "dif": -0.991,
+          "dea": -1.223,
+          "hist": 0.232
         }
       ]
     },
     {
       "symbol": "BLK",
       "isWatchlist": false,
-      "price": 1120.33,
-      "changePct": 6.52,
-      "rsi14": 36.6,
+      "price": 1118.84,
+      "changePct": 6.38,
+      "rsi14": 36.1,
       "macdEma52": {
-        "signal": "刚金叉启动",
-        "bias": "Bullish",
-        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (1127.55) 附近/上方，短线动能刚启动，偏多看涨。",
-        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($1127.55) 作为止损参考。",
-        "ema52": 1127.55,
-        "distToEma52Pct": -0.64,
+        "signal": "底部酝酿反弹",
+        "bias": "Rebound",
+        "forecastSummary": "股价仍处 EMA52 下方 (-0.77%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $1127.49 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 1127.49,
+        "distToEma52Pct": -0.77,
         "ema52SlopePct": -0.43,
-        "dif": -14.319,
-        "dea": -14.325,
-        "hist": 0.006,
-        "goldenCross": true,
+        "dif": -14.438,
+        "dea": -14.349,
+        "hist": -0.089,
+        "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
@@ -8061,31 +8061,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 1120.33,
-          "ema52": 1127.55,
-          "dif": -14.319,
-          "dea": -14.325,
-          "hist": 0.006
+          "close": 1118.84,
+          "ema52": 1127.49,
+          "dif": -14.438,
+          "dea": -14.349,
+          "hist": -0.089
         }
       ]
     },
     {
       "symbol": "CAT",
       "isWatchlist": false,
-      "price": 570.39,
-      "changePct": -44.2,
+      "price": 570.32,
+      "changePct": -44.21,
       "rsi14": 45.3,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-7.95%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-7.96%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $619.65 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 619.65,
-        "distToEma52Pct": -7.95,
+        "distToEma52Pct": -7.96,
         "ema52SlopePct": -1.74,
-        "dif": -11.702,
-        "dea": -18.696,
-        "hist": 6.993,
+        "dif": -11.708,
+        "dea": -18.697,
+        "hist": 6.989,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -8565,31 +8565,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 570.39,
+          "close": 570.32,
           "ema52": 619.65,
-          "dif": -11.702,
-          "dea": -18.696,
-          "hist": 6.993
+          "dif": -11.708,
+          "dea": -18.697,
+          "hist": 6.989
         }
       ]
     },
     {
       "symbol": "COIN",
       "isWatchlist": false,
-      "price": 94.13,
-      "changePct": -42.9,
+      "price": 94.1,
+      "changePct": -42.91,
       "rsi14": 39.5,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-22.99%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-23.01%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $122.23 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 122.23,
-        "distToEma52Pct": -22.99,
+        "distToEma52Pct": -23.01,
         "ema52SlopePct": -4.83,
-        "dif": -9.155,
+        "dif": -9.157,
         "dea": -10.783,
-        "hist": 1.628,
+        "hist": 1.626,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -9069,31 +9069,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 94.13,
+          "close": 94.1,
           "ema52": 122.23,
-          "dif": -9.155,
+          "dif": -9.157,
           "dea": -10.783,
-          "hist": 1.628
+          "hist": 1.626
         }
       ]
     },
     {
       "symbol": "COP",
       "isWatchlist": false,
-      "price": 136.75,
-      "changePct": 24.66,
-      "rsi14": 44,
+      "price": 136.49,
+      "changePct": 24.42,
+      "rsi14": 43.6,
       "macdEma52": {
         "signal": "刚金叉启动",
         "bias": "Bullish",
-        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (134.5) 附近/上方，短线动能刚启动，偏多看涨。",
-        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($134.5) 作为止损参考。",
-        "ema52": 134.5,
-        "distToEma52Pct": 1.67,
-        "ema52SlopePct": -0.68,
-        "dif": -2.078,
-        "dea": -2.352,
-        "hist": 0.274,
+        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (134.49) 附近/上方，短线动能刚启动，偏多看涨。",
+        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($134.49) 作为止损参考。",
+        "ema52": 134.49,
+        "distToEma52Pct": 1.48,
+        "ema52SlopePct": -0.69,
+        "dif": -2.099,
+        "dea": -2.356,
+        "hist": 0.257,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": true
@@ -9573,31 +9573,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 136.75,
-          "ema52": 134.5,
-          "dif": -2.078,
-          "dea": -2.352,
-          "hist": 0.274
+          "close": 136.49,
+          "ema52": 134.49,
+          "dif": -2.099,
+          "dea": -2.356,
+          "hist": 0.257
         }
       ]
     },
     {
       "symbol": "COST",
       "isWatchlist": false,
-      "price": 1042.83,
-      "changePct": 9.62,
-      "rsi14": 35.2,
+      "price": 1042.4,
+      "changePct": 9.57,
+      "rsi14": 35,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 1038.53,
-        "distToEma52Pct": 0.41,
+        "ema52": 1038.51,
+        "distToEma52Pct": 0.37,
         "ema52SlopePct": -0.17,
-        "dif": -8.216,
-        "dea": -1.508,
-        "hist": -6.707,
+        "dif": -8.25,
+        "dea": -1.515,
+        "hist": -6.735,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -10077,31 +10077,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 1042.82,
-          "ema52": 1038.53,
-          "dif": -8.216,
-          "dea": -1.508,
-          "hist": -6.707
+          "close": 1042.4,
+          "ema52": 1038.51,
+          "dif": -8.25,
+          "dea": -1.515,
+          "hist": -6.735
         }
       ]
     },
     {
       "symbol": "CRM",
       "isWatchlist": false,
-      "price": 153.65,
-      "changePct": 2.35,
-      "rsi14": 11.3,
+      "price": 153.47,
+      "changePct": 2.23,
+      "rsi14": 11.2,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-20.6%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $193.51 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 193.51,
-        "distToEma52Pct": -20.6,
-        "ema52SlopePct": -3.9,
-        "dif": -13.962,
-        "dea": -13.178,
-        "hist": -0.785,
+        "forecastSummary": "股价仍处 EMA52 下方 (-20.69%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $193.5 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 193.5,
+        "distToEma52Pct": -20.69,
+        "ema52SlopePct": -3.91,
+        "dif": -13.976,
+        "dea": -13.18,
+        "hist": -0.796,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -10581,19 +10581,19 @@
         },
         {
           "date": "2026-12-22",
-          "close": 153.65,
-          "ema52": 193.51,
-          "dif": -13.962,
-          "dea": -13.178,
-          "hist": -0.785
+          "close": 153.47,
+          "ema52": 193.5,
+          "dif": -13.976,
+          "dea": -13.18,
+          "hist": -0.796
         }
       ]
     },
     {
       "symbol": "CRWD",
       "isWatchlist": false,
-      "price": 253.52,
-      "changePct": 50.14,
+      "price": 253.54,
+      "changePct": 50.15,
       "rsi14": 55.4,
       "macdEma52": {
         "signal": "刚金叉启动",
@@ -10601,11 +10601,11 @@
         "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (238.38) 附近/上方，短线动能刚启动，偏多看涨。",
         "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($238.38) 作为止损参考。",
         "ema52": 238.38,
-        "distToEma52Pct": 6.35,
+        "distToEma52Pct": 6.36,
         "ema52SlopePct": 0.92,
-        "dif": 3.489,
+        "dif": 3.491,
         "dea": 1.728,
-        "hist": 1.762,
+        "hist": 1.763,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": true
@@ -11085,31 +11085,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 253.52,
+          "close": 253.54,
           "ema52": 238.38,
-          "dif": 3.489,
+          "dif": 3.491,
           "dea": 1.728,
-          "hist": 1.762
+          "hist": 1.763
         }
       ]
     },
     {
       "symbol": "CVX",
       "isWatchlist": false,
-      "price": 208.7,
-      "changePct": 19.21,
-      "rsi14": 41.8,
+      "price": 208.49,
+      "changePct": 19.09,
+      "rsi14": 41.5,
       "macdEma52": {
         "signal": "刚金叉启动",
         "bias": "Bullish",
         "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (209.04) 附近/上方，短线动能刚启动，偏多看涨。",
         "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($209.04) 作为止损参考。",
         "ema52": 209.04,
-        "distToEma52Pct": -0.17,
+        "distToEma52Pct": -0.26,
         "ema52SlopePct": -0.82,
-        "dif": -3.507,
-        "dea": -3.707,
-        "hist": 0.201,
+        "dif": -3.523,
+        "dea": -3.711,
+        "hist": 0.187,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -11589,31 +11589,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 208.7,
+          "close": 208.49,
           "ema52": 209.04,
-          "dif": -3.507,
-          "dea": -3.707,
-          "hist": 0.201
+          "dif": -3.523,
+          "dea": -3.711,
+          "hist": 0.187
         }
       ]
     },
     {
       "symbol": "DE",
       "isWatchlist": false,
-      "price": 628.12,
-      "changePct": 4.93,
-      "rsi14": 43.7,
+      "price": 628.48,
+      "changePct": 4.99,
+      "rsi14": 43.8,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-2.56%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $644.62 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 644.62,
-        "distToEma52Pct": -2.56,
+        "forecastSummary": "股价仍处 EMA52 下方 (-2.51%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $644.63 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 644.63,
+        "distToEma52Pct": -2.51,
         "ema52SlopePct": -0.82,
-        "dif": -8.944,
-        "dea": -7.4,
-        "hist": -1.543,
+        "dif": -8.915,
+        "dea": -7.395,
+        "hist": -1.521,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -12093,31 +12093,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 628.12,
-          "ema52": 644.62,
-          "dif": -8.944,
-          "dea": -7.4,
-          "hist": -1.543
+          "close": 628.47,
+          "ema52": 644.63,
+          "dif": -8.915,
+          "dea": -7.395,
+          "hist": -1.521
         }
       ]
     },
     {
       "symbol": "GE",
       "isWatchlist": false,
-      "price": 347.23,
-      "changePct": -2.22,
-      "rsi14": 54.5,
+      "price": 346.82,
+      "changePct": -2.34,
+      "rsi14": 54.3,
       "macdEma52": {
         "signal": "刚金叉启动",
         "bias": "Bullish",
-        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (329.18) 附近/上方，短线动能刚启动，偏多看涨。",
-        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($329.18) 作为止损参考。",
-        "ema52": 329.18,
-        "distToEma52Pct": 5.48,
+        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (329.16) 附近/上方，短线动能刚启动，偏多看涨。",
+        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($329.16) 作为止损参考。",
+        "ema52": 329.16,
+        "distToEma52Pct": 5.36,
         "ema52SlopePct": 0.58,
-        "dif": 4.79,
-        "dea": 4.216,
-        "hist": 0.574,
+        "dif": 4.757,
+        "dea": 4.21,
+        "hist": 0.548,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": true
@@ -12597,31 +12597,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 347.23,
-          "ema52": 329.18,
-          "dif": 4.79,
-          "dea": 4.216,
-          "hist": 0.574
+          "close": 346.82,
+          "ema52": 329.16,
+          "dif": 4.757,
+          "dea": 4.21,
+          "hist": 0.548
         }
       ]
     },
     {
       "symbol": "GOOGL",
       "isWatchlist": false,
-      "price": 288.58,
-      "changePct": -17.47,
-      "rsi14": 47.6,
+      "price": 288.31,
+      "changePct": -17.55,
+      "rsi14": 47.4,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-2.31%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $295.41 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 295.41,
-        "distToEma52Pct": -2.31,
-        "ema52SlopePct": -0.96,
-        "dif": -3.412,
-        "dea": -5.782,
-        "hist": 2.37,
+        "forecastSummary": "股价仍处 EMA52 下方 (-2.4%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $295.4 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 295.4,
+        "distToEma52Pct": -2.4,
+        "ema52SlopePct": -0.97,
+        "dif": -3.433,
+        "dea": -5.787,
+        "hist": 2.353,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -13101,31 +13101,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 288.58,
-          "ema52": 295.41,
-          "dif": -3.412,
-          "dea": -5.782,
-          "hist": 2.37
+          "close": 288.31,
+          "ema52": 295.4,
+          "dif": -3.433,
+          "dea": -5.787,
+          "hist": 2.353
         }
       ]
     },
     {
       "symbol": "GS",
       "isWatchlist": false,
-      "price": 811.22,
-      "changePct": -26.68,
-      "rsi14": 39.3,
+      "price": 809.29,
+      "changePct": -26.85,
+      "rsi14": 38.9,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-5.42%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $857.69 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 857.69,
-        "distToEma52Pct": -5.42,
-        "ema52SlopePct": -1.1,
-        "dif": -15.285,
-        "dea": -19.929,
-        "hist": 4.644,
+        "forecastSummary": "股价仍处 EMA52 下方 (-5.64%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $857.62 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 857.62,
+        "distToEma52Pct": -5.64,
+        "ema52SlopePct": -1.11,
+        "dif": -15.439,
+        "dea": -19.96,
+        "hist": 4.521,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -13605,20 +13605,20 @@
         },
         {
           "date": "2026-12-22",
-          "close": 811.22,
-          "ema52": 857.69,
-          "dif": -15.285,
-          "dea": -19.929,
-          "hist": 4.644
+          "close": 809.29,
+          "ema52": 857.62,
+          "dif": -15.439,
+          "dea": -19.96,
+          "hist": 4.521
         }
       ]
     },
     {
       "symbol": "HD",
       "isWatchlist": false,
-      "price": 328.08,
-      "changePct": 0.45,
-      "rsi14": 19.7,
+      "price": 328.07,
+      "changePct": 0.44,
+      "rsi14": 19.6,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
@@ -13627,9 +13627,9 @@
         "ema52": 336.03,
         "distToEma52Pct": -2.37,
         "ema52SlopePct": -0.42,
-        "dif": -3.207,
+        "dif": -3.208,
         "dea": 0.145,
-        "hist": -3.352,
+        "hist": -3.353,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -14109,31 +14109,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 328.08,
+          "close": 328.07,
           "ema52": 336.03,
-          "dif": -3.207,
+          "dif": -3.208,
           "dea": 0.145,
-          "hist": -3.352
+          "hist": -3.353
         }
       ]
     },
     {
       "symbol": "HOOD",
       "isWatchlist": false,
-      "price": 74.11,
-      "changePct": -29.9,
-      "rsi14": 48.1,
+      "price": 74.08,
+      "changePct": -29.92,
+      "rsi14": 48,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-7.21%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-7.25%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $79.87 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 79.87,
-        "distToEma52Pct": -7.21,
+        "distToEma52Pct": -7.25,
         "ema52SlopePct": -2.04,
-        "dif": -1.925,
+        "dif": -1.927,
         "dea": -3.459,
-        "hist": 1.534,
+        "hist": 1.532,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -14613,31 +14613,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 74.11,
+          "close": 74.08,
           "ema52": 79.87,
-          "dif": -1.925,
+          "dif": -1.927,
           "dea": -3.459,
-          "hist": 1.534
+          "hist": 1.532
         }
       ]
     },
     {
       "symbol": "INTC",
       "isWatchlist": false,
-      "price": 55.68,
-      "changePct": -60.5,
-      "rsi14": 42.7,
+      "price": 55.6,
+      "changePct": -60.55,
+      "rsi14": 42.6,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-17.98%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-18.09%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $67.88 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 67.88,
-        "distToEma52Pct": -17.98,
-        "ema52SlopePct": -3.22,
-        "dif": -2.611,
-        "dea": -3.757,
-        "hist": 1.147,
+        "distToEma52Pct": -18.09,
+        "ema52SlopePct": -3.23,
+        "dif": -2.617,
+        "dea": -3.759,
+        "hist": 1.142,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -15117,31 +15117,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 55.67,
+          "close": 55.6,
           "ema52": 67.88,
-          "dif": -2.611,
-          "dea": -3.757,
-          "hist": 1.147
+          "dif": -2.617,
+          "dea": -3.759,
+          "hist": 1.142
         }
       ]
     },
     {
       "symbol": "ISRG",
       "isWatchlist": false,
-      "price": 430.62,
-      "changePct": 6.87,
-      "rsi14": 55.6,
+      "price": 430.32,
+      "changePct": 6.79,
+      "rsi14": 55.5,
       "macdEma52": {
         "signal": "刚金叉启动",
         "bias": "Bullish",
-        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (420) 附近/上方，短线动能刚启动，偏多看涨。",
-        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($420) 作为止损参考。",
-        "ema52": 420,
-        "distToEma52Pct": 2.53,
+        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (419.99) 附近/上方，短线动能刚启动，偏多看涨。",
+        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($419.99) 作为止损参考。",
+        "ema52": 419.99,
+        "distToEma52Pct": 2.46,
         "ema52SlopePct": -0.02,
-        "dif": -2.37,
-        "dea": -4.78,
-        "hist": 2.41,
+        "dif": -2.393,
+        "dea": -4.785,
+        "hist": 2.391,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": true
@@ -15621,31 +15621,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 430.61,
-          "ema52": 420,
-          "dif": -2.37,
-          "dea": -4.78,
-          "hist": 2.41
+          "close": 430.32,
+          "ema52": 419.99,
+          "dif": -2.393,
+          "dea": -4.785,
+          "hist": 2.391
         }
       ]
     },
     {
       "symbol": "JPM",
       "isWatchlist": false,
-      "price": 306.65,
-      "changePct": -7.49,
-      "rsi14": 32.7,
+      "price": 306.61,
+      "changePct": -7.5,
+      "rsi14": 32.6,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-4.69%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-4.71%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $321.75 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 321.75,
-        "distToEma52Pct": -4.69,
+        "distToEma52Pct": -4.71,
         "ema52SlopePct": -1.27,
-        "dif": -7.391,
+        "dif": -7.395,
         "dea": -7.915,
-        "hist": 0.524,
+        "hist": 0.521,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -16125,31 +16125,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 306.65,
+          "close": 306.61,
           "ema52": 321.75,
-          "dif": -7.391,
+          "dif": -7.395,
           "dea": -7.915,
-          "hist": 0.524
+          "hist": 0.521
         }
       ]
     },
     {
       "symbol": "LLY",
       "isWatchlist": false,
-      "price": 1321.64,
-      "changePct": 19.92,
-      "rsi14": 26.4,
+      "price": 1321.13,
+      "changePct": 19.88,
+      "rsi14": 26.2,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-1.17%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $1337.33 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 1337.33,
-        "distToEma52Pct": -1.17,
-        "ema52SlopePct": -0.25,
-        "dif": -11.895,
-        "dea": 0.137,
-        "hist": -12.032,
+        "forecastSummary": "股价仍处 EMA52 下方 (-1.21%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $1337.31 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 1337.31,
+        "distToEma52Pct": -1.21,
+        "ema52SlopePct": -0.26,
+        "dif": -11.936,
+        "dea": 0.129,
+        "hist": -12.064,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -16629,31 +16629,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 1321.64,
-          "ema52": 1337.33,
-          "dif": -11.895,
-          "dea": 0.137,
-          "hist": -12.032
+          "close": 1321.13,
+          "ema52": 1337.31,
+          "dif": -11.936,
+          "dea": 0.129,
+          "hist": -12.064
         }
       ]
     },
     {
       "symbol": "LMT",
       "isWatchlist": false,
-      "price": 612.75,
-      "changePct": 24.14,
-      "rsi14": 52.7,
+      "price": 612.6,
+      "changePct": 24.11,
+      "rsi14": 52.6,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 589.58,
-        "distToEma52Pct": 3.93,
+        "ema52": 589.57,
+        "distToEma52Pct": 3.91,
         "ema52SlopePct": 0.29,
-        "dif": 2.898,
-        "dea": 4.322,
-        "hist": -1.424,
+        "dif": 2.886,
+        "dea": 4.32,
+        "hist": -1.434,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -17133,19 +17133,19 @@
         },
         {
           "date": "2026-12-22",
-          "close": 612.75,
-          "ema52": 589.58,
-          "dif": 2.898,
-          "dea": 4.322,
-          "hist": -1.424
+          "close": 612.6,
+          "ema52": 589.57,
+          "dif": 2.886,
+          "dea": 4.32,
+          "hist": -1.434
         }
       ]
     },
     {
       "symbol": "MA",
       "isWatchlist": false,
-      "price": 668.37,
-      "changePct": 38.07,
+      "price": 668.34,
+      "changePct": 38.06,
       "rsi14": 47.7,
       "macdEma52": {
         "signal": "高位回调预警",
@@ -17155,9 +17155,9 @@
         "ema52": 639.64,
         "distToEma52Pct": 4.49,
         "ema52SlopePct": 0.5,
-        "dif": 3.367,
-        "dea": 5.041,
-        "hist": -1.674,
+        "dif": 3.365,
+        "dea": 5.04,
+        "hist": -1.676,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -17637,31 +17637,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 668.37,
+          "close": 668.34,
           "ema52": 639.64,
-          "dif": 3.367,
-          "dea": 5.041,
-          "hist": -1.674
+          "dif": 3.365,
+          "dea": 5.04,
+          "hist": -1.676
         }
       ]
     },
     {
       "symbol": "MCD",
       "isWatchlist": false,
-      "price": 284.48,
-      "changePct": 5.32,
-      "rsi14": 59.9,
+      "price": 284.23,
+      "changePct": 5.23,
+      "rsi14": 59.6,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 272.37,
-        "distToEma52Pct": 4.44,
+        "ema52": 272.36,
+        "distToEma52Pct": 4.36,
         "ema52SlopePct": 0.72,
-        "dif": 3.249,
-        "dea": 4.082,
-        "hist": -0.833,
+        "dif": 3.229,
+        "dea": 4.078,
+        "hist": -0.849,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -18141,31 +18141,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 284.48,
-          "ema52": 272.37,
-          "dif": 3.249,
-          "dea": 4.082,
-          "hist": -0.833
+          "close": 284.23,
+          "ema52": 272.36,
+          "dif": 3.229,
+          "dea": 4.078,
+          "hist": -0.849
         }
       ]
     },
     {
       "symbol": "META",
       "isWatchlist": false,
-      "price": 732.46,
-      "changePct": 29.9,
-      "rsi14": 70.6,
+      "price": 731.94,
+      "changePct": 29.81,
+      "rsi14": 70.5,
       "macdEma52": {
         "signal": "多头共振上行",
         "bias": "Bullish",
-        "forecastSummary": "股价稳居 EMA52 (+11.7%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
-        "counterWarning": "反方提示：股价偏离 EMA52 已达 +11.7%，乖离率偏大，谨防高位获利回吐向均线回踩。",
-        "ema52": 655.72,
-        "distToEma52Pct": 11.7,
+        "forecastSummary": "股价稳居 EMA52 (+11.63%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
+        "counterWarning": "反方提示：股价偏离 EMA52 已达 +11.63%，乖离率偏大，谨防高位获利回吐向均线回踩。",
+        "ema52": 655.7,
+        "distToEma52Pct": 11.63,
         "ema52SlopePct": 1.81,
-        "dif": 21.544,
-        "dea": 11.742,
-        "hist": 9.803,
+        "dif": 21.503,
+        "dea": 11.733,
+        "hist": 9.77,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -18645,31 +18645,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 732.46,
-          "ema52": 655.72,
-          "dif": 21.544,
-          "dea": 11.742,
-          "hist": 9.803
+          "close": 731.94,
+          "ema52": 655.7,
+          "dif": 21.503,
+          "dea": 11.733,
+          "hist": 9.77
         }
       ]
     },
     {
       "symbol": "MRK",
       "isWatchlist": false,
-      "price": 137,
-      "changePct": 18.64,
-      "rsi14": 35.8,
+      "price": 136.79,
+      "changePct": 18.45,
+      "rsi14": 35.2,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-2.93%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $141.14 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 141.14,
-        "distToEma52Pct": -2.93,
-        "ema52SlopePct": -0.72,
-        "dif": -1.819,
-        "dea": -1.495,
-        "hist": -0.323,
+        "forecastSummary": "股价仍处 EMA52 下方 (-3.07%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $141.13 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 141.13,
+        "distToEma52Pct": -3.07,
+        "ema52SlopePct": -0.73,
+        "dif": -1.836,
+        "dea": -1.499,
+        "hist": -0.337,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -19149,31 +19149,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 137,
-          "ema52": 141.14,
-          "dif": -1.819,
-          "dea": -1.495,
-          "hist": -0.323
+          "close": 136.79,
+          "ema52": 141.13,
+          "dif": -1.836,
+          "dea": -1.499,
+          "hist": -0.337
         }
       ]
     },
     {
       "symbol": "MRVL",
       "isWatchlist": false,
-      "price": 158.81,
-      "changePct": -48.42,
-      "rsi14": 52.7,
+      "price": 158.3,
+      "changePct": -48.58,
+      "rsi14": 52.4,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-9.41%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $175.3 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 175.3,
-        "distToEma52Pct": -9.41,
-        "ema52SlopePct": -0.77,
-        "dif": -0.536,
-        "dea": -5.01,
-        "hist": 4.474,
+        "forecastSummary": "股价仍处 EMA52 下方 (-9.69%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $175.28 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 175.28,
+        "distToEma52Pct": -9.69,
+        "ema52SlopePct": -0.78,
+        "dif": -0.577,
+        "dea": -5.018,
+        "hist": 4.441,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -19653,31 +19653,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 158.8,
-          "ema52": 175.3,
-          "dif": -0.536,
-          "dea": -5.01,
-          "hist": 4.474
+          "close": 158.3,
+          "ema52": 175.28,
+          "dif": -0.577,
+          "dea": -5.018,
+          "hist": 4.441
         }
       ]
     },
     {
       "symbol": "MS",
       "isWatchlist": false,
-      "price": 167.09,
-      "changePct": -26.42,
-      "rsi14": 37.4,
+      "price": 166.83,
+      "changePct": -26.54,
+      "rsi14": 37,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-5.94%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $177.64 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 177.64,
-        "distToEma52Pct": -5.94,
-        "ema52SlopePct": -1.29,
-        "dif": -3.756,
-        "dea": -4.636,
-        "hist": 0.88,
+        "forecastSummary": "股价仍处 EMA52 下方 (-6.08%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $177.63 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 177.63,
+        "distToEma52Pct": -6.08,
+        "ema52SlopePct": -1.3,
+        "dif": -3.777,
+        "dea": -4.64,
+        "hist": 0.863,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -20157,31 +20157,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 167.09,
-          "ema52": 177.64,
-          "dif": -3.756,
-          "dea": -4.636,
-          "hist": 0.88
+          "close": 166.83,
+          "ema52": 177.63,
+          "dif": -3.777,
+          "dea": -4.64,
+          "hist": 0.863
         }
       ]
     },
     {
       "symbol": "MSFT",
       "isWatchlist": false,
-      "price": 457.72,
-      "changePct": 24.6,
-      "rsi14": 43.5,
+      "price": 456.81,
+      "changePct": 24.36,
+      "rsi14": 43.3,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-4.83%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $480.93 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 480.93,
-        "distToEma52Pct": -4.83,
+        "forecastSummary": "股价仍处 EMA52 下方 (-5.01%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $480.89 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 480.89,
+        "distToEma52Pct": -5.01,
         "ema52SlopePct": -1.49,
-        "dif": -15.507,
-        "dea": -17.981,
-        "hist": 2.474,
+        "dif": -15.58,
+        "dea": -17.996,
+        "hist": 2.416,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -20661,31 +20661,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 457.72,
-          "ema52": 480.93,
-          "dif": -15.507,
-          "dea": -17.981,
-          "hist": 2.474
+          "close": 456.81,
+          "ema52": 480.89,
+          "dif": -15.58,
+          "dea": -17.996,
+          "hist": 2.416
         }
       ]
     },
     {
       "symbol": "MSTR",
       "isWatchlist": false,
-      "price": 58.49,
-      "changePct": -46.57,
-      "rsi14": 24.7,
+      "price": 58.57,
+      "changePct": -46.5,
+      "rsi14": 24.8,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-37.09%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-37.01%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $92.97 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 92.97,
-        "distToEma52Pct": -37.09,
+        "distToEma52Pct": -37.01,
         "ema52SlopePct": -7.45,
-        "dif": -12.927,
-        "dea": -14.341,
-        "hist": 1.414,
+        "dif": -12.921,
+        "dea": -14.339,
+        "hist": 1.419,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -21165,31 +21165,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 58.49,
+          "close": 58.57,
           "ema52": 92.97,
-          "dif": -12.927,
-          "dea": -14.341,
-          "hist": 1.414
+          "dif": -12.921,
+          "dea": -14.339,
+          "hist": 1.419
         }
       ]
     },
     {
       "symbol": "MU",
       "isWatchlist": false,
-      "price": 769.45,
-      "changePct": -36.48,
-      "rsi14": 54.8,
+      "price": 767.78,
+      "changePct": -36.62,
+      "rsi14": 54.7,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-3.17%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $794.66 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 794.66,
-        "distToEma52Pct": -3.17,
-        "ema52SlopePct": 0.32,
-        "dif": 8.85,
-        "dea": -6.007,
-        "hist": 14.857,
+        "forecastSummary": "股价仍处 EMA52 下方 (-3.37%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $794.59 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 794.59,
+        "distToEma52Pct": -3.37,
+        "ema52SlopePct": 0.31,
+        "dif": 8.717,
+        "dea": -6.033,
+        "hist": 14.75,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -21669,31 +21669,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 769.45,
-          "ema52": 794.66,
-          "dif": 8.85,
-          "dea": -6.007,
-          "hist": 14.857
+          "close": 767.78,
+          "ema52": 794.59,
+          "dif": 8.717,
+          "dea": -6.033,
+          "hist": 14.75
         }
       ]
     },
     {
       "symbol": "NFLX",
       "isWatchlist": false,
-      "price": 63.44,
-      "changePct": -12.96,
-      "rsi14": 61.3,
+      "price": 63.31,
+      "changePct": -13.13,
+      "rsi14": 61,
       "macdEma52": {
         "signal": "多头共振上行",
         "bias": "Bullish",
-        "forecastSummary": "股价稳居 EMA52 (+0.51%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
+        "forecastSummary": "股价稳居 EMA52 (+0.31%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
         "counterWarning": "反方提示：多头趋势中需防 MACD 红柱后续缩量背离，若收盘跌破 EMA52 则共振破坏。",
-        "ema52": 63.12,
-        "distToEma52Pct": 0.51,
-        "ema52SlopePct": -0.47,
-        "dif": -0.111,
-        "dea": -0.753,
-        "hist": 0.641,
+        "ema52": 63.11,
+        "distToEma52Pct": 0.31,
+        "ema52SlopePct": -0.48,
+        "dif": -0.121,
+        "dea": -0.755,
+        "hist": 0.633,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -22173,31 +22173,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 63.44,
-          "ema52": 63.12,
-          "dif": -0.111,
-          "dea": -0.753,
-          "hist": 0.641
+          "close": 63.31,
+          "ema52": 63.11,
+          "dif": -0.121,
+          "dea": -0.755,
+          "hist": 0.633
         }
       ]
     },
     {
       "symbol": "NKE",
       "isWatchlist": false,
-      "price": 32.22,
-      "changePct": -25.4,
-      "rsi14": 33.1,
+      "price": 32.3,
+      "changePct": -25.21,
+      "rsi14": 33.3,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-9.89%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "forecastSummary": "股价受压于 EMA52 (-9.67%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
         "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
         "ema52": 35.76,
-        "distToEma52Pct": -9.89,
-        "ema52SlopePct": -1.75,
-        "dif": -1.069,
-        "dea": -0.863,
-        "hist": -0.206,
+        "distToEma52Pct": -9.67,
+        "ema52SlopePct": -1.74,
+        "dif": -1.062,
+        "dea": -0.862,
+        "hist": -0.2,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -22677,31 +22677,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 32.22,
+          "close": 32.3,
           "ema52": 35.76,
-          "dif": -1.069,
-          "dea": -0.863,
-          "hist": -0.206
+          "dif": -1.062,
+          "dea": -0.862,
+          "hist": -0.2
         }
       ]
     },
     {
       "symbol": "NOW",
       "isWatchlist": false,
-      "price": 77.86,
-      "changePct": -16.29,
-      "rsi14": 29.4,
+      "price": 77.68,
+      "changePct": -16.48,
+      "rsi14": 29.2,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-21.33%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-21.51%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $98.97 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 98.97,
-        "distToEma52Pct": -21.33,
+        "distToEma52Pct": -21.51,
         "ema52SlopePct": -4.26,
-        "dif": -7.114,
-        "dea": -8.058,
-        "hist": 0.944,
+        "dif": -7.129,
+        "dea": -8.061,
+        "hist": 0.932,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -23181,31 +23181,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 77.86,
+          "close": 77.68,
           "ema52": 98.97,
-          "dif": -7.114,
-          "dea": -8.058,
-          "hist": 0.944
+          "dif": -7.129,
+          "dea": -8.061,
+          "hist": 0.932
         }
       ]
     },
     {
       "symbol": "NVO",
       "isWatchlist": false,
-      "price": 38.92,
-      "changePct": -15.17,
-      "rsi14": 36.2,
+      "price": 38.89,
+      "changePct": -15.25,
+      "rsi14": 35.9,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-3.8%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "forecastSummary": "股价受压于 EMA52 (-3.89%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
         "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
         "ema52": 40.46,
-        "distToEma52Pct": -3.8,
-        "ema52SlopePct": -0.73,
-        "dif": -0.372,
+        "distToEma52Pct": -3.89,
+        "ema52SlopePct": -0.74,
+        "dif": -0.375,
         "dea": -0.101,
-        "hist": -0.271,
+        "hist": -0.274,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -23685,31 +23685,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 38.92,
+          "close": 38.88,
           "ema52": 40.46,
-          "dif": -0.372,
+          "dif": -0.375,
           "dea": -0.101,
-          "hist": -0.271
+          "hist": -0.274
         }
       ]
     },
     {
       "symbol": "ORCL",
       "isWatchlist": false,
-      "price": 117.2,
-      "changePct": -33.06,
-      "rsi14": 60.3,
+      "price": 117.27,
+      "changePct": -33.02,
+      "rsi14": 60.4,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-0.19%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-0.13%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $117.42 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 117.42,
-        "distToEma52Pct": -0.19,
+        "distToEma52Pct": -0.13,
         "ema52SlopePct": 0.16,
-        "dif": -0.011,
-        "dea": -3.167,
-        "hist": 3.156,
+        "dif": -0.006,
+        "dea": -3.166,
+        "hist": 3.16,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -24189,31 +24189,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 117.19,
+          "close": 117.26,
           "ema52": 117.42,
-          "dif": -0.011,
-          "dea": -3.167,
-          "hist": 3.156
+          "dif": -0.006,
+          "dea": -3.166,
+          "hist": 3.16
         }
       ]
     },
     {
       "symbol": "OXY",
       "isWatchlist": false,
-      "price": 52.38,
-      "changePct": 0.73,
-      "rsi14": 35.5,
+      "price": 52.28,
+      "changePct": 0.53,
+      "rsi14": 35,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-4.74%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-4.92%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $54.98 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 54.98,
-        "distToEma52Pct": -4.74,
+        "distToEma52Pct": -4.92,
         "ema52SlopePct": -1.78,
-        "dif": -1.744,
-        "dea": -1.83,
-        "hist": 0.085,
+        "dif": -1.753,
+        "dea": -1.831,
+        "hist": 0.079,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -24693,31 +24693,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 52.38,
+          "close": 52.28,
           "ema52": 54.98,
-          "dif": -1.744,
-          "dea": -1.83,
-          "hist": 0.085
+          "dif": -1.753,
+          "dea": -1.831,
+          "hist": 0.079
         }
       ]
     },
     {
       "symbol": "PANW",
       "isWatchlist": false,
-      "price": 492.42,
-      "changePct": 71.93,
-      "rsi14": 72.4,
+      "price": 492.66,
+      "changePct": 72.02,
+      "rsi14": 72.5,
       "macdEma52": {
         "signal": "多头共振上行",
         "bias": "Bullish",
-        "forecastSummary": "股价稳居 EMA52 (+22.33%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
-        "counterWarning": "反方提示：股价偏离 EMA52 已达 +22.33%，乖离率偏大，谨防高位获利回吐向均线回踩。",
-        "ema52": 402.54,
-        "distToEma52Pct": 22.33,
-        "ema52SlopePct": 4.23,
-        "dif": 30.316,
-        "dea": 26.159,
-        "hist": 4.157,
+        "forecastSummary": "股价稳居 EMA52 (+22.39%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
+        "counterWarning": "反方提示：股价偏离 EMA52 已达 +22.39%，乖离率偏大，谨防高位获利回吐向均线回踩。",
+        "ema52": 402.55,
+        "distToEma52Pct": 22.39,
+        "ema52SlopePct": 4.24,
+        "dif": 30.335,
+        "dea": 26.163,
+        "hist": 4.173,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -25197,31 +25197,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 492.42,
-          "ema52": 402.54,
-          "dif": 30.316,
-          "dea": 26.159,
-          "hist": 4.157
+          "close": 492.66,
+          "ema52": 402.55,
+          "dif": 30.335,
+          "dea": 26.163,
+          "hist": 4.173
         }
       ]
     },
     {
       "symbol": "QCOM",
       "isWatchlist": false,
-      "price": 158.89,
-      "changePct": -28.4,
-      "rsi14": 44.9,
+      "price": 158.72,
+      "changePct": -28.47,
+      "rsi14": 44.8,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-4.68%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $166.7 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 166.7,
-        "distToEma52Pct": -4.68,
+        "forecastSummary": "股价仍处 EMA52 下方 (-4.78%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $166.69 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 166.69,
+        "distToEma52Pct": -4.78,
         "ema52SlopePct": -0.39,
-        "dif": -2.063,
-        "dea": -3.054,
-        "hist": 0.991,
+        "dif": -2.077,
+        "dea": -3.057,
+        "hist": 0.98,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -25701,31 +25701,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 158.89,
-          "ema52": 166.7,
-          "dif": -2.063,
-          "dea": -3.054,
-          "hist": 0.991
+          "close": 158.72,
+          "ema52": 166.69,
+          "dif": -2.077,
+          "dea": -3.057,
+          "hist": 0.98
         }
       ]
     },
     {
       "symbol": "RTX",
       "isWatchlist": false,
-      "price": 205.88,
-      "changePct": 13.23,
-      "rsi14": 53.7,
+      "price": 205.83,
+      "changePct": 13.2,
+      "rsi14": 53.6,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
         "ema52": 199.09,
-        "distToEma52Pct": 3.41,
+        "distToEma52Pct": 3.38,
         "ema52SlopePct": 0.25,
-        "dif": 1.513,
-        "dea": 1.597,
-        "hist": -0.084,
+        "dif": 1.509,
+        "dea": 1.596,
+        "hist": -0.087,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -26205,31 +26205,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 205.88,
+          "close": 205.82,
           "ema52": 199.09,
-          "dif": 1.513,
-          "dea": 1.597,
-          "hist": -0.084
+          "dif": 1.509,
+          "dea": 1.596,
+          "hist": -0.087
         }
       ]
     },
     {
       "symbol": "SBUX",
       "isWatchlist": false,
-      "price": 103.38,
-      "changePct": 3.22,
-      "rsi14": 32.1,
+      "price": 103.03,
+      "changePct": 2.88,
+      "rsi14": 31.5,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-1.05%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $104.48 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 104.48,
-        "distToEma52Pct": -1.05,
-        "ema52SlopePct": -0.29,
-        "dif": -0.728,
-        "dea": -0.166,
-        "hist": -0.562,
+        "forecastSummary": "股价仍处 EMA52 下方 (-1.37%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $104.46 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 104.46,
+        "distToEma52Pct": -1.37,
+        "ema52SlopePct": -0.3,
+        "dif": -0.755,
+        "dea": -0.171,
+        "hist": -0.584,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -26709,31 +26709,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 103.38,
-          "ema52": 104.48,
-          "dif": -0.728,
-          "dea": -0.166,
-          "hist": -0.562
+          "close": 103.03,
+          "ema52": 104.46,
+          "dif": -0.755,
+          "dea": -0.171,
+          "hist": -0.584
         }
       ]
     },
     {
       "symbol": "SCHW",
       "isWatchlist": false,
-      "price": 94.87,
-      "changePct": 3.09,
-      "rsi14": 56.6,
+      "price": 94.66,
+      "changePct": 2.86,
+      "rsi14": 56.1,
       "macdEma52": {
         "signal": "刚金叉启动",
         "bias": "Bullish",
-        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (93.47) 附近/上方，短线动能刚启动，偏多看涨。",
-        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($93.47) 作为止损参考。",
-        "ema52": 93.47,
-        "distToEma52Pct": 1.5,
+        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (93.46) 附近/上方，短线动能刚启动，偏多看涨。",
+        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($93.46) 作为止损参考。",
+        "ema52": 93.46,
+        "distToEma52Pct": 1.29,
         "ema52SlopePct": -0.17,
-        "dif": 0.057,
-        "dea": -0.305,
-        "hist": 0.362,
+        "dif": 0.04,
+        "dea": -0.308,
+        "hist": 0.349,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": true
@@ -27213,31 +27213,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 94.87,
-          "ema52": 93.47,
-          "dif": 0.057,
-          "dea": -0.305,
-          "hist": 0.362
+          "close": 94.66,
+          "ema52": 93.46,
+          "dif": 0.04,
+          "dea": -0.308,
+          "hist": 0.349
         }
       ]
     },
     {
       "symbol": "SLB",
       "isWatchlist": false,
-      "price": 46.25,
-      "changePct": -3.56,
-      "rsi14": 37.8,
+      "price": 46.19,
+      "changePct": -3.68,
+      "rsi14": 37.6,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-3.99%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-4.11%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $48.16 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 48.16,
-        "distToEma52Pct": -3.99,
-        "ema52SlopePct": -1.58,
-        "dif": -1.36,
-        "dea": -1.399,
-        "hist": 0.039,
+        "distToEma52Pct": -4.11,
+        "ema52SlopePct": -1.59,
+        "dif": -1.365,
+        "dea": -1.4,
+        "hist": 0.035,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -27717,31 +27717,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 46.24,
+          "close": 46.19,
           "ema52": 48.16,
-          "dif": -1.36,
-          "dea": -1.399,
-          "hist": 0.039
+          "dif": -1.365,
+          "dea": -1.4,
+          "hist": 0.035
         }
       ]
     },
     {
       "symbol": "SMCI",
       "isWatchlist": false,
-      "price": 25.53,
-      "changePct": -28.02,
-      "rsi14": 49.8,
+      "price": 25.63,
+      "changePct": -27.72,
+      "rsi14": 50.2,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-7.39%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $27.56 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 27.56,
-        "distToEma52Pct": -7.39,
-        "ema52SlopePct": -1.68,
-        "dif": -0.733,
-        "dea": -1.453,
-        "hist": 0.72,
+        "forecastSummary": "股价仍处 EMA52 下方 (-7.03%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $27.57 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 27.57,
+        "distToEma52Pct": -7.03,
+        "ema52SlopePct": -1.66,
+        "dif": -0.725,
+        "dea": -1.452,
+        "hist": 0.727,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -28221,31 +28221,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 25.52,
-          "ema52": 27.56,
-          "dif": -0.733,
-          "dea": -1.453,
-          "hist": 0.72
+          "close": 25.63,
+          "ema52": 27.57,
+          "dif": -0.725,
+          "dea": -1.452,
+          "hist": 0.727
         }
       ]
     },
     {
       "symbol": "SNOW",
       "isWatchlist": false,
-      "price": 292.5,
-      "changePct": 29.09,
-      "rsi14": 47.5,
+      "price": 292.79,
+      "changePct": 29.22,
+      "rsi14": 47.6,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-0.69%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $294.52 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 294.52,
-        "distToEma52Pct": -0.69,
+        "forecastSummary": "股价仍处 EMA52 下方 (-0.59%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $294.53 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 294.53,
+        "distToEma52Pct": -0.59,
         "ema52SlopePct": -0.3,
-        "dif": -0.848,
-        "dea": -3.22,
-        "hist": 2.372,
+        "dif": -0.825,
+        "dea": -3.215,
+        "hist": 2.391,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -28725,31 +28725,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 292.5,
-          "ema52": 294.52,
-          "dif": -0.848,
-          "dea": -3.22,
-          "hist": 2.372
+          "close": 292.79,
+          "ema52": 294.53,
+          "dif": -0.825,
+          "dea": -3.215,
+          "hist": 2.391
         }
       ]
     },
     {
       "symbol": "TMO",
       "isWatchlist": false,
-      "price": 719.44,
-      "changePct": 55.05,
-      "rsi14": 56,
+      "price": 719.15,
+      "changePct": 54.98,
+      "rsi14": 55.8,
       "macdEma52": {
         "signal": "多头共振上行",
         "bias": "Bullish",
-        "forecastSummary": "股价稳居 EMA52 (+5.16%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
+        "forecastSummary": "股价稳居 EMA52 (+5.12%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
         "counterWarning": "反方提示：多头趋势中需防 MACD 红柱后续缩量背离，若收盘跌破 EMA52 则共振破坏。",
-        "ema52": 684.14,
-        "distToEma52Pct": 5.16,
+        "ema52": 684.13,
+        "distToEma52Pct": 5.12,
         "ema52SlopePct": 0.91,
-        "dif": 5.529,
-        "dea": 2.125,
-        "hist": 3.405,
+        "dif": 5.506,
+        "dea": 2.12,
+        "hist": 3.386,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -29229,31 +29229,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 719.43,
-          "ema52": 684.14,
-          "dif": 5.529,
-          "dea": 2.125,
-          "hist": 3.405
+          "close": 719.15,
+          "ema52": 684.13,
+          "dif": 5.506,
+          "dea": 2.12,
+          "hist": 3.386
         }
       ]
     },
     {
       "symbol": "TSM",
       "isWatchlist": false,
-      "price": 342.78,
-      "changePct": -26.7,
-      "rsi14": 40.4,
+      "price": 342.33,
+      "changePct": -26.8,
+      "rsi14": 40.3,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-8.51%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $374.68 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 374.68,
-        "distToEma52Pct": -8.51,
+        "forecastSummary": "股价仍处 EMA52 下方 (-8.63%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $374.66 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 374.66,
+        "distToEma52Pct": -8.63,
         "ema52SlopePct": -1.41,
-        "dif": -9.696,
-        "dea": -13.241,
-        "hist": 3.544,
+        "dif": -9.733,
+        "dea": -13.248,
+        "hist": 3.515,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -29733,31 +29733,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 342.78,
-          "ema52": 374.68,
-          "dif": -9.696,
-          "dea": -13.241,
-          "hist": 3.544
+          "close": 342.33,
+          "ema52": 374.66,
+          "dif": -9.733,
+          "dea": -13.248,
+          "hist": 3.515
         }
       ]
     },
     {
       "symbol": "UBER",
       "isWatchlist": false,
-      "price": 60.94,
-      "changePct": -14.69,
-      "rsi14": 28.1,
+      "price": 60.86,
+      "changePct": -14.8,
+      "rsi14": 27.6,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-6.63%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-6.75%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $65.27 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 65.27,
-        "distToEma52Pct": -6.63,
+        "distToEma52Pct": -6.75,
         "ema52SlopePct": -1.77,
-        "dif": -2.014,
-        "dea": -2.001,
-        "hist": -0.014,
+        "dif": -2.021,
+        "dea": -2.002,
+        "hist": -0.019,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -30237,31 +30237,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 60.94,
+          "close": 60.86,
           "ema52": 65.27,
-          "dif": -2.014,
-          "dea": -2.001,
-          "hist": -0.014
+          "dif": -2.021,
+          "dea": -2.002,
+          "hist": -0.019
         }
       ]
     },
     {
       "symbol": "UNH",
       "isWatchlist": false,
-      "price": 345.71,
-      "changePct": -14.99,
-      "rsi14": 37.1,
+      "price": 344.23,
+      "changePct": -15.36,
+      "rsi14": 36.1,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-6.21%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $368.61 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 368.61,
-        "distToEma52Pct": -6.21,
-        "ema52SlopePct": -1.28,
-        "dif": -8.258,
-        "dea": -9.463,
-        "hist": 1.205,
+        "forecastSummary": "股价仍处 EMA52 下方 (-6.6%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $368.56 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 368.56,
+        "distToEma52Pct": -6.6,
+        "ema52SlopePct": -1.3,
+        "dif": -8.376,
+        "dea": -9.486,
+        "hist": 1.11,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -30741,18 +30741,18 @@
         },
         {
           "date": "2026-12-22",
-          "close": 345.71,
-          "ema52": 368.61,
-          "dif": -8.258,
-          "dea": -9.463,
-          "hist": 1.205
+          "close": 344.23,
+          "ema52": 368.56,
+          "dif": -8.376,
+          "dea": -9.486,
+          "hist": 1.11
         }
       ]
     },
     {
       "symbol": "V",
       "isWatchlist": false,
-      "price": 438.97,
+      "price": 438.96,
       "changePct": 34.4,
       "rsi14": 55.2,
       "macdEma52": {
@@ -30761,11 +30761,11 @@
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
         "ema52": 415.23,
-        "distToEma52Pct": 5.72,
+        "distToEma52Pct": 5.71,
         "ema52SlopePct": 0.7,
-        "dif": 3.836,
+        "dif": 3.835,
         "dea": 4.126,
-        "hist": -0.29,
+        "hist": -0.291,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
@@ -31247,29 +31247,29 @@
           "date": "2026-12-22",
           "close": 438.96,
           "ema52": 415.23,
-          "dif": 3.836,
+          "dif": 3.835,
           "dea": 4.126,
-          "hist": -0.29
+          "hist": -0.291
         }
       ]
     },
     {
       "symbol": "WMT",
       "isWatchlist": false,
-      "price": 122.29,
-      "changePct": 4.36,
-      "rsi14": 33.2,
+      "price": 122.28,
+      "changePct": 4.35,
+      "rsi14": 33.1,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-0.05%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "forecastSummary": "股价仍处 EMA52 下方 (-0.06%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
         "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $122.36 前仍属弱势反抽，切忌重仓抄底。",
         "ema52": 122.36,
-        "distToEma52Pct": -0.05,
+        "distToEma52Pct": -0.06,
         "ema52SlopePct": -0.22,
-        "dif": -1.046,
+        "dif": -1.047,
         "dea": -0.348,
-        "hist": -0.698,
+        "hist": -0.699,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -31749,31 +31749,31 @@
         },
         {
           "date": "2026-12-22",
-          "close": 122.29,
+          "close": 122.28,
           "ema52": 122.36,
-          "dif": -1.046,
+          "dif": -1.047,
           "dea": -0.348,
-          "hist": -0.698
+          "hist": -0.699
         }
       ]
     },
     {
       "symbol": "XOM",
       "isWatchlist": false,
-      "price": 159.25,
-      "changePct": 15,
-      "rsi14": 44.3,
+      "price": 158.96,
+      "changePct": 14.79,
+      "rsi14": 43.8,
       "macdEma52": {
         "signal": "刚金叉启动",
         "bias": "Bullish",
-        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (161.66) 附近/上方，短线动能刚启动，偏多看涨。",
-        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($161.66) 作为止损参考。",
-        "ema52": 161.66,
-        "distToEma52Pct": -1.49,
+        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (161.65) 附近/上方，短线动能刚启动，偏多看涨。",
+        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($161.65) 作为止损参考。",
+        "ema52": 161.65,
+        "distToEma52Pct": -1.67,
         "ema52SlopePct": -1.06,
-        "dif": -3.212,
-        "dea": -3.55,
-        "hist": 0.338,
+        "dif": -3.236,
+        "dea": -3.555,
+        "hist": 0.319,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": false
@@ -32253,11 +32253,11 @@
         },
         {
           "date": "2026-12-22",
-          "close": 159.25,
-          "ema52": 161.66,
-          "dif": -3.212,
-          "dea": -3.55,
-          "hist": 0.338
+          "close": 158.96,
+          "ema52": 161.65,
+          "dif": -3.236,
+          "dea": -3.555,
+          "hist": 0.319
         }
       ]
     }

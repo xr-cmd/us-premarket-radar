@@ -327,7 +327,7 @@ function parseChartSnapshot(symbol, payload) {
   const prevBar = bars[bars.length - 2];
 
   const regularPrice = meta.regularMarketPrice ?? latestBar.close;
-  const prevClose = meta.chartPreviousClose ?? meta.previousClose ?? prevBar.close;
+  const prevClose = prevBar.close;
   const preMarketPrice = meta.preMarketPrice ?? null;
   const effectivePrice = preMarketPrice ?? regularPrice;
 

@@ -1,0 +1,14 @@
+{
+  "watchlist": [
+    "NVDA",
+    "TSLA",
+    "AAPL",
+    "AMD",
+    "PLTR"
+  ],
+  "screening": {
+    "minPrice": 5,
+    "minAvgVolume": 500000,
+    "topCandidatesCount": 16
+  }
+}

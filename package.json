@@ -1,0 +1,15 @@
+{
+  "name": "us-premarket-radar",
+  "version": "1.0.0",
+  "description": "Automated US Pre-Market Adversarial Stock Analysis & Dashboard",
+  "type": "module",
+  "scripts": {
+    "run": "node scripts/run-daily.mjs",
+    "run:force": "node scripts/run-daily.mjs --force",
+    "serve": "node scripts/serve.mjs",
+    "test": "node scripts/test-smoke.mjs"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

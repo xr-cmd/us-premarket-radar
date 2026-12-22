@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="zh-CN" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>美股盘前对抗雷达 · US Pre-Market Radar</title>
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand-group">
+        <div class="brand-logo" aria-hidden="true">📡</div>
+        <div>
+          <h1>美股盘前对抗雷达 <span class="brand-sub">US Pre-Market Radar</span></h1>
+          <p class="meta-line" id="timestamp-line">正在加载最新盘前报告...</p>
+        </div>
+      </div>
+
+      <div class="topbar-controls">
+        <div class="control-item">
+          <label for="date-select">历史日期</label>
+          <select id="date-select" aria-label="选择报告日期"></select>
+        </div>
+        <span class="regime-badge" id="regime-badge">--</span>
+        <button class="theme-btn" id="theme-toggle" type="button" title="切换深浅色主题">🌙</button>
+      </div>
+    </header>
+
+    <div class="disclaimer-bar">
+      <span>
+        <strong>⚠️ 独立风控声明：</strong>
+        本系统每天美东 <strong>08:30</strong>（开盘前1小时）自动运行「多头策略师 vs 独立反方红队」双阶段对抗分析并追踪历史胜率。所有内容仅供研究参考，不构成任何投资建议。
+      </span>
+      <span class="engine-pill" id="engine-pill">引擎加载中...</span>
+    </div>
+
+    <section class="macro-section" aria-label="宏观大盘脉搏">
+      <div class="kpi-grid" id="macro-kpis"></div>
+
+      <div class="sector-strip-wrap">
+        <div class="section-mini-title">11大标普行业 ETF 盘前/最新表现</div>
+        <div class="sector-strip" id="sector-strip"></div>
+      </div>
+
+      <div class="macro-debate-grid">
+        <article class="debate-box bull-box">
+          <div class="debate-header">
+            <span class="pill pill-bull">🟢 多头与大盘策略师视角</span>
+            <span class="macro-headline" id="macro-headline">--</span>
+          </div>
+          <p class="debate-text" id="macro-bull-thesis">--</p>
+          <ul class="driver-list" id="macro-drivers"></ul>
+        </article>
+
+        <article class="debate-box bear-box">
+          <div class="debate-header">
+            <span class="pill pill-bear">🔴 反方风控官唱反调</span>
+            <span class="risk-score-tag" id="macro-risk-score">风险 --/10</span>
+          </div>
+          <p class="debate-text" id="macro-bear-thesis">--</p>
+          <ul class="driver-list" id="macro-tail-risks"></ul>
+        </article>
+      </div>
+    </section>
+
+    <nav class="tab-nav" role="tablist">
+      <button class="tab-btn active" data-tab="opportunities" role="tab" aria-selected="true">
+        🟢 潜在机会 (附反方拆台) <span class="count-badge" id="count-opp">0</span>
+      </button>
+      <button class="tab-btn" data-tab="avoid" role="tab" aria-selected="false">
+        🚫 避坑名单 (今日不宜碰) <span class="count-badge" id="count-avoid">0</span>
+      </button>
+      <button class="tab-btn" data-tab="scorecard" role="tab" aria-selected="false">
+        📊 历史打脸复盘 (T+1/3/5) <span class="count-badge" id="count-score">0</span>
+      </button>
+      <button class="tab-btn" data-tab="screener" role="tab" aria-selected="false">
+        🔍 量化初筛池 <span class="count-badge" id="count-screener">0</span>
+      </button>
+    </nav>
+
+    <main>
+      <section class="tab-panel active" id="tab-opportunities">
+        <div class="cards-grid" id="opportunities-grid"></div>
+      </section>
+
+      <section class="tab-panel" id="tab-avoid">
+        <div class="cards-grid" id="avoid-grid"></div>
+      </section>
+
+      <section class="tab-panel" id="tab-scorecard">
+        <div class="score-summary-grid" id="scorecard-summary"></div>
+        <div class="table-wrap">
+          <table class="data-table" id="scorecard-table">
+            <thead>
+              <tr>
+                <th>报告日期</th>
+                <th>代码</th>
+                <th>类型</th>
+                <th>终审结论</th>
+                <th>参考价</th>
+                <th>T+1 涨跌</th>
+                <th>T+3 涨跌</th>
+                <th>T+5 涨跌</th>
+                <th>复盘判定</th>
+              </tr>
+            </thead>
+            <tbody id="scorecard-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+
+      <section class="tab-panel" id="tab-screener">
+        <div class="table-wrap">
+          <table class="data-table" id="screener-table">
+            <thead>
+              <tr>
+                <th>代码</th>
+                <th>现价</th>
+                <th>涨跌幅</th>
+                <th>5日涨跌</th>
+                <th>跳空%</th>
+                <th>RVOL</th>
+                <th>RSI(14)</th>
+                <th>ATR%</th>
+                <th>均线位置</th>
+                <th>机会分</th>
+                <th>风险分</th>
+              </tr>
+            </thead>
+            <tbody id="screener-tbody"></tbody>
+          </table>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js" type="module"></script>
+</body>
+</html>

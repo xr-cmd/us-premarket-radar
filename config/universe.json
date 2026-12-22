@@ -1,0 +1,37 @@
+{
+  "macro": [
+    { "symbol": "SPY", "name": "标普500 ETF" },
+    { "symbol": "QQQ", "name": "纳指100 ETF" },
+    { "symbol": "IWM", "name": "罗素2000 ETF" },
+    { "symbol": "DIA", "name": "道指 ETF" },
+    { "symbol": "^VIX", "name": "恐慌指数 VIX" },
+    { "symbol": "^TNX", "name": "10年期美债收益率" },
+    { "symbol": "GC=F", "name": "黄金期货" },
+    { "symbol": "CL=F", "name": "WTI原油" },
+    { "symbol": "BTC-USD", "name": "比特币" }
+  ],
+  "sectors": [
+    { "symbol": "XLK", "name": "科技" },
+    { "symbol": "XLC", "name": "通信服务" },
+    { "symbol": "XLY", "name": "可选消费" },
+    { "symbol": "XLF", "name": "金融" },
+    { "symbol": "XLV", "name": "医疗健康" },
+    { "symbol": "XLI", "name": "工业" },
+    { "symbol": "XLE", "name": "能源" },
+    { "symbol": "XLP", "name": "必需消费" },
+    { "symbol": "XLB", "name": "原材料" },
+    { "symbol": "XLU", "name": "公用事业" },
+    { "symbol": "XLRE", "name": "房地产" }
+  ],
+  "corePool": [
+    "NVDA", "AAPL", "MSFT", "AMZN", "META", "GOOGL", "TSLA", "AMD",
+    "AVGO", "MU", "PLTR", "NFLX", "CRM", "ORCL", "QCOM", "INTC",
+    "SMCI", "ARM", "TSM", "APP", "PANW", "CRWD", "SNOW", "COIN",
+    "MSTR", "HOOD", "ADBE", "NOW", "ANET", "MRVL",
+    "JPM", "GS", "BAC", "MS", "V", "MA", "BLK", "SCHW",
+    "LLY", "UNH", "NVO", "ABBV", "ISRG", "MRK", "TMO",
+    "XOM", "CVX", "OXY", "SLB", "COP",
+    "COST", "WMT", "HD", "MCD", "NKE", "SBUX", "UBER", "ABNB",
+    "CAT", "GE", "BA", "LMT", "RTX", "DE"
+  ]
+}

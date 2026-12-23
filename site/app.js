@@ -289,6 +289,7 @@ function renderMacdEmaChart(stock) {
   for (const d of series) {
     priceVals.push(d.close);
     if (d.ema52 !== null) priceVals.push(d.ema52);
+    if (d.ema104 !== null && d.ema104 !== undefined) priceVals.push(d.ema104);
     if (d.dif !== null) macdVals.push(d.dif);
     if (d.dea !== null) macdVals.push(d.dea);
     if (d.hist !== null) macdVals.push(d.hist);
@@ -321,6 +322,7 @@ function renderMacdEmaChart(stock) {
 
   const closePath = buildPath((p) => p.close, yPrice);
   const emaPath = buildPath((p) => p.ema52, yPrice);
+  const ema104Path = buildPath((p) => p.ema104, yPrice);
   const difPath = buildPath((p) => p.dif, yMacd);
   const deaPath = buildPath((p) => p.dea, yMacd);
 
@@ -353,6 +355,7 @@ function renderMacdEmaChart(stock) {
 
       <path d="${closePath}" fill="none" stroke="#60a5fa" stroke-width="2" />
       <path d="${emaPath}" fill="none" stroke="#f59e0b" stroke-width="2" stroke-dasharray="5,3" />
+      ${ema104Path ? `<path d="${ema104Path}" fill="none" stroke="#a855f7" stroke-width="1.8" stroke-dasharray="2,3" />` : ''}
 
       <line x1="${padL}" y1="${yZero.toFixed(1)}" x2="${W - padR}" y2="${yZero.toFixed(1)}" stroke="var(--border)" />
       <text x="6" y="${botY + 10}" fill="var(--muted)" font-size="10.5" font-family="var(--mono)">+${mAbs.toFixed(2)}</text>
@@ -372,7 +375,7 @@ function renderMacdEmaChart(stock) {
 
   const last = series[series.length - 1];
   const showPoint = (pt) => {
-    readout.textContent = `${pt.date} | 收盘:$${pt.close} | EMA52:${pt.ema52 ?? '--'} | DIF:${pt.dif ?? '--'} | DEA:${pt.dea ?? '--'} | 柱:${pt.hist ?? '--'}`;
+    readout.textContent = `${pt.date} | 收盘:$${pt.close} | EMA52:${pt.ema52 ?? '--'} | EMA104:${pt.ema104 ?? '--'} | DIF:${pt.dif ?? '--'} | DEA:${pt.dea ?? '--'} | 柱:${pt.hist ?? '--'}`;
   };
   showPoint(last);
 
@@ -407,10 +410,13 @@ function renderMacdDetail(stock) {
         </div>
         <div class="metrics-row" style="margin-top:8px">
           <span class="metric-chip">EMA 52: $${m.ema52} (${fmtPct(m.distToEma52Pct)})</span>
+          ${m.ema104 ? `<span class="metric-chip">EMA 104: $${m.ema104} (${fmtPct(m.distToEma104Pct)})</span>` : ''}
           <span class="metric-chip">DIF: ${m.dif}</span>
           <span class="metric-chip">DEA: ${m.dea}</span>
           <span class="metric-chip">MACD柱: ${m.hist}</span>
           <span class="metric-chip">RSI(14): ${stock.rsi14 ?? '--'}</span>
+          ${m.zeroAxisState && m.zeroAxisState !== '远离零轴' ? `<span class="div-badge">${escapeHtml(m.zeroAxisState)}</span>` : ''}
+          ${m.divergence ? `<span class="div-badge">${escapeHtml(m.divergence)}</span>` : ''}
         </div>
       </div>
       <div>${signalBadgeHtml(m)}</div>
@@ -429,8 +435,49 @@ function renderMacdDetail(stock) {
   renderMacdEmaChart(stock);
 }
 
-function initMacdEmaTab(initialData) {
+function renderMtfPanel(mtfStock, activeTimeframe, onSelectTf) {
+  const panel = $('#macd-mtf-panel');
+  if (!mtfStock || !mtfStock.resonance) {
+    panel.innerHTML = '';
+    return;
+  }
+  const r = mtfStock.resonance;
+  const toneClass = r.tone === 'Bullish' ? 'pill-bull' : r.tone === 'Bearish' ? 'pill-bear' : 'pill-warn';
+  const tfs = Object.keys(mtfStock.byTf || {});
+
+  panel.innerHTML = `
+    <div class="mtf-header">
+      <div class="mtf-title">🧭 大周期归零轴 → 次/次次/次次次级别顶部底部确认 (${escapeHtml(mtfStock.symbol)})</div>
+      <span class="pill ${toneClass}">${escapeHtml(r.status)} · 主周期 ${escapeHtml(r.htf)}</span>
+    </div>
+    <div class="mtf-summary">${escapeHtml(r.summary)}</div>
+    <div class="mtf-strip">
+      ${tfs
+        .map((tf) => {
+          const info = mtfStock.byTf[tf];
+          let tag = info.bias === 'Bullish' ? '多' : info.bias === 'Bearish' ? '空' : '震';
+          if (info.divergence?.startsWith('底')) tag = '底背';
+          else if (info.divergence?.startsWith('顶')) tag = '顶背';
+          else if (info.zeroAxisState === '零轴反弹位') tag = '0轴弹';
+          else if (info.zeroAxisState === '零轴反抽位') tag = '0轴压';
+          return `
+            <button type="button" class="mtf-pill tone-${escapeHtml(info.bias)} ${tf === activeTimeframe ? 'active-tf' : ''}" data-tf="${escapeHtml(tf)}">
+              <strong>${escapeHtml(tf.toUpperCase())}</strong>
+              <span class="mtf-sub">${escapeHtml(tag)}</span>
+            </button>`;
+        })
+        .join('')}
+    </div>
+  `;
+
+  panel.querySelectorAll('.mtf-pill').forEach((btn) => {
+    btn.addEventListener('click', () => onSelectTf(btn.dataset.tf));
+  });
+}
+
+function initMacdEmaTab(initialData, mtfData) {
   const timeframeCache = { '1d': initialData };
+  const mtfMap = new Map((mtfData?.stocks || []).map((s) => [s.symbol, s]));
   let activeTimeframe = '1d';
   let stocks = initialData?.stocks || [];
 
@@ -477,7 +524,15 @@ function initMacdEmaTab(initialData) {
   const renderPoolTable = () => {
     const filtered = stocks.filter((s) => {
       const matchSearch = !searchQuery || s.symbol.includes(searchQuery);
-      const matchSignal = activeSignal === 'ALL' || s.macdEma52?.signal === activeSignal;
+      let matchSignal = true;
+      if (activeSignal === 'MTF_BOUNCE') {
+        const res = mtfMap.get(s.symbol)?.resonance;
+        matchSignal = res?.status === '反弹生效' || res?.status === '反抽受阻生效';
+      } else if (activeSignal === 'DIV_TOP') {
+        matchSignal = s.macdEma52?.divergence?.startsWith('顶');
+      } else if (activeSignal !== 'ALL') {
+        matchSignal = s.macdEma52?.signal === activeSignal;
+      }
       return matchSearch && matchSignal;
     });
 
@@ -509,6 +564,7 @@ function initMacdEmaTab(initialData) {
     if (!found) return;
     selectedSymbol = found.symbol;
     selectEl.value = found.symbol;
+    renderMtfPanel(mtfMap.get(found.symbol), activeTimeframe, switchTimeframe);
     renderMacdDetail(found);
     renderQuickPicks();
     renderPoolTable();
@@ -615,10 +671,11 @@ async function init() {
   initTheme();
 
   try {
-    const [indexData, scorecardData, indicatorsData] = await Promise.all([
+    const [indexData, scorecardData, indicatorsData, mtfData] = await Promise.all([
       fetchJson('./data/index.json').catch(() => ({ dates: [] })),
       fetchJson('./data/scorecard.json').catch(() => ({ summary: {}, records: [] })),
-      fetchJson('./data/indicators-1d.json').catch(() => fetchJson('./data/indicators.json')).catch(() => ({ stocks: [] }))
+      fetchJson('./data/indicators-1d.json').catch(() => fetchJson('./data/indicators.json')).catch(() => ({ stocks: [] })),
+      fetchJson('./data/indicators-mtf.json').catch(() => ({ stocks: [] }))
     ]);
 
     const select = $('#date-select');
@@ -635,7 +692,7 @@ async function init() {
     }
 
     renderScorecard(scorecardData);
-    initMacdEmaTab(indicatorsData);
+    initMacdEmaTab(indicatorsData, mtfData);
   } catch (err) {
     $('#timestamp-line').textContent = `加载报告失败: ${err.message}（请先运行 node scripts/run-daily.mjs --force）`;
   }

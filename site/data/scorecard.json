@@ -1,12 +1,109 @@
 {
-  "updatedAt": "2026-12-22T16:35:31.870Z",
+  "updatedAt": "2026-12-23T07:25:31.379Z",
   "summary": {
     "evaluatedOpportunities": 0,
     "opportunityWinRate": null,
     "evaluatedAvoids": 0,
     "avoidHitRate": null,
     "bearSaves": 0,
-    "totalRecords": 0
+    "totalRecords": 8
   },
-  "records": []
+  "records": [
+    {
+      "date": "2026-12-22",
+      "symbol": "TMO",
+      "callType": "机会关注",
+      "verdict": "轻仓试错 / 严守止损",
+      "downgraded": false,
+      "entryPrice": 719.18,
+      "t1ReturnPct": null,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "待验证"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "PLTR",
+      "callType": "机会关注",
+      "verdict": "轻仓试错 / 严守止损",
+      "downgraded": false,
+      "entryPrice": 204.15,
+      "t1ReturnPct": null,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "待验证"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "V",
+      "callType": "机会关注",
+      "verdict": "降级观望",
+      "downgraded": true,
+      "entryPrice": 439.15,
+      "t1ReturnPct": null,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "待验证"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "AMZN",
+      "callType": "机会关注",
+      "verdict": "轻仓试错 / 严守止损",
+      "downgraded": false,
+      "entryPrice": 271.02,
+      "t1ReturnPct": null,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "待验证"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "NVDA",
+      "callType": "风险避坑",
+      "verdict": "危险度 7/10",
+      "downgraded": false,
+      "entryPrice": 135.22,
+      "t1ReturnPct": null,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "待验证"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "MSTR",
+      "callType": "风险避坑",
+      "verdict": "危险度 7/10",
+      "downgraded": false,
+      "entryPrice": 58.79,
+      "t1ReturnPct": null,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "待验证"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "ARM",
+      "callType": "风险避坑",
+      "verdict": "危险度 7/10",
+      "downgraded": false,
+      "entryPrice": 186.15,
+      "t1ReturnPct": null,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "待验证"
+    },
+    {
+      "date": "2026-12-22",
+      "symbol": "TSM",
+      "callType": "风险避坑",
+      "verdict": "危险度 5/10",
+      "downgraded": false,
+      "entryPrice": 341.97,
+      "t1ReturnPct": null,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "待验证"
+    }
+  ]
 }

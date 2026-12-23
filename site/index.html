@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>美股盘前对抗雷达 · US Pre-Market Radar</title>
-  <link rel="stylesheet" href="./styles.css?v=20261223a" />
+  <link rel="stylesheet" href="./styles.css?v=20261223b" />
 </head>
 <body>
   <div class="app-shell">
@@ -143,8 +143,17 @@
             <button type="button" class="tf-btn" data-tf="15m">15M</button>
             <button type="button" class="tf-btn" data-tf="30m">30M</button>
             <button type="button" class="tf-btn" data-tf="1h">1H</button>
+            <button type="button" class="tf-btn" data-tf="90m">90M</button>
+            <button type="button" class="tf-btn" data-tf="2h">2H</button>
+            <button type="button" class="tf-btn" data-tf="3h">3H</button>
             <button type="button" class="tf-btn" data-tf="4h">4H</button>
+            <button type="button" class="tf-btn" data-tf="6h">6H</button>
+            <button type="button" class="tf-btn" data-tf="8h">8H</button>
             <button type="button" class="tf-btn active" data-tf="1d">1D</button>
+            <button type="button" class="tf-btn" data-tf="2d">2D</button>
+            <button type="button" class="tf-btn" data-tf="3d">3D</button>
+            <button type="button" class="tf-btn" data-tf="4d">4D</button>
+            <button type="button" class="tf-btn" data-tf="5d">5D</button>
           </div>
           <span class="tf-updated-tag" id="macd-tf-updated">周期: 日线 (1D)</span>
         </div>
@@ -157,6 +166,8 @@
           <div class="macd-quick-picks" id="macd-quick-picks"></div>
         </div>
 
+        <div class="mtf-panel" id="macd-mtf-panel"></div>
+
         <div class="macd-detail-card" id="macd-detail-card">
           <div class="empty-state">正在加载 MACD × EMA52 全池指标数据...</div>
         </div>
@@ -165,7 +176,8 @@
           <div class="macd-chart-header">
             <div class="macd-legend">
               <span><i class="dot" style="background:#60a5fa"></i>收盘价</span>
-              <span><i class="dot" style="background:#f59e0b"></i>EMA 52</span>
+              <span><i class="dot" style="background:#f59e0b"></i>EMA 52 (0轴)</span>
+              <span><i class="dot" style="background:#a855f7"></i>EMA 104 (2x目标)</span>
               <span><i class="dot" style="background:#38bdf8"></i>DIF (12,26)</span>
               <span><i class="dot" style="background:#c084fc"></i>DEA (9)</span>
               <span><i class="dot" style="background:#10b981"></i>MACD 柱</span>
@@ -177,6 +189,8 @@
 
         <div class="macd-filter-bar" id="macd-filter-bar">
           <button class="filter-pill active" data-signal="ALL" type="button">全部信号</button>
+          <button class="filter-pill" data-signal="MTF_BOUNCE" type="button">🎯 0轴共振生效</button>
+          <button class="filter-pill" data-signal="DIV_TOP" type="button">🚨 顶背离预警</button>
           <button class="filter-pill" data-signal="多头共振上行" type="button">🟢 多头共振上行</button>
           <button class="filter-pill" data-signal="刚金叉启动" type="button">🚀 刚金叉启动</button>
           <button class="filter-pill" data-signal="高位回调预警" type="button">⚠️ 高位回调预警</button>
@@ -206,6 +220,6 @@
     </main>
   </div>
 
-  <script src="./app.js?v=20261223a" type="module"></script>
+  <script src="./app.js?v=20261223b" type="module"></script>
 </body>
 </html>

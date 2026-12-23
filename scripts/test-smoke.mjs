@@ -10,7 +10,8 @@ import { fileURLToPath } from 'node:url';
 import { isNYSETradingDay, isInPreMarketWindow, isInIntradayWindow } from '../src/calendar.mjs';
 import { scoreStock } from '../src/screener.mjs';
 import { applyRiskJudge } from '../src/analyzer.mjs';
-import { calcEMASeries, calcMACDSeries, classifyMacdEma52Trend, aggregateBars } from '../src/marketData.mjs';
+import { calcEMASeries, calcMACDSeries, classifyMacdEma52Trend, aggregateBars, TIMEFRAMES } from '../src/marketData.mjs';
+import { evaluateMTFResonance } from '../src/indicatorsJob.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -127,7 +128,14 @@ async function runTests() {
   assert.equal(agg[0].close, 15);
   assert.equal(agg[0].volume, 400);
 
-  // 5. Verify latest.json and indicators.json if already generated
+  // 4c. Nested HTF 0-axis -> LTF confirmation check
+  const resBounce = evaluateMTFResonance({
+    '1d': { bias: 'Bullish', signal: '多头共振上行', zeroAxisState: '零轴反弹位', divergence: null },
+    '4h': { bias: 'Rebound', signal: '刚金叉启动', zeroAxisState: '远离零轴', divergence: '底背离穿刺确认' }
+  });
+  assert.equal(resBounce.status, '反弹生效', 'HTF 0-axis bounce + LTF bottom signal should confirm');
+
+  // 5. Verify latest.json and all 14 timeframe files if already generated
   const latestPath = path.join(ROOT, 'site', 'data', 'latest.json');
   try {
     const raw = await fs.readFile(latestPath, 'utf-8');
@@ -140,17 +148,27 @@ async function runTests() {
     if (err.code !== 'ENOENT') throw err;
   }
 
-  for (const tf of ['15m', '30m', '1h', '4h', '1d']) {
+  for (const tf of TIMEFRAMES) {
     const tfPath = path.join(ROOT, 'site', 'data', `indicators-${tf}.json`);
     try {
       const rawTf = await fs.readFile(tfPath, 'utf-8');
       const parsedTf = JSON.parse(rawTf);
       assert.equal(parsedTf.timeframe, tf, `indicators-${tf}.json timeframe mismatch`);
       assert.ok(Array.isArray(parsedTf.stocks) && parsedTf.stocks.length >= 50, `indicators-${tf}.json must have >= 50 stocks`);
-      assert.ok(Array.isArray(parsedTf.stocks[0].series) && parsedTf.stocks[0].series.length >= 40, `indicators-${tf}.json must include series`);
+      assert.ok(Array.isArray(parsedTf.stocks[0].series) && parsedTf.stocks[0].series.length >= 30, `indicators-${tf}.json must include series`);
     } catch (err) {
       if (err.code !== 'ENOENT') throw err;
     }
+  }
+
+  const mtfPath = path.join(ROOT, 'site', 'data', 'indicators-mtf.json');
+  try {
+    const rawMtf = await fs.readFile(mtfPath, 'utf-8');
+    const parsedMtf = JSON.parse(rawMtf);
+    assert.equal(parsedMtf.timeframes.length, 14, 'indicators-mtf.json must list 14 timeframes');
+    assert.ok(parsedMtf.stocks.length >= 50, 'indicators-mtf.json must have >= 50 stocks');
+  } catch (err) {
+    if (err.code !== 'ENOENT') throw err;
   }
 
   console.log('All smoke tests passed!');

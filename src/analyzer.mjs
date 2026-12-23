@@ -246,6 +246,14 @@ function runQuantFallback({ macroSnapshots, sectorSnapshots, candidates, newsMap
         risks.push(`MACD×EMA52 发出「${c.macdEma52.signal}」信号（距 EMA52 ${c.macdEma52.distToEma52Pct}%），趋势支撑尚不稳固`);
         severity += 1;
       }
+      if (c.macdEma52?.divergence === '顶背离跌破确认' || c.macdEma52?.divergence === '顶部背离预警') {
+        risks.push(`日线出现「${c.macdEma52.divergence}」，谨防向 EMA104 ($${c.macdEma52.ema104 ?? '--'}) 回踩`);
+        severity += 2;
+      }
+      if (c.macdEma52?.rrToEma104 !== null && c.macdEma52?.rrToEma104 < 1.2) {
+        risks.push(`距 EMA104 目标空间盈亏比仅 ${c.macdEma52.rrToEma104} (<1.2)，存在赢小亏大风险`);
+        severity += 1;
+      }
       if (risks.length === 0) {
         risks.push('若大盘开盘走弱或板块轮动切换，个股独立行情往往难以持续，需防范跟随回撤');
       }

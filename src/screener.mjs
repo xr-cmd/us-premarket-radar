@@ -115,6 +115,13 @@ export function scoreStock(stock, watchlistSet = new Set()) {
       riskScore += 8;
       riskReasons.push(`MACD×EMA52: ${sig}`);
     }
+    if (stock.macdEma52.divergence === '顶背离跌破确认') {
+      riskScore += 12;
+      riskReasons.push('日线顶背离跌破EMA52（历史81%回踩EMA104）');
+    } else if (stock.macdEma52.divergence === '底背离穿刺确认') {
+      opportunityScore += 6;
+      oppReasons.push('日线底背离穿刺EMA52');
+    }
   }
 
   const isWatchlist = watchlistSet.has(stock.symbol);

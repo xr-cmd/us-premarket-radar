@@ -66,8 +66,8 @@ async function main() {
   const poolSymbols = [...new Set([...universe.corePool, ...(watchlistConfig.watchlist || [])])];
   const allSymbols = [...new Set([...macroSymbols, ...sectorSymbols, ...poolSymbols])];
 
-  console.log(`[Radar] 正在拉取 ${allSymbols.length} 个标的的实时/盘前行情与技术指标（含 6 个月历史用于 EMA52/MACD）...`);
-  const snapshotsMap = await fetchQuoteSnapshots(allSymbols, '6mo');
+  console.log(`[Radar] 正在拉取 ${allSymbols.length} 个标的的实时/盘前行情与技术指标（含 1 年历史用于 EMA52/EMA104/MACD）...`);
+  const snapshotsMap = await fetchQuoteSnapshots(allSymbols, '1y');
   console.log(`[Radar] 成功获取 ${snapshotsMap.size} 个标的的数据。`);
 
   const macroSnapshots = universe.macro
@@ -157,7 +157,6 @@ async function main() {
   await generateAllTimeframeIndicators({
     poolSymbols,
     watchlistSet,
-    snapshots1dMap: snapshotsMap,
     dataDir,
     dateStr: ny.dateStr,
     nyFormatted: ny.formatted

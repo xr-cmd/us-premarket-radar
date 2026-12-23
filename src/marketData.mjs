@@ -172,15 +172,22 @@ export function calcMACDSeries(closes, fast = 12, slow = 26, signal = 9) {
   return { dif, dea, hist };
 }
 
+export const TIMEFRAMES = [
+  '15m', '30m', '1h', '90m', '2h', '3h', '4h', '6h', '8h',
+  '1d', '2d', '3d', '4d', '5d'
+];
+
 /**
- * Classify MACD(12,26,9) + EMA 52 trend direction and generate forecast + counter-warning.
+ * Classify MACD(12,26,9) + EMA 52 + EMA 104 trend direction, 0-axis state,
+ * top/bottom divergence, and EMA104 Risk/Reward counter-warning.
  */
-export function classifyMacdEma52Trend(bars, ema52Series, macdSeries) {
+export function classifyMacdEma52Trend(bars, ema52Series, macdSeries, ema104Series = null) {
   const n = bars.length;
   if (n < 5) return null;
 
   const latestClose = bars[n - 1].close;
   const ema52 = ema52Series[n - 1];
+  const ema104 = ema104Series ? ema104Series[n - 1] : null;
   const dif = macdSeries.dif[n - 1];
   const dea = macdSeries.dea[n - 1];
   const hist = macdSeries.hist[n - 1];
@@ -191,8 +198,20 @@ export function classifyMacdEma52Trend(bars, ema52Series, macdSeries) {
 
   const aboveEma52 = latestClose > ema52;
   const distToEma52Pct = ((latestClose - ema52) / ema52) * 100;
+  const distToEma104Pct = ema104 ? ((latestClose - ema104) / ema104) * 100 : null;
   const ema52Prev5 = ema52Series[Math.max(0, n - 6)];
   const ema52SlopePct = ema52Prev5 ? ((ema52 - ema52Prev5) / ema52Prev5) * 100 : 0;
+
+  let zeroAxisState = '远离零轴';
+  if (ema104 !== null) {
+    if (ema52 >= ema104 && distToEma52Pct >= -2.5 && distToEma52Pct <= 2.8) {
+      zeroAxisState = '零轴反弹位';
+    } else if (ema52 < ema104 && distToEma52Pct >= -2.8 && distToEma52Pct <= 2.2) {
+      zeroAxisState = '零轴反抽位';
+    }
+  } else if (Math.abs(distToEma52Pct) <= 2.5) {
+    zeroAxisState = aboveEma52 ? '零轴反弹位' : '零轴反抽位';
+  }
 
   let goldenCross = false;
   let deathCross = false;
@@ -205,6 +224,60 @@ export function classifyMacdEma52Trend(bars, ema52Series, macdSeries) {
     if (prevDif !== null && prevDea !== null && curDif !== null && curDea !== null) {
       if (prevDif <= prevDea && curDif > curDea) goldenCross = true;
       if (prevDif >= prevDea && curDif < curDea) deathCross = true;
+    }
+  }
+
+  // Detect Top / Bottom Divergence over last ~35 bars
+  let divergence = null;
+  let divSwingLow = null;
+  if (n >= 40) {
+    let minIdx1 = n - 1;
+    for (let k = Math.max(0, n - 12); k < n; k++) {
+      if (bars[k].low < bars[minIdx1].low) minIdx1 = k;
+    }
+    let minIdx0 = Math.max(0, minIdx1 - 32);
+    for (let k = Math.max(0, minIdx1 - 32); k <= minIdx1 - 5; k++) {
+      if (bars[k].low < bars[minIdx0].low) minIdx0 = k;
+    }
+    if (
+      minIdx1 - minIdx0 >= 5 &&
+      bars[minIdx1].low < bars[minIdx0].low * 0.995 &&
+      macdSeries.dif[minIdx1] !== null &&
+      macdSeries.dif[minIdx0] !== null &&
+      macdSeries.dif[minIdx1] > macdSeries.dif[minIdx0]
+    ) {
+      divSwingLow = bars[minIdx1].low;
+      divergence = aboveEma52 ? '底背离穿刺确认' : '底部背离酝酿';
+    }
+
+    let maxIdx1 = n - 1;
+    for (let k = Math.max(0, n - 12); k < n; k++) {
+      if (bars[k].high > bars[maxIdx1].high) maxIdx1 = k;
+    }
+    let maxIdx0 = Math.max(0, maxIdx1 - 32);
+    for (let k = Math.max(0, maxIdx1 - 32); k <= maxIdx1 - 5; k++) {
+      if (bars[k].high > bars[maxIdx0].high) maxIdx0 = k;
+    }
+    if (
+      maxIdx1 - maxIdx0 >= 5 &&
+      bars[maxIdx1].high > bars[maxIdx0].high * 1.005 &&
+      macdSeries.dif[maxIdx1] !== null &&
+      macdSeries.dif[maxIdx0] !== null &&
+      macdSeries.dif[maxIdx1] < macdSeries.dif[maxIdx0]
+    ) {
+      divergence = !aboveEma52 ? '顶背离跌破确认' : '顶部背离预警';
+    }
+  }
+
+  let rrToEma104 = null;
+  let rrWarning = '';
+  if (ema104 !== null && latestClose < ema104 && (divergence?.startsWith('底') || !aboveEma52)) {
+    const recentLow = divSwingLow ?? Math.min(...bars.slice(Math.max(0, n - 12)).map((b) => b.low));
+    const reward = ema104 - latestClose;
+    const risk = Math.max(latestClose * 0.015, latestClose - recentLow);
+    rrToEma104 = round(reward / risk, 2);
+    if (rrToEma104 < 1.2) {
+      rrWarning = `⚠️ 距 EMA104 目标位 ($${round(ema104, 2)}) 空间仅 +${round(Math.abs(distToEma104Pct), 2)}%，盈亏比不足 (R:R=${rrToEma104})，谨防赢小亏大！`;
     }
   }
 
@@ -263,14 +336,23 @@ export function classifyMacdEma52Trend(bars, ema52Series, macdSeries) {
     counterWarning = `反方提示：震荡区间内均线反复交叉易产生左右打脸信号，建议等待放量突破方向后再介入。`;
   }
 
+  if (rrWarning) {
+    counterWarning = `${counterWarning} ${rrWarning}`;
+  }
+
   return {
     signal,
     bias,
     forecastSummary,
     counterWarning,
     ema52: round(ema52, 2),
+    ema104: ema104 !== null ? round(ema104, 2) : null,
     distToEma52Pct: round(distToEma52Pct, 2),
+    distToEma104Pct: distToEma104Pct !== null ? round(distToEma104Pct, 2) : null,
     ema52SlopePct: round(ema52SlopePct, 2),
+    zeroAxisState,
+    divergence,
+    rrToEma104,
     dif: round(dif, 3),
     dea: round(dea, 3),
     hist: round(hist, 3),
@@ -353,8 +435,9 @@ function parseChartSnapshot(symbol, payload) {
   const atrPct = calcATRPercent(bars, 14);
 
   const ema52Series = calcEMASeries(closeSeries, 52);
+  const ema104Series = calcEMASeries(closeSeries, 104);
   const macdSeries = calcMACDSeries(closeSeries, 12, 26, 9);
-  const macdEma52 = classifyMacdEma52Trend(bars, ema52Series, macdSeries);
+  const macdEma52 = classifyMacdEma52Trend(bars, ema52Series, macdSeries, ema104Series);
 
   const seriesStart = Math.max(0, bars.length - 60);
   const series60 = [];
@@ -363,6 +446,7 @@ function parseChartSnapshot(symbol, payload) {
       date: bars[i].date,
       close: round(bars[i].close, 2),
       ema52: ema52Series[i] !== null ? round(ema52Series[i], 2) : null,
+      ema104: ema104Series[i] !== null ? round(ema104Series[i], 2) : null,
       dif: macdSeries.dif[i] !== null ? round(macdSeries.dif[i], 3) : null,
       dea: macdSeries.dea[i] !== null ? round(macdSeries.dea[i], 3) : null,
       hist: macdSeries.hist[i] !== null ? round(macdSeries.hist[i], 3) : null
@@ -522,8 +606,9 @@ function buildIndicatorSnapshot(symbol, bars) {
   const closeSeries = bars.map((b) => b.close);
   const rsi14 = calcRSI(closeSeries, 14);
   const ema52Series = calcEMASeries(closeSeries, 52);
+  const ema104Series = calcEMASeries(closeSeries, 104);
   const macdSeries = calcMACDSeries(closeSeries, 12, 26, 9);
-  const macdEma52 = classifyMacdEma52Trend(bars, ema52Series, macdSeries);
+  const macdEma52 = classifyMacdEma52Trend(bars, ema52Series, macdSeries, ema104Series);
   if (!macdEma52) return null;
 
   const seriesStart = Math.max(0, bars.length - 60);
@@ -533,6 +618,7 @@ function buildIndicatorSnapshot(symbol, bars) {
       date: bars[i].date,
       close: round(bars[i].close, 2),
       ema52: ema52Series[i] !== null ? round(ema52Series[i], 2) : null,
+      ema104: ema104Series[i] !== null ? round(ema104Series[i], 2) : null,
       dif: macdSeries.dif[i] !== null ? round(macdSeries.dif[i], 3) : null,
       dea: macdSeries.dea[i] !== null ? round(macdSeries.dea[i], 3) : null,
       hist: macdSeries.hist[i] !== null ? round(macdSeries.hist[i], 3) : null
@@ -771,4 +857,94 @@ export async function fetchTickerNews(tickers) {
   );
 
   return newsMap;
+}
+
+async function fetchRawBarsForSymbol(symbol, interval, range, includeTime = true) {
+  const url = `https://query1.finance.yahoo.com/v8/finance/chart/${encodeURIComponent(
+    symbol
+  )}?interval=${interval}&range=${range}&includePrePost=false`;
+  const json = await fetchJsonWithRetry(url);
+  const result = json?.chart?.result?.[0];
+  if (!result) return [];
+
+  const timestamps = result.timestamp || [];
+  const quote = result.indicators?.quote?.[0] || {};
+  const opens = quote.open || [];
+  const highs = quote.high || [];
+  const lows = quote.low || [];
+  const closes = quote.close || [];
+  const volumes = quote.volume || [];
+
+  const bars = [];
+  for (let k = 0; k < timestamps.length; k++) {
+    const c = closes[k];
+    const h = highs[k];
+    const l = lows[k];
+    const o = opens[k];
+    if (c == null || h == null || l == null || o == null) continue;
+    bars.push({
+      date: formatNYTimestamp(timestamps[k], includeTime),
+      open: o,
+      high: h,
+      low: l,
+      close: c,
+      volume: volumes[k] ?? 0
+    });
+  }
+  return bars;
+}
+
+/**
+ * Fetch 4 base series (15m/1mo, 30m/60d, 60m/1y, 1d/5y) in polite batches
+ * and derive all 14 timeframes:
+ *   15m, 30m, 1h, 90m, 2h, 3h, 4h, 6h, 8h, 1d, 2d, 3d, 4d, 5d
+ * Returns { [tf]: Map<symbol, snapshot> }
+ * @param {string[]} symbols
+ */
+export async function fetchAll14Timeframes(symbols) {
+  const unique = [...new Set(symbols)];
+  const tfMaps = Object.fromEntries(TIMEFRAMES.map((tf) => [tf, new Map()]));
+  const batchSize = 6;
+
+  for (let i = 0; i < unique.length; i += batchSize) {
+    const batch = unique.slice(i, i + batchSize);
+    await Promise.allSettled(
+      batch.map(async (sym) => {
+        const [b15m, b30m, b60m, b1d] = await Promise.all([
+          fetchRawBarsForSymbol(sym, '15m', '1mo', true).catch(() => []),
+          fetchRawBarsForSymbol(sym, '30m', '60d', true).catch(() => []),
+          fetchRawBarsForSymbol(sym, '60m', '1y', true).catch(() => []),
+          fetchRawBarsForSymbol(sym, '1d', '5y', false).catch(() => [])
+        ]);
+
+        const derived = {
+          '15m': b15m,
+          '30m': b30m,
+          '90m': aggregateBars(b30m, 3),
+          '1h': b60m,
+          '2h': aggregateBars(b60m, 2),
+          '3h': aggregateBars(b60m, 3),
+          '4h': aggregateBars(b60m, 4),
+          '6h': aggregateBars(b60m, 6),
+          '8h': aggregateBars(b60m, 8),
+          '1d': b1d,
+          '2d': aggregateBars(b1d, 2),
+          '3d': aggregateBars(b1d, 3),
+          '4d': aggregateBars(b1d, 4),
+          '5d': aggregateBars(b1d, 5)
+        };
+
+        for (const tf of TIMEFRAMES) {
+          const snap = buildIndicatorSnapshot(sym, derived[tf]);
+          if (snap) tfMaps[tf].set(sym, snap);
+        }
+      })
+    );
+
+    if (i + batchSize < unique.length) {
+      await sleep(120);
+    }
+  }
+
+  return tfMaps;
 }

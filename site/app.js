@@ -698,6 +698,70 @@ function sendDesktopNotification(title, body) {
   }
 }
 
+const TV_SYMBOLS = {
+  XAUUSD: 'OANDA:XAUUSD',
+  GLD: 'AMEX:GLD',
+  BTCUSDT: 'BINANCE:BTCUSDT',
+  IBIT: 'NASDAQ:IBIT'
+};
+
+const TV_INTERVALS = {
+  '15m': '15',
+  '30m': '30',
+  '1h': '60',
+  '90m': '90',
+  '2h': '120',
+  '3h': '180',
+  '4h': '240',
+  '6h': '360',
+  '8h': '480',
+  '1d': 'D',
+  '2d': '2D',
+  '3d': '3D',
+  '4d': '4D',
+  '5d': '5D'
+};
+
+let lastTvKey = '';
+
+function renderTradingViewChart(symbol, tf) {
+  const tvSym = TV_SYMBOLS[symbol] || symbol;
+  const tvInt = TV_INTERVALS[tf] || '15';
+  const theme = document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark';
+  const key = `${tvSym}|${tvInt}|${theme}`;
+  if (key === lastTvKey) return;
+  lastTvKey = key;
+
+  const container = $('#gb-tv-chart-container');
+  const titleEl = $('#gb-tv-title');
+  if (titleEl) {
+    titleEl.innerHTML = `<span>📺 TradingView 官方实时行情：<strong>${escapeHtml(tvSym)}</strong> (${escapeHtml(tf.toUpperCase())})</span>`;
+  }
+  if (!container) return;
+  container.innerHTML = '';
+
+  if (typeof window.TradingView !== 'undefined' && window.TradingView.widget) {
+    new window.TradingView.widget({
+      autosize: true,
+      symbol: tvSym,
+      interval: tvInt,
+      timezone: 'Asia/Shanghai',
+      theme,
+      style: '1',
+      locale: 'zh_CN',
+      allow_symbol_change: true,
+      hide_side_toolbar: false,
+      studies: ['MACD@tv-basicstudies', 'MAExp@tv-basicstudies'],
+      container_id: 'gb-tv-chart-container'
+    });
+  } else {
+    const iframeUrl = `https://s.tradingview.com/widgetembed/?symbol=${encodeURIComponent(
+      tvSym
+    )}&interval=${encodeURIComponent(tvInt)}&theme=${theme}&style=1&timezone=Asia%2FShanghai&locale=zh_CN`;
+    container.innerHTML = `<iframe src="${iframeUrl}" style="width:100%;height:100%;border:0" allowfullscreen></iframe>`;
+  }
+}
+
 function initGoldBtcTab(initialData, mtfData) {
   const staticStocksMap = new Map((initialData?.stocks || []).map((s) => [s.symbol, s]));
   const staticMtfMap = new Map((mtfData?.stocks || []).map((s) => [s.symbol, s]));
@@ -705,8 +769,9 @@ function initGoldBtcTab(initialData, mtfData) {
   const seenSignals = new Set();
   const alertHistory = [];
 
-  let activeSymbol = 'GC=F';
+  let activeSymbol = 'XAUUSD';
   let activeTf = '15m';
+  let useSvgChart = false;
   let countdown = 60;
 
   const summaryGrid = $('#gb-summary-grid');
@@ -763,8 +828,8 @@ function initGoldBtcTab(initialData, mtfData) {
 
   const renderSummaryCards = () => {
     const cards = [
-      { sym: 'GC=F', title: '🥇 黄金期货 (Gold)', sub: 'GC=F' },
-      { sym: 'BTC-USD', title: '₿ 比特币现货 (Bitcoin)', sub: 'BTC-USD' }
+      { sym: 'XAUUSD', title: '🥇 黄金现货 OANDA', sub: 'XAUUSD' },
+      { sym: 'BTCUSDT', title: '₿ 比特币 Binance', sub: 'BTCUSDT' }
     ];
 
     summaryGrid.innerHTML = cards
@@ -851,6 +916,9 @@ function initGoldBtcTab(initialData, mtfData) {
     if (stock) {
       renderMacdDetail(stock, '#gb-detail-card', '#gb-chart-wrap', '#gb-hover-readout');
     }
+    if (!useSvgChart) {
+      renderTradingViewChart(activeSymbol, activeTf);
+    }
   };
 
   const processAlerts = (mtfPayload) => {
@@ -903,8 +971,8 @@ function initGoldBtcTab(initialData, mtfData) {
       return;
     }
 
-    lastScanEl.textContent = '正在实时扫描 GC=F & BTC-USD 全 14 周期...';
-    const targets = [...new Set(['GC=F', 'BTC-USD', activeSymbol])];
+    lastScanEl.textContent = '正在实时扫描 XAUUSD & BTCUSDT 全 14 周期...';
+    const targets = [...new Set(['XAUUSD', 'BTCUSDT', activeSymbol])];
     await Promise.allSettled(
       targets.map(async (sym) => {
         const tfParam = sym === activeSymbol ? activeTf : '15m';
@@ -943,6 +1011,21 @@ function initGoldBtcTab(initialData, mtfData) {
     countdown = 60;
     refreshLive();
   });
+
+  const chartModeBtn = $('#gb-chart-mode-btn');
+  const tvWrap = $('#gb-tv-chart-wrap');
+  const svgBox = $('#gb-svg-box');
+  if (chartModeBtn) {
+    chartModeBtn.addEventListener('click', () => {
+      useSvgChart = !useSvgChart;
+      tvWrap.classList.toggle('hidden', useSvgChart);
+      svgBox.classList.toggle('hidden', !useSvgChart);
+      chartModeBtn.textContent = useSvgChart ? '📺 切回 TradingView 官方图' : '📊 切换简洁 SVG 图';
+      if (!useSvgChart) {
+        renderTradingViewChart(activeSymbol, activeTf);
+      }
+    });
+  }
 
   setInterval(() => {
     if (!autoCheck.checked) {

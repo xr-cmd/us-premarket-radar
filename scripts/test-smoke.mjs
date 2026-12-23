@@ -175,8 +175,8 @@ async function runTests() {
     const parsedMtf = JSON.parse(rawMtf);
     assert.equal(parsedMtf.timeframes.length, 14, 'indicators-mtf.json must list 14 timeframes');
     assert.ok(parsedMtf.stocks.length >= 50, 'indicators-mtf.json must have >= 50 stocks');
-    assert.ok(parsedMtf.stocks.some((s) => s.symbol === 'GC=F'), 'indicators-mtf.json must include GC=F');
-    assert.ok(parsedMtf.stocks.some((s) => s.symbol === 'BTC-USD'), 'indicators-mtf.json must include BTC-USD');
+    assert.ok(parsedMtf.stocks.some((s) => s.symbol === 'XAUUSD'), 'indicators-mtf.json must include XAUUSD');
+    assert.ok(parsedMtf.stocks.some((s) => s.symbol === 'BTCUSDT'), 'indicators-mtf.json must include BTCUSDT');
   } catch (err) {
     if (err.code !== 'ENOENT') throw err;
   }

@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>美股盘前对抗雷达 · US Pre-Market Radar</title>
-  <link rel="stylesheet" href="./styles.css?v=20261223d" />
+  <link rel="stylesheet" href="./styles.css?v=20261223e" />
 </head>
 <body>
   <div class="app-shell">
@@ -256,9 +256,9 @@
 
         <div class="tf-bar">
           <div class="gb-asset-switcher" id="gb-asset-switcher">
-            <button type="button" class="quick-chip active" data-sym="GC=F">🥇 黄金期货 GC=F</button>
+            <button type="button" class="quick-chip active" data-sym="XAUUSD">🥇 黄金 XAUUSD (OANDA)</button>
             <button type="button" class="quick-chip" data-sym="GLD">🥇 黄金ETF GLD</button>
-            <button type="button" class="quick-chip" data-sym="BTC-USD">₿ 比特币 BTC-USD</button>
+            <button type="button" class="quick-chip" data-sym="BTCUSDT">₿ 比特币 BTCUSDT (Binance)</button>
             <button type="button" class="quick-chip" data-sym="IBIT">₿ 比特币ETF IBIT</button>
           </div>
           <div class="tf-switcher" id="gb-tf-switcher" role="group" aria-label="选择黄金/比特币K线周期">
@@ -285,22 +285,34 @@
 
         <div class="macd-chart-box">
           <div class="macd-chart-header">
-            <div class="macd-legend">
-              <span><i class="dot" style="background:#60a5fa"></i>收盘价</span>
-              <span><i class="dot" style="background:#f59e0b"></i>EMA 52 (0轴)</span>
-              <span><i class="dot" style="background:#a855f7"></i>EMA 104 (2x目标)</span>
-              <span><i class="dot" style="background:#38bdf8"></i>DIF (12,26)</span>
-              <span><i class="dot" style="background:#c084fc"></i>DEA (9)</span>
-              <span><i class="dot" style="background:#10b981"></i>MACD 柱</span>
+            <div class="macd-legend" id="gb-tv-title">
+              <span>📺 TradingView 官方实时行情图表（含 MACD + EMA52 + EMA104）</span>
             </div>
-            <div class="macd-hover-readout" id="gb-hover-readout">移动鼠标至图表可查看精确数值</div>
+            <button type="button" class="live-action-btn" id="gb-chart-mode-btn">📊 切换简洁 SVG 图</button>
           </div>
-          <div class="macd-chart-wrap" id="gb-chart-wrap"></div>
+          <div class="tv-chart-wrap" id="gb-tv-chart-wrap">
+            <div id="gb-tv-chart-container" style="width:100%;height:100%"></div>
+          </div>
+          <div class="hidden" id="gb-svg-box">
+            <div class="macd-chart-header" style="margin-top:8px">
+              <div class="macd-legend">
+                <span><i class="dot" style="background:#60a5fa"></i>收盘价</span>
+                <span><i class="dot" style="background:#f59e0b"></i>EMA 52 (0轴)</span>
+                <span><i class="dot" style="background:#a855f7"></i>EMA 104 (2x目标)</span>
+                <span><i class="dot" style="background:#38bdf8"></i>DIF (12,26)</span>
+                <span><i class="dot" style="background:#c084fc"></i>DEA (9)</span>
+                <span><i class="dot" style="background:#10b981"></i>MACD 柱</span>
+              </div>
+              <div class="macd-hover-readout" id="gb-hover-readout">移动鼠标至图表可查看精确数值</div>
+            </div>
+            <div class="macd-chart-wrap" id="gb-chart-wrap"></div>
+          </div>
         </div>
       </section>
     </main>
   </div>
 
-  <script src="./app.js?v=20261223d" type="module"></script>
+  <script src="https://s3.tradingview.com/tv.js"></script>
+  <script src="./app.js?v=20261223e" type="module"></script>
 </body>
 </html>

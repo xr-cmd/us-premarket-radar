@@ -125,9 +125,50 @@ const TF_SOURCE = {
   '5d': { interval: '1d', range: '5y', agg: 5, time: false }
 };
 
+const BINANCE_PROXY_MAP = {
+  BTCUSDT: 'BTCUSDT',
+  'BTC-USD': 'BTCUSDT',
+  XAUUSD: 'PAXGUSDT'
+};
+
+async function fetchBinanceBars(binanceSym, interval, limit = 500, includeTime = true) {
+  const url = `https://data-api.binance.vision/api/v3/klines?symbol=${encodeURIComponent(
+    binanceSym
+  )}&interval=${interval}&limit=${limit}`;
+  const res = await fetch(url, { headers: { Accept: 'application/json' } });
+  if (!res.ok) throw new Error(`Binance HTTP ${res.status}`);
+  const json = await res.json();
+  if (!Array.isArray(json)) return [];
+  return json.map((k) => ({
+    date: formatNYTimestamp(Math.floor(k[0] / 1000), includeTime),
+    open: Number(k[1]),
+    high: Number(k[2]),
+    low: Number(k[3]),
+    close: Number(k[4]),
+    volume: Number(k[5]) || 0
+  }));
+}
+
+async function resolveSourceBars(symbol, interval, yahooRange, binanceLimit, includeTime = true) {
+  const binanceSym = BINANCE_PROXY_MAP[symbol];
+  if (binanceSym) {
+    const bInterval = interval === '60m' ? '1h' : interval;
+    try {
+      const bars = await fetchBinanceBars(binanceSym, bInterval, binanceLimit, includeTime);
+      if (bars.length >= 60) return bars;
+    } catch {
+      // Fallback below
+    }
+    const fallbackSym = symbol === 'XAUUSD' ? 'GC=F' : symbol === 'BTCUSDT' ? 'BTC-USD' : symbol;
+    return await fetchYahooBars(fallbackSym, interval, yahooRange, includeTime);
+  }
+  return await fetchYahooBars(symbol, interval, yahooRange, includeTime);
+}
+
 async function computeSingleTimeframe(symbol, tf) {
   const cfg = TF_SOURCE[tf] || TF_SOURCE['1d'];
-  const raw = await fetchYahooBars(symbol, cfg.interval, cfg.range, cfg.time);
+  const limit = cfg.interval === '60m' || cfg.interval === '1d' ? 1000 : 500;
+  const raw = await resolveSourceBars(symbol, cfg.interval, cfg.range, limit, cfg.time);
   const bars = cfg.agg > 1 ? aggregateBars(raw, cfg.agg) : raw;
   const snap = buildIndicatorSnapshot(symbol, bars);
   if (!snap) throw new Error(`Insufficient bars for ${symbol} (${tf})`);
@@ -142,10 +183,10 @@ async function computeSingleTimeframe(symbol, tf) {
 
 async function computeFullMTF(symbol, focusTf = '15m') {
   const [b15m, b30m, b60m, b1d] = await Promise.all([
-    fetchYahooBars(symbol, '15m', '1mo', true).catch(() => []),
-    fetchYahooBars(symbol, '30m', '60d', true).catch(() => []),
-    fetchYahooBars(symbol, '60m', '1y', true).catch(() => []),
-    fetchYahooBars(symbol, '1d', '5y', false).catch(() => [])
+    resolveSourceBars(symbol, '15m', '1mo', 500, true).catch(() => []),
+    resolveSourceBars(symbol, '30m', '60d', 500, true).catch(() => []),
+    resolveSourceBars(symbol, '60m', '1y', 1000, true).catch(() => []),
+    resolveSourceBars(symbol, '1d', '5y', 1000, false).catch(() => [])
   ]);
 
   const derived = {
@@ -263,7 +304,7 @@ export default {
   async scheduled(_event, env, ctx) {
     const runScan = async () => {
       if (!env.TELEGRAM_BOT_TOKEN && !env.DISCORD_WEBHOOK_URL) return;
-      const targets = ['GC=F', 'BTC-USD'];
+      const targets = ['XAUUSD', 'BTCUSDT'];
       const lines = [];
 
       for (const sym of targets) {

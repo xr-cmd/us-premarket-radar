@@ -901,6 +901,41 @@ async function fetchRawBarsForSymbol(symbol, interval, range, includeTime = true
  * Returns { [tf]: Map<symbol, snapshot> }
  * @param {string[]} symbols
  */
+const BINANCE_PROXY_MAP = {
+  BTCUSDT: 'BTCUSDT',
+  'BTC-USD': 'BTCUSDT',
+  XAUUSD: 'PAXGUSDT'
+};
+
+async function fetchBinanceBars(binanceSym, interval, limit = 500, includeTime = true) {
+  const url = `https://data-api.binance.vision/api/v3/klines?symbol=${encodeURIComponent(
+    binanceSym
+  )}&interval=${interval}&limit=${limit}`;
+  const json = await fetchJsonWithRetry(url);
+  if (!Array.isArray(json)) return [];
+  return json.map((k) => ({
+    date: formatNYTimestamp(Math.floor(k[0] / 1000), includeTime),
+    open: Number(k[1]),
+    high: Number(k[2]),
+    low: Number(k[3]),
+    close: Number(k[4]),
+    volume: Number(k[5]) || 0
+  }));
+}
+
+async function fetchBaseBars(sym, interval, yahooRange, binanceLimit, includeTime) {
+  const binanceSym = BINANCE_PROXY_MAP[sym];
+  if (binanceSym) {
+    const bInterval = interval === '60m' ? '1h' : interval;
+    const bars = await fetchBinanceBars(binanceSym, bInterval, binanceLimit, includeTime).catch(() => []);
+    if (bars.length >= 60) return bars;
+    // Fallback for XAUUSD -> GC=F on Yahoo if Binance unavailable
+    const fallbackSym = sym === 'XAUUSD' ? 'GC=F' : sym === 'BTCUSDT' ? 'BTC-USD' : sym;
+    return await fetchRawBarsForSymbol(fallbackSym, interval, yahooRange, includeTime).catch(() => []);
+  }
+  return await fetchRawBarsForSymbol(sym, interval, yahooRange, includeTime).catch(() => []);
+}
+
 export async function fetchAll14Timeframes(symbols) {
   const unique = [...new Set(symbols)];
   const tfMaps = Object.fromEntries(TIMEFRAMES.map((tf) => [tf, new Map()]));
@@ -911,10 +946,10 @@ export async function fetchAll14Timeframes(symbols) {
     await Promise.allSettled(
       batch.map(async (sym) => {
         const [b15m, b30m, b60m, b1d] = await Promise.all([
-          fetchRawBarsForSymbol(sym, '15m', '1mo', true).catch(() => []),
-          fetchRawBarsForSymbol(sym, '30m', '60d', true).catch(() => []),
-          fetchRawBarsForSymbol(sym, '60m', '1y', true).catch(() => []),
-          fetchRawBarsForSymbol(sym, '1d', '5y', false).catch(() => [])
+          fetchBaseBars(sym, '15m', '1mo', 500, true),
+          fetchBaseBars(sym, '30m', '60d', 500, true),
+          fetchBaseBars(sym, '60m', '1y', 1000, true),
+          fetchBaseBars(sym, '1d', '5y', 1000, false)
         ]);
 
         const derived = {

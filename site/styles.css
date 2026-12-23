@@ -996,3 +996,16 @@ select, .theme-btn {
   flex-wrap: wrap;
   gap: 6px;
 }
+
+/* --- TradingView Official Chart --- */
+.tv-chart-wrap {
+  width: 100%;
+  height: 520px;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+.hidden {
+  display: none !important;
+}

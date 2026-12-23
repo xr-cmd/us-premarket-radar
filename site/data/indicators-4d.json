@@ -2,8 +2,8 @@
   "timeframe": "4d",
   "label": "4日线 (4D)",
   "date": "2026-12-23",
-  "nyTimeFormatted": "2026-12-23 05:00 ET",
-  "generatedAtUtc": "2026-12-23T10:00:28.200Z",
+  "nyTimeFormatted": "2026-12-23 08:29 ET",
+  "generatedAtUtc": "2026-12-23T13:29:48.131Z",
   "stocks": [
     {
       "symbol": "AAPL",
@@ -9112,25 +9112,25 @@
     {
       "symbol": "BTCUSDT",
       "isWatchlist": false,
-      "price": 47085.76,
-      "changePct": 0.02,
-      "rsi14": 7.5,
+      "price": 47298.18,
+      "changePct": 0.47,
+      "rsi14": 8,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-31.43%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $68672.72 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 68672.72,
-        "ema104": 74359.45,
-        "distToEma52Pct": -31.43,
-        "distToEma104Pct": -36.68,
-        "ema52SlopePct": -6.39,
+        "forecastSummary": "股价仍处 EMA52 下方 (-31.13%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $68680.74 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 68680.74,
+        "ema104": 74363.49,
+        "distToEma52Pct": -31.13,
+        "distToEma104Pct": -36.4,
+        "ema52SlopePct": -6.38,
         "zeroAxisState": "远离零轴",
         "divergence": null,
-        "rrToEma104": 4.36,
-        "dif": -7952.087,
-        "dea": -5244.291,
-        "hist": -2707.796,
+        "rrToEma104": 4.19,
+        "dif": -7935.142,
+        "dea": -5240.902,
+        "hist": -2694.24,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -9669,12 +9669,12 @@
         },
         {
           "date": "2026-12-22",
-          "close": 47085.76,
-          "ema52": 68672.72,
-          "ema104": 74359.45,
-          "dif": -7952.087,
-          "dea": -5244.291,
-          "hist": -2707.796
+          "close": 47298.18,
+          "ema52": 68680.74,
+          "ema104": 74363.49,
+          "dif": -7935.142,
+          "dea": -5240.902,
+          "hist": -2694.24
         }
       ]
     },
@@ -37562,8 +37562,8 @@
     {
       "symbol": "XAUUSD",
       "isWatchlist": false,
-      "price": 3585.85,
-      "changePct": -1.4,
+      "price": 3585.78,
+      "changePct": -1.41,
       "rsi14": 32,
       "macdEma52": {
         "signal": "底部酝酿反弹",
@@ -37578,9 +37578,9 @@
         "zeroAxisState": "远离零轴",
         "divergence": null,
         "rrToEma104": 3.07,
-        "dif": -160.802,
-        "dea": -146.781,
-        "hist": -14.021,
+        "dif": -160.808,
+        "dea": -146.782,
+        "hist": -14.026,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
@@ -38119,12 +38119,12 @@
         },
         {
           "date": "2026-12-22",
-          "close": 3585.85,
+          "close": 3585.78,
           "ema52": 4068.04,
           "ema104": 4079.28,
-          "dif": -160.802,
-          "dea": -146.781,
-          "hist": -14.021
+          "dif": -160.808,
+          "dea": -146.782,
+          "hist": -14.026
         }
       ]
     },

@@ -1,7 +1,7 @@
 {
   "date": "2026-12-23",
-  "nyTimeFormatted": "2026-12-23 13:42 ET",
-  "generatedAtUtc": "2026-12-23T18:42:06.359Z",
+  "nyTimeFormatted": "2026-12-23 14:41 ET",
+  "generatedAtUtc": "2026-12-23T19:41:58.289Z",
   "timeframes": [
     "15m",
     "30m",
@@ -22,24 +22,23 @@
     {
       "symbol": "AAPL",
       "isWatchlist": true,
-      "price": 342.59,
-      "changePct": 0.17,
+      "price": 343.03,
+      "changePct": 0.3,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
-        "htf": "2D",
+        "htf": "1D",
         "confirmingLtf": [
-          "6H(次次级别)",
-          "4H(次次级别)"
+          "6H(次级别)"
         ],
         "bullishCount": 2,
         "bearishCount": 0,
-        "summary": "大周期 2D 处于「零轴反弹位」，且小周期 6H(次次级别)、4H(次次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
+        "summary": "大周期 1D 处于「零轴反弹位」，且小周期 6H(次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
       },
       "byTf": {
         "15m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -74,8 +73,8 @@
           "divergence": null
         },
         "4h": {
-          "signal": "底部酝酿反弹",
-          "bias": "Rebound",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -100,7 +99,7 @@
         "2d": {
           "signal": "高位回调预警",
           "bias": "Caution",
-          "zeroAxisState": "零轴反弹位",
+          "zeroAxisState": "远离零轴",
           "divergence": null
         },
         "3d": {
@@ -126,8 +125,8 @@
     {
       "symbol": "AMD",
       "isWatchlist": true,
-      "price": 478.17,
-      "changePct": -5.3,
+      "price": 479,
+      "changePct": -5.14,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -138,20 +137,20 @@
           "8H(次次级别)",
           "6H(次次级别)"
         ],
-        "bullishCount": 1,
+        "bullishCount": 2,
         "bearishCount": 0,
         "summary": "大周期 3D 处于「零轴反弹位」，且小周期 2D(次级别)、1D(次级别)、8H(次次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
       },
       "byTf": {
         "15m": {
-          "signal": "底部酝酿反弹",
-          "bias": "Rebound",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
         "30m": {
-          "signal": "底部酝酿反弹",
-          "bias": "Rebound",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -232,8 +231,8 @@
     {
       "symbol": "NVDA",
       "isWatchlist": true,
-      "price": 139.03,
-      "changePct": -1.7,
+      "price": 138.93,
+      "changePct": -1.77,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -241,20 +240,20 @@
         "confirmingLtf": [
           "4H(底部酝酿反弹)"
         ],
-        "bullishCount": 3,
+        "bullishCount": 1,
         "bearishCount": 1,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 3 个偏多 / 1 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 1 个偏多 / 1 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "30m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -280,13 +279,13 @@
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
           "zeroAxisState": "零轴反抽位",
-          "divergence": "底部背离酝酿"
+          "divergence": null
         },
         "4h": {
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
           "zeroAxisState": "远离零轴",
-          "divergence": "底部背离酝酿"
+          "divergence": null
         },
         "6h": {
           "signal": "底部酝酿反弹",
@@ -298,7 +297,7 @@
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
           "zeroAxisState": "远离零轴",
-          "divergence": null
+          "divergence": "底部背离酝酿"
         },
         "1d": {
           "signal": "底部酝酿反弹",
@@ -335,8 +334,8 @@
     {
       "symbol": "PLTR",
       "isWatchlist": true,
-      "price": 207.85,
-      "changePct": 0.39,
+      "price": 207.55,
+      "changePct": 0.25,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -344,9 +343,9 @@
         "confirmingLtf": [
           "4H(高位回调预警)"
         ],
-        "bullishCount": 7,
+        "bullishCount": 5,
         "bearishCount": 0,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 7 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 5 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
@@ -356,8 +355,8 @@
           "divergence": null
         },
         "30m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -398,8 +397,8 @@
           "divergence": null
         },
         "8h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "远离零轴",
           "divergence": null
         },
@@ -438,8 +437,8 @@
     {
       "symbol": "TSLA",
       "isWatchlist": true,
-      "price": 393.61,
-      "changePct": 0.53,
+      "price": 394.42,
+      "changePct": 0.74,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -504,7 +503,7 @@
           "signal": "刚金叉启动",
           "bias": "Bullish",
           "zeroAxisState": "远离零轴",
-          "divergence": null
+          "divergence": "顶部背离预警"
         },
         "1d": {
           "signal": "刚金叉启动",
@@ -541,8 +540,8 @@
     {
       "symbol": "ABBV",
       "isWatchlist": false,
-      "price": 291.45,
-      "changePct": 1.43,
+      "price": 290.83,
+      "changePct": 1.22,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -550,7 +549,7 @@
         "confirmingLtf": [
           "6H(次级别)"
         ],
-        "bullishCount": 6,
+        "bullishCount": 4,
         "bearishCount": 0,
         "summary": "大周期 1D 处于「零轴反弹位」，且小周期 6H(次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
       },
@@ -562,8 +561,8 @@
           "divergence": null
         },
         "30m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -580,8 +579,8 @@
           "divergence": null
         },
         "2h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -606,7 +605,7 @@
         "8h": {
           "signal": "高位回调预警",
           "bias": "Caution",
-          "zeroAxisState": "远离零轴",
+          "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "1d": {
@@ -644,8 +643,8 @@
     {
       "symbol": "ABNB",
       "isWatchlist": false,
-      "price": 183.63,
-      "changePct": -0.84,
+      "price": 183.35,
+      "changePct": -0.99,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -668,7 +667,7 @@
         "30m": {
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
-          "zeroAxisState": "零轴反弹位",
+          "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
         "1h": {
@@ -748,8 +747,8 @@
     {
       "symbol": "ADBE",
       "isWatchlist": false,
-      "price": 204.79,
-      "changePct": 1.08,
+      "price": 204.73,
+      "changePct": 1.04,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -757,14 +756,14 @@
         "confirmingLtf": [
           "4H(底部酝酿反弹)"
         ],
-        "bullishCount": 1,
+        "bullishCount": 0,
         "bearishCount": 3,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 1 个偏多 / 3 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 0 个偏多 / 3 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
-          "signal": "刚金叉启动",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -851,8 +850,8 @@
     {
       "symbol": "AMZN",
       "isWatchlist": false,
-      "price": 271.99,
-      "changePct": 0.88,
+      "price": 272.35,
+      "changePct": 1.01,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -866,7 +865,7 @@
       },
       "byTf": {
         "15m": {
-          "signal": "刚金叉启动",
+          "signal": "多头共振上行",
           "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
@@ -954,8 +953,8 @@
     {
       "symbol": "ANET",
       "isWatchlist": false,
-      "price": 230.16,
-      "changePct": -0.22,
+      "price": 230.56,
+      "changePct": -0.05,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -963,9 +962,9 @@
         "confirmingLtf": [
           "4H(高位回调预警)"
         ],
-        "bullishCount": 6,
+        "bullishCount": 5,
         "bearishCount": 0,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 6 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 5 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
@@ -1017,8 +1016,8 @@
           "divergence": null
         },
         "8h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "远离零轴",
           "divergence": null
         },
@@ -1057,8 +1056,8 @@
     {
       "symbol": "APP",
       "isWatchlist": false,
-      "price": 494.95,
-      "changePct": -0.24,
+      "price": 496.59,
+      "changePct": 0.09,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -1160,8 +1159,8 @@
     {
       "symbol": "ARM",
       "isWatchlist": false,
-      "price": 185.11,
-      "changePct": -6.13,
+      "price": 185.3,
+      "changePct": -6.03,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -1173,7 +1172,7 @@
           "90M(次次级别)",
           "1H(次次次级别)"
         ],
-        "bullishCount": 1,
+        "bullishCount": 0,
         "bearishCount": 0,
         "summary": "大周期 6H 处于「零轴反抽位」受压，且小周期 4H(次级别)、3H(次级别)、2H(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
@@ -1185,8 +1184,8 @@
           "divergence": null
         },
         "30m": {
-          "signal": "刚金叉启动",
-          "bias": "Bullish",
+          "signal": "底部酝酿反弹",
+          "bias": "Rebound",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -1217,7 +1216,7 @@
         "4h": {
           "signal": "高位回调预警",
           "bias": "Caution",
-          "zeroAxisState": "零轴反抽位",
+          "zeroAxisState": "远离零轴",
           "divergence": null
         },
         "6h": {
@@ -1267,8 +1266,8 @@
     {
       "symbol": "AVGO",
       "isWatchlist": false,
-      "price": 395.58,
-      "changePct": -1.05,
+      "price": 396.24,
+      "changePct": -0.89,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -1370,8 +1369,8 @@
     {
       "symbol": "BA",
       "isWatchlist": false,
-      "price": 161.49,
-      "changePct": 0.19,
+      "price": 161.45,
+      "changePct": 0.17,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -1380,16 +1379,17 @@
           "2H(次级别)",
           "90M(次次级别)",
           "1H(次次级别)",
-          "30M(次次次级别)"
+          "30M(次次次级别)",
+          "15M(次次次级别)"
         ],
-        "bullishCount": 1,
+        "bullishCount": 0,
         "bearishCount": 2,
         "summary": "大周期 4H 处于「零轴反抽位」受压，且小周期 2H(次级别)、90M(次次级别)、1H(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -1427,7 +1427,7 @@
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
           "zeroAxisState": "零轴反抽位",
-          "divergence": null
+          "divergence": "底部背离酝酿"
         },
         "6h": {
           "signal": "底部酝酿反弹",
@@ -1476,8 +1476,8 @@
     {
       "symbol": "BAC",
       "isWatchlist": false,
-      "price": 46.9,
-      "changePct": 0.01,
+      "price": 46.86,
+      "changePct": -0.09,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -1485,11 +1485,12 @@
         "confirmingLtf": [
           "2H(次级别)",
           "1H(次次级别)",
+          "30M(次次次级别)",
           "15M(次次次级别)"
         ],
-        "bullishCount": 2,
+        "bullishCount": 1,
         "bearishCount": 1,
-        "summary": "大周期 4H 处于「零轴反抽位」受压，且小周期 2H(次级别)、1H(次次级别)、15M(次次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
+        "summary": "大周期 4H 处于「零轴反抽位」受压，且小周期 2H(次级别)、1H(次次级别)、30M(次次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
@@ -1499,8 +1500,8 @@
           "divergence": null
         },
         "30m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -1581,8 +1582,8 @@
     {
       "symbol": "BLK",
       "isWatchlist": false,
-      "price": 1124.95,
-      "changePct": 0.64,
+      "price": 1125.55,
+      "changePct": 0.69,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -1687,23 +1688,22 @@
     {
       "symbol": "BTCUSDT",
       "isWatchlist": false,
-      "price": 46968.86,
-      "changePct": -2.22,
+      "price": 47111.94,
+      "changePct": -1.92,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
         "htf": "8H",
         "confirmingLtf": [
-          "6H(次级别)",
           "4H(次级别)",
           "3H(次次级别)",
           "2H(次次级别)",
           "90M(次次次级别)",
           "1H(次次次级别)"
         ],
-        "bullishCount": 1,
+        "bullishCount": 3,
         "bearishCount": 0,
-        "summary": "大周期 8H 处于「零轴反抽位」受压，且小周期 6H(次级别)、4H(次级别)、3H(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
+        "summary": "大周期 8H 处于「零轴反抽位」受压，且小周期 4H(次级别)、3H(次次级别)、2H(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
@@ -1713,8 +1713,8 @@
           "divergence": null
         },
         "30m": {
-          "signal": "高位回调预警",
-          "bias": "Caution",
+          "signal": "刚金叉启动",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -1734,7 +1734,7 @@
           "signal": "高位回调预警",
           "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
-          "divergence": null
+          "divergence": "顶部背离预警"
         },
         "3h": {
           "signal": "高位回调预警",
@@ -1749,8 +1749,8 @@
           "divergence": "顶部背离预警"
         },
         "6h": {
-          "signal": "高位回调预警",
-          "bias": "Caution",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -1795,21 +1795,26 @@
     {
       "symbol": "CAT",
       "isWatchlist": false,
-      "price": 583.28,
-      "changePct": 0.32,
+      "price": 585.2,
+      "changePct": 0.65,
       "resonance": {
-        "status": "反抽未确认(防反转)",
-        "tone": "Neutral",
+        "status": "反抽受阻生效",
+        "tone": "Bearish",
         "htf": "4H",
-        "confirmingLtf": [],
-        "bullishCount": 7,
+        "confirmingLtf": [
+          "90M(次次级别)",
+          "1H(次次级别)",
+          "30M(次次次级别)",
+          "15M(次次次级别)"
+        ],
+        "bullishCount": 6,
         "bearishCount": 0,
-        "summary": "大周期 4H 触及「零轴反抽位」，但小周期暂未出现明显顶部背离或死叉确认，若放量站稳 EMA52 谨防趋势反转。"
+        "summary": "大周期 4H 处于「零轴反抽位」受压，且小周期 90M(次次级别)、1H(次次级别)、30M(次次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -1817,19 +1822,19 @@
           "signal": "多头共振上行",
           "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
-          "divergence": null
+          "divergence": "顶部背离预警"
         },
         "1h": {
           "signal": "刚金叉启动",
           "bias": "Bullish",
           "zeroAxisState": "远离零轴",
-          "divergence": null
+          "divergence": "顶部背离预警"
         },
         "90m": {
           "signal": "刚金叉启动",
           "bias": "Bullish",
           "zeroAxisState": "远离零轴",
-          "divergence": null
+          "divergence": "顶部背离预警"
         },
         "2h": {
           "signal": "多头共振上行",
@@ -1896,8 +1901,8 @@
     {
       "symbol": "COIN",
       "isWatchlist": false,
-      "price": 97.75,
-      "changePct": 0.95,
+      "price": 98.06,
+      "changePct": 1.27,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -1905,9 +1910,9 @@
         "confirmingLtf": [
           "4H(底部酝酿反弹)"
         ],
-        "bullishCount": 2,
+        "bullishCount": 3,
         "bearishCount": 1,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 2 个偏多 / 1 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 3 个偏多 / 1 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
@@ -1935,8 +1940,8 @@
           "divergence": null
         },
         "2h": {
-          "signal": "底部酝酿反弹",
-          "bias": "Rebound",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -1999,8 +2004,8 @@
     {
       "symbol": "COP",
       "isWatchlist": false,
-      "price": 135.81,
-      "changePct": 2.6,
+      "price": 135.58,
+      "changePct": 2.43,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -2104,8 +2109,8 @@
     {
       "symbol": "COST",
       "isWatchlist": false,
-      "price": 1048.87,
-      "changePct": 1.78,
+      "price": 1047.85,
+      "changePct": 1.68,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -2209,8 +2214,8 @@
     {
       "symbol": "CRM",
       "isWatchlist": false,
-      "price": 154.12,
-      "changePct": -0.79,
+      "price": 154.16,
+      "changePct": -0.77,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -2218,14 +2223,14 @@
         "confirmingLtf": [
           "4H(底部酝酿反弹)"
         ],
-        "bullishCount": 1,
+        "bullishCount": 0,
         "bearishCount": 3,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 1 个偏多 / 3 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 0 个偏多 / 3 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
-          "signal": "刚金叉启动",
-          "bias": "Bullish",
+          "signal": "底部酝酿反弹",
+          "bias": "Rebound",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -2238,7 +2243,7 @@
         "1h": {
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
-          "zeroAxisState": "远离零轴",
+          "zeroAxisState": "零轴反抽位",
           "divergence": "底部背离酝酿"
         },
         "90m": {
@@ -2312,8 +2317,8 @@
     {
       "symbol": "CRWD",
       "isWatchlist": false,
-      "price": 256.02,
-      "changePct": -0.04,
+      "price": 256.71,
+      "changePct": 0.23,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -2341,7 +2346,7 @@
         "1h": {
           "signal": "高位回调预警",
           "bias": "Caution",
-          "zeroAxisState": "零轴反弹位",
+          "zeroAxisState": "远离零轴",
           "divergence": null
         },
         "90m": {
@@ -2415,8 +2420,8 @@
     {
       "symbol": "CVX",
       "isWatchlist": false,
-      "price": 208.75,
-      "changePct": 2.18,
+      "price": 208.55,
+      "changePct": 2.09,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -2426,7 +2431,7 @@
           "8H(次级别)",
           "6H(次次级别)"
         ],
-        "bullishCount": 5,
+        "bullishCount": 4,
         "bearishCount": 0,
         "summary": "大周期 2D 处于「零轴反弹位」，且小周期 1D(次级别)、8H(次级别)、6H(次次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
       },
@@ -2452,7 +2457,7 @@
         "90m": {
           "signal": "高位回调预警",
           "bias": "Caution",
-          "zeroAxisState": "远离零轴",
+          "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
         "2h": {
@@ -2462,8 +2467,8 @@
           "divergence": null
         },
         "3h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -2520,8 +2525,8 @@
     {
       "symbol": "DE",
       "isWatchlist": false,
-      "price": 638.35,
-      "changePct": 1.8,
+      "price": 637.52,
+      "changePct": 1.67,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -2533,26 +2538,26 @@
           "6H(次次级别)",
           "4H(次次次级别)"
         ],
-        "bullishCount": 8,
+        "bullishCount": 3,
         "bearishCount": 0,
         "summary": "大周期 3D 处于「零轴反弹位」，且小周期 2D(次级别)、1D(次级别)、8H(次次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
       },
       "byTf": {
         "15m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "30m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "1h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -2563,8 +2568,8 @@
           "divergence": null
         },
         "2h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -2587,8 +2592,8 @@
           "divergence": null
         },
         "8h": {
-          "signal": "刚金叉启动",
-          "bias": "Bullish",
+          "signal": "底部酝酿反弹",
+          "bias": "Rebound",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -2627,8 +2632,8 @@
     {
       "symbol": "GE",
       "isWatchlist": false,
-      "price": 354.89,
-      "changePct": 1.62,
+      "price": 355.23,
+      "changePct": 1.72,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -2636,9 +2641,9 @@
         "confirmingLtf": [
           "4H(多头共振上行)"
         ],
-        "bullishCount": 11,
+        "bullishCount": 10,
         "bearishCount": 0,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 11 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 10 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
@@ -2654,8 +2659,8 @@
           "divergence": null
         },
         "1h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "远离零轴",
           "divergence": null
         },
@@ -2681,10 +2686,10 @@
           "signal": "多头共振上行",
           "bias": "Bullish",
           "zeroAxisState": "远离零轴",
-          "divergence": "顶部背离预警"
+          "divergence": null
         },
         "6h": {
-          "signal": "刚金叉启动",
+          "signal": "多头共振上行",
           "bias": "Bullish",
           "zeroAxisState": "远离零轴",
           "divergence": null
@@ -2730,8 +2735,8 @@
     {
       "symbol": "GLD",
       "isWatchlist": false,
-      "price": 329.89,
-      "changePct": -0.42,
+      "price": 330.17,
+      "changePct": -0.34,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -2833,8 +2838,8 @@
     {
       "symbol": "GOOGL",
       "isWatchlist": false,
-      "price": 288.7,
-      "changePct": -0.5,
+      "price": 289.38,
+      "changePct": -0.27,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -2939,8 +2944,8 @@
     {
       "symbol": "GS",
       "isWatchlist": false,
-      "price": 811.73,
-      "changePct": -1.09,
+      "price": 813.73,
+      "changePct": -0.85,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -2951,7 +2956,7 @@
           "1H(次次级别)"
         ],
         "bullishCount": 2,
-        "bearishCount": 2,
+        "bearishCount": 1,
         "summary": "大周期 4H 处于「零轴反抽位」受压，且小周期 2H(次级别)、90M(次次级别)、1H(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
@@ -2980,8 +2985,8 @@
           "divergence": null
         },
         "2h": {
-          "signal": "空头共振下行",
-          "bias": "Bearish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -3044,8 +3049,8 @@
     {
       "symbol": "HD",
       "isWatchlist": false,
-      "price": 331.18,
-      "changePct": 1.11,
+      "price": 330.66,
+      "changePct": 0.95,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -3054,20 +3059,20 @@
           "3D(次级别)",
           "2D(次次级别)"
         ],
-        "bullishCount": 2,
+        "bullishCount": 0,
         "bearishCount": 2,
         "summary": "大周期 5D 处于「零轴反抽位」受压，且小周期 3D(次级别)、2D(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
-          "signal": "刚金叉启动",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
         "30m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -3148,23 +3153,18 @@
     {
       "symbol": "HOOD",
       "isWatchlist": false,
-      "price": 75.48,
-      "changePct": 0.57,
+      "price": 75.69,
+      "changePct": 0.86,
       "resonance": {
-        "status": "反抽受阻生效",
+        "status": "顺势运行",
         "tone": "Bearish",
-        "htf": "4H",
+        "htf": "1D",
         "confirmingLtf": [
-          "3H(次级别)",
-          "2H(次级别)",
-          "90M(次次级别)",
-          "1H(次次级别)",
-          "30M(次次次级别)",
-          "15M(次次次级别)"
+          "4H(高位回调预警)"
         ],
         "bullishCount": 0,
         "bearishCount": 1,
-        "summary": "大周期 4H 处于「零轴反抽位」受压，且小周期 3H(次级别)、2H(次级别)、90M(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 0 个偏多 / 1 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
@@ -3206,7 +3206,7 @@
         "4h": {
           "signal": "高位回调预警",
           "bias": "Caution",
-          "zeroAxisState": "零轴反抽位",
+          "zeroAxisState": "远离零轴",
           "divergence": null
         },
         "6h": {
@@ -3256,8 +3256,8 @@
     {
       "symbol": "IBIT",
       "isWatchlist": false,
-      "price": 26.54,
-      "changePct": 5.03,
+      "price": 26.64,
+      "changePct": 5.4,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -3304,7 +3304,7 @@
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
           "zeroAxisState": "远离零轴",
-          "divergence": "底部背离酝酿"
+          "divergence": null
         },
         "4h": {
           "signal": "底部酝酿反弹",
@@ -3359,8 +3359,8 @@
     {
       "symbol": "INTC",
       "isWatchlist": false,
-      "price": 56.49,
-      "changePct": -4.57,
+      "price": 56.97,
+      "changePct": -3.76,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -3368,20 +3368,20 @@
         "confirmingLtf": [
           "4H(底部酝酿反弹)"
         ],
-        "bullishCount": 0,
-        "bearishCount": 1,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 0 个偏多 / 1 个偏空，暂无大周期归零轴共振触发。"
+        "bullishCount": 2,
+        "bearishCount": 0,
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 2 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
-          "signal": "底部酝酿反弹",
-          "bias": "Rebound",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "30m": {
-          "signal": "底部酝酿反弹",
-          "bias": "Rebound",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -3398,8 +3398,8 @@
           "divergence": null
         },
         "2h": {
-          "signal": "空头共振下行",
-          "bias": "Bearish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -3462,8 +3462,8 @@
     {
       "symbol": "ISRG",
       "isWatchlist": false,
-      "price": 435.7,
-      "changePct": 1.35,
+      "price": 436.42,
+      "changePct": 1.52,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -3566,23 +3566,24 @@
     {
       "symbol": "JPM",
       "isWatchlist": false,
-      "price": 309.4,
-      "changePct": 1.13,
+      "price": 309.63,
+      "changePct": 1.21,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
         "htf": "4H",
         "confirmingLtf": [
-          "2H(次级别)"
+          "2H(次级别)",
+          "15M(次次次级别)"
         ],
-        "bullishCount": 4,
+        "bullishCount": 3,
         "bearishCount": 2,
-        "summary": "大周期 4H 处于「零轴反抽位」受压，且小周期 2H(次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
+        "summary": "大周期 4H 处于「零轴反抽位」受压，且小周期 2H(次级别)、15M(次次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -3669,8 +3670,8 @@
     {
       "symbol": "LLY",
       "isWatchlist": false,
-      "price": 1330.56,
-      "changePct": 1.22,
+      "price": 1332.35,
+      "changePct": 1.36,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -3682,15 +3683,15 @@
           "2H(次次次级别)",
           "90M(次次次级别)"
         ],
-        "bullishCount": 3,
+        "bullishCount": 4,
         "bearishCount": 0,
         "summary": "大周期 1D 处于「零轴反弹位」，且小周期 6H(次级别)、4H(次次级别)、3H(次次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
       },
       "byTf": {
         "15m": {
-          "signal": "高位回调预警",
-          "bias": "Caution",
-          "zeroAxisState": "零轴反抽位",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
+          "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "30m": {
@@ -3776,8 +3777,8 @@
     {
       "symbol": "LMT",
       "isWatchlist": false,
-      "price": 621.45,
-      "changePct": 1.91,
+      "price": 621.77,
+      "changePct": 1.96,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -3785,9 +3786,9 @@
         "confirmingLtf": [
           "4H(多头共振上行)"
         ],
-        "bullishCount": 7,
+        "bullishCount": 6,
         "bearishCount": 0,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 7 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 6 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
@@ -3839,8 +3840,8 @@
           "divergence": null
         },
         "8h": {
-          "signal": "刚金叉启动",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "远离零轴",
           "divergence": null
         },
@@ -3879,8 +3880,8 @@
     {
       "symbol": "MA",
       "isWatchlist": false,
-      "price": 674.23,
-      "changePct": 2.31,
+      "price": 673.88,
+      "changePct": 2.26,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -3982,18 +3983,23 @@
     {
       "symbol": "MCD",
       "isWatchlist": false,
-      "price": 285.25,
-      "changePct": 1.32,
+      "price": 284.37,
+      "changePct": 1.01,
       "resonance": {
-        "status": "反弹生效",
-        "tone": "Bullish",
-        "htf": "4H",
+        "status": "反抽受阻生效",
+        "tone": "Bearish",
+        "htf": "5D",
         "confirmingLtf": [
-          "3H(次级别)"
+          "4D(次级别)",
+          "3D(次级别)",
+          "2D(次次级别)",
+          "1D(次次级别)",
+          "8H(次次次级别)",
+          "6H(次次次级别)"
         ],
-        "bullishCount": 2,
+        "bullishCount": 1,
         "bearishCount": 0,
-        "summary": "大周期 4H 处于「零轴反弹位」，且小周期 3H(次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
+        "summary": "大周期 5D 处于「零轴反抽位」受压，且小周期 4D(次级别)、3D(次级别)、2D(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
@@ -4021,8 +4027,8 @@
           "divergence": null
         },
         "2h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -4077,7 +4083,7 @@
         "5d": {
           "signal": "高位回调预警",
           "bias": "Caution",
-          "zeroAxisState": "远离零轴",
+          "zeroAxisState": "零轴反抽位",
           "divergence": null
         }
       }
@@ -4085,8 +4091,8 @@
     {
       "symbol": "META",
       "isWatchlist": false,
-      "price": 730.02,
-      "changePct": 1.04,
+      "price": 731.19,
+      "changePct": 1.2,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -4094,14 +4100,14 @@
         "confirmingLtf": [
           "4H(高位回调预警)"
         ],
-        "bullishCount": 6,
+        "bullishCount": 7,
         "bearishCount": 0,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 6 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 7 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
-          "signal": "高位回调预警",
-          "bias": "Caution",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -4188,8 +4194,8 @@
     {
       "symbol": "MRK",
       "isWatchlist": false,
-      "price": 137.93,
-      "changePct": 1.36,
+      "price": 137.95,
+      "changePct": 1.37,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -4201,14 +4207,14 @@
           "4H(次次次级别)",
           "3H(次次次级别)"
         ],
-        "bullishCount": 2,
+        "bullishCount": 1,
         "bearishCount": 1,
         "summary": "大周期 3D 处于「零轴反弹位」，且小周期 1D(次级别)、8H(次次级别)、6H(次次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
       },
       "byTf": {
         "15m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -4295,8 +4301,8 @@
     {
       "symbol": "MRVL",
       "isWatchlist": false,
-      "price": 161.1,
-      "changePct": -7.89,
+      "price": 161.69,
+      "changePct": -7.55,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -4400,8 +4406,8 @@
     {
       "symbol": "MS",
       "isWatchlist": false,
-      "price": 166.81,
-      "changePct": -0.94,
+      "price": 167.08,
+      "changePct": -0.78,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -4411,19 +4417,19 @@
           "90M(次次级别)",
           "1H(次次级别)"
         ],
-        "bullishCount": 1,
+        "bullishCount": 2,
         "bearishCount": 2,
         "summary": "大周期 4H 处于「零轴反抽位」受压，且小周期 2H(次级别)、90M(次次级别)、1H(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
-          "signal": "底部酝酿反弹",
-          "bias": "Rebound",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "30m": {
-          "signal": "刚金叉启动",
+          "signal": "多头共振上行",
           "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
@@ -4505,8 +4511,8 @@
     {
       "symbol": "MSFT",
       "isWatchlist": false,
-      "price": 458.42,
-      "changePct": -0.07,
+      "price": 459.04,
+      "changePct": 0.06,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -4557,7 +4563,7 @@
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
           "zeroAxisState": "零轴反抽位",
-          "divergence": "底部背离酝酿"
+          "divergence": null
         },
         "4h": {
           "signal": "底部酝酿反弹",
@@ -4612,8 +4618,8 @@
     {
       "symbol": "MSTR",
       "isWatchlist": false,
-      "price": 60.74,
-      "changePct": 4.76,
+      "price": 61.15,
+      "changePct": 5.47,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -4621,14 +4627,14 @@
         "confirmingLtf": [
           "4H(底部酝酿反弹)"
         ],
-        "bullishCount": 1,
+        "bullishCount": 2,
         "bearishCount": 1,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 1 个偏多 / 1 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 2 个偏多 / 1 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
-          "signal": "高位回调预警",
-          "bias": "Caution",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -4636,12 +4642,12 @@
           "signal": "高位回调预警",
           "bias": "Caution",
           "zeroAxisState": "远离零轴",
-          "divergence": "顶部背离预警"
+          "divergence": null
         },
         "1h": {
           "signal": "多头共振上行",
           "bias": "Bullish",
-          "zeroAxisState": "零轴反抽位",
+          "zeroAxisState": "远离零轴",
           "divergence": null
         },
         "90m": {
@@ -4715,8 +4721,8 @@
     {
       "symbol": "MU",
       "isWatchlist": false,
-      "price": 768.16,
-      "changePct": -3.98,
+      "price": 768.8,
+      "changePct": -3.9,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -4822,19 +4828,20 @@
     {
       "symbol": "NFLX",
       "isWatchlist": false,
-      "price": 64.54,
-      "changePct": 2.32,
+      "price": 64.53,
+      "changePct": 2.31,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
         "htf": "1D",
         "confirmingLtf": [
+          "3H(次次级别)",
           "2H(次次次级别)",
           "90M(次次次级别)"
         ],
-        "bullishCount": 5,
+        "bullishCount": 4,
         "bearishCount": 0,
-        "summary": "大周期 1D 处于「零轴反抽位」受压，且小周期 2H(次次次级别)、90M(次次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
+        "summary": "大周期 1D 处于「零轴反抽位」受压，且小周期 3H(次次级别)、2H(次次次级别)、90M(次次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
@@ -4868,8 +4875,8 @@
           "divergence": null
         },
         "3h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "远离零轴",
           "divergence": null
         },
@@ -4926,8 +4933,8 @@
     {
       "symbol": "NKE",
       "isWatchlist": false,
-      "price": 32.76,
-      "changePct": 1.16,
+      "price": 32.81,
+      "changePct": 1.28,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -4967,7 +4974,7 @@
         "2h": {
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
-          "zeroAxisState": "远离零轴",
+          "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
         "3h": {
@@ -4980,7 +4987,7 @@
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
           "zeroAxisState": "远离零轴",
-          "divergence": null
+          "divergence": "底部背离酝酿"
         },
         "6h": {
           "signal": "底部酝酿反弹",
@@ -5029,8 +5036,8 @@
     {
       "symbol": "NOW",
       "isWatchlist": false,
-      "price": 78.6,
-      "changePct": 0.01,
+      "price": 78.68,
+      "changePct": 0.11,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -5046,7 +5053,7 @@
         "15m": {
           "signal": "多头共振上行",
           "bias": "Bullish",
-          "zeroAxisState": "零轴反抽位",
+          "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "30m": {
@@ -5132,29 +5139,27 @@
     {
       "symbol": "NVO",
       "isWatchlist": false,
-      "price": 39.11,
-      "changePct": 2.54,
+      "price": 39.22,
+      "changePct": 2.83,
       "resonance": {
-        "status": "反抽受阻生效",
-        "tone": "Bearish",
+        "status": "反抽未确认(防反转)",
+        "tone": "Neutral",
         "htf": "6H",
-        "confirmingLtf": [
-          "30M(次次次级别)"
-        ],
-        "bullishCount": 1,
+        "confirmingLtf": [],
+        "bullishCount": 3,
         "bearishCount": 2,
-        "summary": "大周期 6H 处于「零轴反抽位」受压，且小周期 30M(次次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
+        "summary": "大周期 6H 触及「零轴反抽位」，但小周期暂未出现明显顶部背离或死叉确认，若放量站稳 EMA52 谨防趋势反转。"
       },
       "byTf": {
         "15m": {
-          "signal": "高位回调预警",
-          "bias": "Caution",
+          "signal": "刚金叉启动",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
         "30m": {
-          "signal": "高位回调预警",
-          "bias": "Caution",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -5235,8 +5240,8 @@
     {
       "symbol": "ORCL",
       "isWatchlist": false,
-      "price": 117.65,
-      "changePct": -2.75,
+      "price": 118.3,
+      "changePct": -2.22,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -5248,14 +5253,14 @@
           "2H(次次次级别)",
           "90M(次次次级别)"
         ],
-        "bullishCount": 1,
+        "bullishCount": 3,
         "bearishCount": 0,
         "summary": "大周期 1D 处于「零轴反抽位」受压，且小周期 6H(次级别)、4H(次次级别)、3H(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
-          "signal": "底部酝酿反弹",
-          "bias": "Rebound",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -5268,7 +5273,7 @@
         "1h": {
           "signal": "高位回调预警",
           "bias": "Caution",
-          "zeroAxisState": "零轴反弹位",
+          "zeroAxisState": "远离零轴",
           "divergence": null
         },
         "90m": {
@@ -5308,8 +5313,8 @@
           "divergence": null
         },
         "1d": {
-          "signal": "底部酝酿反弹",
-          "bias": "Rebound",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -5342,8 +5347,8 @@
     {
       "symbol": "OXY",
       "isWatchlist": false,
-      "price": 52.04,
-      "changePct": 2.08,
+      "price": 52.07,
+      "changePct": 2.15,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -5449,8 +5454,8 @@
     {
       "symbol": "PANW",
       "isWatchlist": false,
-      "price": 496.37,
-      "changePct": 0.63,
+      "price": 496.2,
+      "changePct": 0.6,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -5552,8 +5557,8 @@
     {
       "symbol": "QCOM",
       "isWatchlist": false,
-      "price": 163,
-      "changePct": -1.3,
+      "price": 162.37,
+      "changePct": -1.69,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -5619,7 +5624,7 @@
         "8h": {
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
-          "zeroAxisState": "零轴反抽位",
+          "zeroAxisState": "远离零轴",
           "divergence": null
         },
         "1d": {
@@ -5657,8 +5662,8 @@
     {
       "symbol": "RTX",
       "isWatchlist": false,
-      "price": 208.74,
-      "changePct": 1.62,
+      "price": 208.92,
+      "changePct": 1.71,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -5681,7 +5686,7 @@
           "signal": "高位回调预警",
           "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
-          "divergence": "顶部背离预警"
+          "divergence": null
         },
         "1h": {
           "signal": "高位回调预警",
@@ -5760,18 +5765,19 @@
     {
       "symbol": "SBUX",
       "isWatchlist": false,
-      "price": 105.27,
-      "changePct": 1.77,
+      "price": 105.15,
+      "changePct": 1.65,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
         "htf": "2D",
         "confirmingLtf": [
-          "4H(次次级别)"
+          "4H(次次级别)",
+          "3H(次次次级别)"
         ],
-        "bullishCount": 4,
+        "bullishCount": 2,
         "bearishCount": 0,
-        "summary": "大周期 2D 处于「零轴反弹位」，且小周期 4H(次次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
+        "summary": "大周期 2D 处于「零轴反弹位」，且小周期 4H(次次级别)、3H(次次次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
       },
       "byTf": {
         "15m": {
@@ -5799,14 +5805,14 @@
           "divergence": null
         },
         "2h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
         "3h": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "底部酝酿反弹",
+          "bias": "Rebound",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -5863,8 +5869,8 @@
     {
       "symbol": "SCHW",
       "isWatchlist": false,
-      "price": 95.24,
-      "changePct": 1.27,
+      "price": 95.26,
+      "changePct": 1.3,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -5969,8 +5975,8 @@
     {
       "symbol": "SLB",
       "isWatchlist": false,
-      "price": 46.25,
-      "changePct": 1.07,
+      "price": 46.28,
+      "changePct": 1.14,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
@@ -5987,7 +5993,7 @@
       },
       "byTf": {
         "15m": {
-          "signal": "刚金叉启动",
+          "signal": "多头共振上行",
           "bias": "Bullish",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
@@ -6075,31 +6081,30 @@
     {
       "symbol": "SMCI",
       "isWatchlist": false,
-      "price": 27.14,
-      "changePct": 2.59,
+      "price": 27.18,
+      "changePct": 2.76,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
         "htf": "1D",
         "confirmingLtf": [
-          "3H(次次级别)",
           "2H(次次次级别)",
           "90M(次次次级别)"
         ],
         "bullishCount": 6,
         "bearishCount": 0,
-        "summary": "大周期 1D 处于「零轴反抽位」受压，且小周期 3H(次次级别)、2H(次次次级别)、90M(次次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
+        "summary": "大周期 1D 处于「零轴反抽位」受压，且小周期 2H(次次次级别)、90M(次次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
           "signal": "高位回调预警",
           "bias": "Caution",
-          "zeroAxisState": "远离零轴",
+          "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "30m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "远离零轴",
           "divergence": null
         },
@@ -6122,8 +6127,8 @@
           "divergence": "顶部背离预警"
         },
         "3h": {
-          "signal": "高位回调预警",
-          "bias": "Caution",
+          "signal": "多头共振上行",
+          "bias": "Bullish",
           "zeroAxisState": "远离零轴",
           "divergence": null
         },
@@ -6180,8 +6185,8 @@
     {
       "symbol": "SNOW",
       "isWatchlist": false,
-      "price": 293.7,
-      "changePct": -1.08,
+      "price": 294.45,
+      "changePct": -0.83,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -6192,13 +6197,13 @@
           "6H(次次级别)"
         ],
         "bullishCount": 1,
-        "bearishCount": 1,
+        "bearishCount": 0,
         "summary": "大周期 2D 处于「零轴反弹位」，且小周期 1D(次级别)、8H(次级别)、6H(次次级别) 已出现底部/金叉确认信号，反弹结构生效，可结合小周期切入。"
       },
       "byTf": {
         "15m": {
-          "signal": "空头共振下行",
-          "bias": "Bearish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -6285,8 +6290,8 @@
     {
       "symbol": "TMO",
       "isWatchlist": false,
-      "price": 722.15,
-      "changePct": 0.08,
+      "price": 719.68,
+      "changePct": -0.26,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -6294,20 +6299,20 @@
         "confirmingLtf": [
           "4H(高位回调预警)"
         ],
-        "bullishCount": 5,
+        "bullishCount": 3,
         "bearishCount": 0,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 5 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 3 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "30m": {
-          "signal": "刚金叉启动",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -6326,7 +6331,7 @@
         "2h": {
           "signal": "高位回调预警",
           "bias": "Caution",
-          "zeroAxisState": "远离零轴",
+          "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
         "3h": {
@@ -6388,23 +6393,26 @@
     {
       "symbol": "TSM",
       "isWatchlist": false,
-      "price": 347.08,
-      "changePct": -3.06,
+      "price": 347.3,
+      "changePct": -3,
       "resonance": {
-        "status": "顺势运行",
+        "status": "反抽受阻生效",
         "tone": "Bearish",
-        "htf": "1D",
+        "htf": "4H",
         "confirmingLtf": [
-          "4H(底部酝酿反弹)"
+          "2H(次级别)",
+          "90M(次次级别)",
+          "1H(次次级别)",
+          "15M(次次次级别)"
         ],
-        "bullishCount": 2,
+        "bullishCount": 1,
         "bearishCount": 1,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 2 个偏多 / 1 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "大周期 4H 处于「零轴反抽位」受压，且小周期 2H(次级别)、90M(次次级别)、1H(次次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
-          "signal": "多头共振上行",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -6441,7 +6449,7 @@
         "4h": {
           "signal": "底部酝酿反弹",
           "bias": "Rebound",
-          "zeroAxisState": "远离零轴",
+          "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
         "6h": {
@@ -6491,8 +6499,8 @@
     {
       "symbol": "UBER",
       "isWatchlist": false,
-      "price": 61.33,
-      "changePct": 1.5,
+      "price": 61.31,
+      "changePct": 1.46,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -6530,8 +6538,8 @@
           "divergence": null
         },
         "2h": {
-          "signal": "高位回调预警",
-          "bias": "Caution",
+          "signal": "底部酝酿反弹",
+          "bias": "Rebound",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -6594,8 +6602,8 @@
     {
       "symbol": "UNH",
       "isWatchlist": false,
-      "price": 346.45,
-      "changePct": -0.65,
+      "price": 346.4,
+      "changePct": -0.67,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -6604,13 +6612,13 @@
           "4H(底部酝酿反弹)"
         ],
         "bullishCount": 0,
-        "bearishCount": 2,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 0 个偏多 / 2 个偏空，暂无大周期归零轴共振触发。"
+        "bearishCount": 1,
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 0 个偏多 / 1 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
-          "signal": "空头共振下行",
-          "bias": "Bearish",
+          "signal": "底部酝酿反弹",
+          "bias": "Rebound",
           "zeroAxisState": "零轴反弹位",
           "divergence": null
         },
@@ -6697,8 +6705,8 @@
     {
       "symbol": "V",
       "isWatchlist": false,
-      "price": 441.34,
-      "changePct": 2,
+      "price": 441.04,
+      "changePct": 1.93,
       "resonance": {
         "status": "顺势运行",
         "tone": "Bearish",
@@ -6706,9 +6714,9 @@
         "confirmingLtf": [
           "4H(多头共振上行)"
         ],
-        "bullishCount": 7,
+        "bullishCount": 6,
         "bearishCount": 0,
-        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 7 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
+        "summary": "日线 1D 当前偏空承压（距 EMA52 --%），全 14 周期中 6 个偏多 / 0 个偏空，暂无大周期归零轴共振触发。"
       },
       "byTf": {
         "15m": {
@@ -6760,8 +6768,8 @@
           "divergence": null
         },
         "8h": {
-          "signal": "刚金叉启动",
-          "bias": "Bullish",
+          "signal": "高位回调预警",
+          "bias": "Caution",
           "zeroAxisState": "远离零轴",
           "divergence": null
         },
@@ -6800,8 +6808,8 @@
     {
       "symbol": "WMT",
       "isWatchlist": false,
-      "price": 123.31,
-      "changePct": 1.36,
+      "price": 123.29,
+      "changePct": 1.34,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",
@@ -6904,18 +6912,19 @@
     {
       "symbol": "XAUUSD",
       "isWatchlist": false,
-      "price": 3586.27,
-      "changePct": -0.18,
+      "price": 3587.28,
+      "changePct": -0.15,
       "resonance": {
         "status": "反抽受阻生效",
         "tone": "Bearish",
         "htf": "8H",
         "confirmingLtf": [
-          "6H(次级别)"
+          "6H(次级别)",
+          "4H(次级别)"
         ],
-        "bullishCount": 4,
-        "bearishCount": 2,
-        "summary": "大周期 8H 处于「零轴反抽位」受压，且小周期 6H(次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
+        "bullishCount": 3,
+        "bearishCount": 3,
+        "summary": "大周期 8H 处于「零轴反抽位」受压，且小周期 6H(次级别)、4H(次级别) 出现顶部/走弱确认信号，反抽大概率受阻回落，注意规避。"
       },
       "byTf": {
         "15m": {
@@ -6937,8 +6946,8 @@
           "divergence": null
         },
         "90m": {
-          "signal": "底部酝酿反弹",
-          "bias": "Rebound",
+          "signal": "刚金叉启动",
+          "bias": "Bullish",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -6949,14 +6958,14 @@
           "divergence": null
         },
         "3h": {
-          "signal": "刚金叉启动",
-          "bias": "Bullish",
+          "signal": "底部酝酿反弹",
+          "bias": "Rebound",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
         "4h": {
-          "signal": "刚金叉启动",
-          "bias": "Bullish",
+          "signal": "空头共振下行",
+          "bias": "Bearish",
           "zeroAxisState": "零轴反抽位",
           "divergence": null
         },
@@ -7007,8 +7016,8 @@
     {
       "symbol": "XOM",
       "isWatchlist": false,
-      "price": 159.38,
-      "changePct": 2.23,
+      "price": 159.3,
+      "changePct": 2.18,
       "resonance": {
         "status": "反弹生效",
         "tone": "Bullish",

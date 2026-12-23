@@ -657,7 +657,7 @@ function initMacdEmaTab(initialData, mtfData) {
   }
 }
 
-const DEFAULT_LIVE_API_BASE = '';
+const DEFAULT_LIVE_API_BASE = 'https://us-premarket-live-api.rongxlau.workers.dev';
 
 function isLocalHost() {
   return location.hostname === 'localhost' || location.hostname === '127.0.0.1';

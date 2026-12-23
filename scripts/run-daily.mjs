@@ -63,7 +63,8 @@ async function main() {
 
   const macroSymbols = universe.macro.map((m) => m.symbol);
   const sectorSymbols = universe.sectors.map((s) => s.symbol);
-  const poolSymbols = [...new Set([...universe.corePool, ...(watchlistConfig.watchlist || [])])];
+  const goldBtcSymbols = (universe.goldBtcPool || []).map((g) => g.symbol);
+  const poolSymbols = [...new Set([...universe.corePool, ...goldBtcSymbols, ...(watchlistConfig.watchlist || [])])];
   const allSymbols = [...new Set([...macroSymbols, ...sectorSymbols, ...poolSymbols])];
 
   console.log(`[Radar] 正在拉取 ${allSymbols.length} 个标的的实时/盘前行情与技术指标（含 1 年历史用于 EMA52/EMA104/MACD）...`);

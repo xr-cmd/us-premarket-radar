@@ -263,9 +263,9 @@ function renderScreener(pool = []) {
     .join('');
 }
 
-function renderMacdEmaChart(stock) {
-  const wrap = $('#macd-chart-wrap');
-  const readout = $('#macd-hover-readout');
+function renderMacdEmaChart(stock, wrapSel = '#macd-chart-wrap', readoutSel = '#macd-hover-readout') {
+  const wrap = $(wrapSel);
+  const readout = $(readoutSel);
   const series = (stock?.series || []).filter((d) => d.close !== null);
 
   if (series.length < 5) {
@@ -393,8 +393,8 @@ function renderMacdEmaChart(stock) {
   });
 }
 
-function renderMacdDetail(stock) {
-  const card = $('#macd-detail-card');
+function renderMacdDetail(stock, cardSel = '#macd-detail-card', wrapSel = '#macd-chart-wrap', readoutSel = '#macd-hover-readout') {
+  const card = $(cardSel);
   if (!stock || !stock.macdEma52) {
     card.innerHTML = '<div class="empty-state">未找到该标的的 MACD × EMA52 数据。</div>';
     return;
@@ -432,11 +432,11 @@ function renderMacdDetail(stock) {
       </div>
     </div>
   `;
-  renderMacdEmaChart(stock);
+  renderMacdEmaChart(stock, wrapSel, readoutSel);
 }
 
-function renderMtfPanel(mtfStock, activeTimeframe, onSelectTf) {
-  const panel = $('#macd-mtf-panel');
+function renderMtfPanel(mtfStock, activeTimeframe, onSelectTf, panelSel = '#macd-mtf-panel') {
+  const panel = $(panelSel);
   if (!mtfStock || !mtfStock.resonance) {
     panel.innerHTML = '';
     return;
@@ -623,9 +623,344 @@ function initMacdEmaTab(initialData, mtfData) {
     });
   });
 
+  const liveQueryBtn = $('#macd-live-query-btn');
+  if (liveQueryBtn) {
+    liveQueryBtn.addEventListener('click', async () => {
+      const sym = searchEl.value.trim().toUpperCase();
+      if (!sym) return;
+      const base = getLiveApiBase();
+      if (!base && !isLocalHost()) {
+        alert('请先在「黄金 & 比特币实时」标签页配置你的 Cloudflare Worker 实时通道地址！');
+        return;
+      }
+      tfUpdatedEl.textContent = `正在实时查询 ${sym} (${activeTimeframe.toUpperCase()})...`;
+      try {
+        const res = await fetchJson(`${base}/api/mtf?symbol=${encodeURIComponent(sym)}&tf=${activeTimeframe}`);
+        mtfMap.set(sym, { symbol: sym, price: res.price, changePct: res.changePct, resonance: res.resonance, byTf: res.byTf });
+        const customStock = res.focusStock;
+        if (!stocks.some((s) => s.symbol === sym)) {
+          stocks = [customStock, ...stocks];
+          populateDropdown(stocks);
+        } else {
+          stocks = stocks.map((s) => (s.symbol === sym ? customStock : s));
+        }
+        selectStock(sym);
+        tfUpdatedEl.textContent = `⚡ 实时查询: ${sym} (${activeTimeframe.toUpperCase()}) · ${res.nyTimeFormatted}`;
+      } catch (err) {
+        tfUpdatedEl.textContent = `实时查询 ${sym} 失败: ${err.message}`;
+      }
+    });
+  }
+
   if (stocks.length > 0) {
     applyTimeframeData(initialData);
   }
+}
+
+const DEFAULT_LIVE_API_BASE = '';
+
+function isLocalHost() {
+  return location.hostname === 'localhost' || location.hostname === '127.0.0.1';
+}
+
+function getLiveApiBase() {
+  if (isLocalHost()) return '';
+  return (localStorage.getItem('radar_live_api_base') || DEFAULT_LIVE_API_BASE).replace(/\/+$/, '');
+}
+
+function playAlertChime(isBullish = true) {
+  try {
+    const AudioCtx = window.AudioContext || window.webkitAudioContext;
+    if (!AudioCtx) return;
+    const ctx = new AudioCtx();
+    const osc = ctx.createOscillator();
+    const gain = ctx.createGain();
+    osc.type = 'sine';
+    osc.frequency.setValueAtTime(isBullish ? 660 : 440, ctx.currentTime);
+    osc.frequency.exponentialRampToValueAtTime(isBullish ? 880 : 330, ctx.currentTime + 0.18);
+    gain.gain.setValueAtTime(0.08, ctx.currentTime);
+    gain.gain.exponentialRampToValueAtTime(0.001, ctx.currentTime + 0.25);
+    osc.connect(gain);
+    gain.connect(ctx.destination);
+    osc.start();
+    osc.stop(ctx.currentTime + 0.26);
+  } catch {
+    // Audio blocked before user gesture
+  }
+}
+
+function sendDesktopNotification(title, body) {
+  if (typeof Notification === 'undefined' || Notification.permission !== 'granted') return;
+  try {
+    new Notification(title, { body });
+  } catch {
+    // Ignore notification errors
+  }
+}
+
+function initGoldBtcTab(initialData, mtfData) {
+  const staticStocksMap = new Map((initialData?.stocks || []).map((s) => [s.symbol, s]));
+  const staticMtfMap = new Map((mtfData?.stocks || []).map((s) => [s.symbol, s]));
+  const liveMtfCache = new Map();
+  const seenSignals = new Set();
+  const alertHistory = [];
+
+  let activeSymbol = 'GC=F';
+  let activeTf = '15m';
+  let countdown = 60;
+
+  const summaryGrid = $('#gb-summary-grid');
+  const feedEl = $('#gb-alert-feed');
+  const lastScanEl = $('#gb-last-scan');
+  const countdownEl = $('#gb-countdown');
+  const autoCheck = $('#gb-auto-refresh');
+  const soundCheck = $('#gb-sound-toggle');
+  const apiStatusEl = $('#gb-api-status');
+  const notifyBtn = $('#gb-notify-btn');
+
+  const updateNotifyBtn = () => {
+    if (typeof Notification === 'undefined') {
+      notifyBtn.textContent = '🔕 浏览器不支持通知';
+      return;
+    }
+    if (Notification.permission === 'granted') notifyBtn.textContent = '🔔 桌面提醒已开启';
+    else if (Notification.permission === 'denied') notifyBtn.textContent = '🔕 提醒已被拦截';
+    else notifyBtn.textContent = '🔔 开启桌面提醒';
+  };
+  updateNotifyBtn();
+
+  notifyBtn.addEventListener('click', async () => {
+    if (typeof Notification === 'undefined') return;
+    await Notification.requestPermission();
+    updateNotifyBtn();
+  });
+
+  const updateApiStatus = (connected) => {
+    if (isLocalHost()) {
+      apiStatusEl.textContent = connected ? '⚡ 实时通道: 本地已连接' : '⚡ 实时通道: 就绪';
+      return;
+    }
+    const base = getLiveApiBase();
+    if (!base) {
+      apiStatusEl.textContent = '⚙️ 点击配置实时 Worker 地址';
+      apiStatusEl.style.cursor = 'pointer';
+    } else {
+      apiStatusEl.textContent = connected ? '⚡ 实时通道: Cloudflare 已连接' : '⚙️ Worker 已配置';
+      apiStatusEl.style.cursor = 'pointer';
+    }
+  };
+
+  apiStatusEl.addEventListener('click', () => {
+    if (isLocalHost()) return;
+    const cur = getLiveApiBase();
+    const next = prompt('请输入你的 Cloudflare Worker 地址 (例如 https://us-premarket-live-api.xxx.workers.dev)：', cur);
+    if (next !== null) {
+      localStorage.setItem('radar_live_api_base', next.trim());
+      updateApiStatus(false);
+      refreshLive();
+    }
+  });
+
+  const renderSummaryCards = () => {
+    const cards = [
+      { sym: 'GC=F', title: '🥇 黄金期货 (Gold)', sub: 'GC=F' },
+      { sym: 'BTC-USD', title: '₿ 比特币现货 (Bitcoin)', sub: 'BTC-USD' }
+    ];
+
+    summaryGrid.innerHTML = cards
+      .map((c) => {
+        const live = liveMtfCache.get(c.sym);
+        const mtf = live || staticMtfMap.get(c.sym);
+        const price = live?.price ?? mtf?.price ?? '--';
+        const chg = live?.changePct ?? mtf?.changePct ?? null;
+        const res = mtf?.resonance;
+        const signals = live?.activeSignals || [];
+
+        return `
+          <article class="gb-card">
+            <div class="card-head">
+              <div>
+                <div class="ticker-title">
+                  <span class="ticker-sym">${escapeHtml(c.title)}</span>
+                </div>
+                <div class="ticker-title" style="margin-top:4px">
+                  <span class="ticker-price">$${price}</span>
+                  <span class="kpi-chg ${pctClass(chg)}">${fmtPct(chg)}</span>
+                </div>
+              </div>
+              <span class="pill ${res?.tone === 'Bullish' ? 'pill-bull' : res?.tone === 'Bearish' ? 'pill-bear' : 'pill-warn'}">
+                ${escapeHtml(res?.status || '待扫描')} (${escapeHtml(res?.htf || '1D')})
+              </span>
+            </div>
+            <div class="gb-signals-wrap">
+              ${
+                signals.length > 0
+                  ? signals
+                      .slice(0, 6)
+                      .map(
+                        (s) =>
+                          `<span class="sig-badge sig-${escapeHtml(s.tone)}">${escapeHtml(s.tfLabel)} · ${escapeHtml(s.type)}</span>`
+                      )
+                      .join('')
+                  : '<span class="meta-line">全 14 周期暂未出现强触发信号，持续盯盘中...</span>'
+              }
+            </div>
+          </article>`;
+      })
+      .join('');
+  };
+
+  const renderAlertFeed = () => {
+    if (alertHistory.length === 0) {
+      feedEl.innerHTML = '<div class="meta-line">暂无新触发的高确定性信号，系统每 60 秒自动扫描黄金与比特币全 14 周期。</div>';
+      return;
+    }
+    feedEl.innerHTML = alertHistory
+      .slice(0, 15)
+      .map(
+        (a) => `
+        <div class="live-feed-item">
+          <div>
+            <span class="sig-badge sig-${escapeHtml(a.tone)}">${escapeHtml(a.symbol)} · ${escapeHtml(a.tfLabel)} · ${escapeHtml(a.type)}</span>
+            <span style="margin-left:8px">${escapeHtml(a.detail)}</span>
+          </div>
+          <span class="meta-line">${escapeHtml(a.time)}</span>
+        </div>`
+      )
+      .join('');
+  };
+
+  const renderActiveAsset = () => {
+    const live = liveMtfCache.get(activeSymbol);
+    const mtf = live || staticMtfMap.get(activeSymbol);
+    const stock = live?.focusStock || staticStocksMap.get(activeSymbol);
+
+    renderMtfPanel(
+      mtf,
+      activeTf,
+      (newTf) => {
+        activeTf = newTf;
+        document.querySelectorAll('#gb-tf-switcher .tf-btn').forEach((b) => {
+          b.classList.toggle('active', b.dataset.tf === newTf);
+        });
+        refreshActiveOnly();
+      },
+      '#gb-mtf-panel'
+    );
+
+    if (stock) {
+      renderMacdDetail(stock, '#gb-detail-card', '#gb-chart-wrap', '#gb-hover-readout');
+    }
+  };
+
+  const processAlerts = (mtfPayload) => {
+    const nowStr = new Date().toLocaleTimeString('zh-CN', { hour12: false });
+    for (const sig of mtfPayload.activeSignals || []) {
+      const key = `${sig.symbol}|${sig.tf}|${sig.type}`;
+      if (!seenSignals.has(key)) {
+        seenSignals.add(key);
+        alertHistory.unshift({ ...sig, time: nowStr });
+        if (soundCheck.checked) playAlertChime(sig.tone === 'Bullish');
+        sendDesktopNotification(
+          `📡 ${sig.symbol} [${sig.tfLabel}] ${sig.type}`,
+          sig.detail
+        );
+      }
+    }
+  };
+
+  const refreshActiveOnly = async () => {
+    const base = getLiveApiBase();
+    if (!base && !isLocalHost()) {
+      try {
+        const tfData = await fetchJson(`./data/indicators-${activeTf}.json`);
+        const found = (tfData.stocks || []).find((s) => s.symbol === activeSymbol);
+        if (found) renderMacdDetail(found, '#gb-detail-card', '#gb-chart-wrap', '#gb-hover-readout');
+      } catch {
+        // Ignore
+      }
+      return;
+    }
+    try {
+      const res = await fetchJson(`${base}/api/mtf?symbol=${encodeURIComponent(activeSymbol)}&tf=${activeTf}`);
+      liveMtfCache.set(activeSymbol, res);
+      processAlerts(res);
+      renderSummaryCards();
+      renderAlertFeed();
+      renderActiveAsset();
+      updateApiStatus(true);
+    } catch {
+      // Keep existing view
+    }
+  };
+
+  const refreshLive = async () => {
+    const base = getLiveApiBase();
+    if (!base && !isLocalHost()) {
+      renderSummaryCards();
+      renderActiveAsset();
+      updateApiStatus(false);
+      return;
+    }
+
+    lastScanEl.textContent = '正在实时扫描 GC=F & BTC-USD 全 14 周期...';
+    const targets = [...new Set(['GC=F', 'BTC-USD', activeSymbol])];
+    await Promise.allSettled(
+      targets.map(async (sym) => {
+        const tfParam = sym === activeSymbol ? activeTf : '15m';
+        const res = await fetchJson(`${base}/api/mtf?symbol=${encodeURIComponent(sym)}&tf=${tfParam}`);
+        liveMtfCache.set(sym, res);
+        processAlerts(res);
+      })
+    );
+
+    lastScanEl.textContent = `最近扫描: ${new Date().toLocaleTimeString('zh-CN', { hour12: false })}`;
+    updateApiStatus(true);
+    renderSummaryCards();
+    renderAlertFeed();
+    renderActiveAsset();
+  };
+
+  document.querySelectorAll('#gb-asset-switcher .quick-chip').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#gb-asset-switcher .quick-chip').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeSymbol = btn.dataset.sym;
+      refreshActiveOnly();
+    });
+  });
+
+  document.querySelectorAll('#gb-tf-switcher .tf-btn').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      document.querySelectorAll('#gb-tf-switcher .tf-btn').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+      activeTf = btn.dataset.tf;
+      refreshActiveOnly();
+    });
+  });
+
+  $('#gb-refresh-now').addEventListener('click', () => {
+    countdown = 60;
+    refreshLive();
+  });
+
+  setInterval(() => {
+    if (!autoCheck.checked) {
+      countdownEl.textContent = '自动刷新已暂停';
+      return;
+    }
+    countdown--;
+    if (countdown <= 0) {
+      countdown = 60;
+      refreshLive();
+    }
+    countdownEl.textContent = `下次刷新: ${countdown}s`;
+  }, 1000);
+
+  updateApiStatus(false);
+  renderSummaryCards();
+  renderActiveAsset();
+  refreshLive();
 }
 
 function initTabs() {
@@ -693,6 +1028,7 @@ async function init() {
 
     renderScorecard(scorecardData);
     initMacdEmaTab(indicatorsData, mtfData);
+    initGoldBtcTab(indicatorsData, mtfData);
   } catch (err) {
     $('#timestamp-line').textContent = `加载报告失败: ${err.message}（请先运行 node scripts/run-daily.mjs --force）`;
   }

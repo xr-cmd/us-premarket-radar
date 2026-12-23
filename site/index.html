@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>美股盘前对抗雷达 · US Pre-Market Radar</title>
-  <link rel="stylesheet" href="./styles.css?v=20261223b" />
+  <link rel="stylesheet" href="./styles.css?v=20261223c" />
 </head>
 <body>
   <div class="app-shell">
@@ -79,6 +79,9 @@
       </button>
       <button class="tab-btn" data-tab="macd-ema" role="tab" aria-selected="false">
         📈 MACD × EMA52 趋势研判 <span class="count-badge" id="count-macd">0</span>
+      </button>
+      <button class="tab-btn" data-tab="gold-btc" role="tab" aria-selected="false">
+        🥇 黄金 & ₿ 比特币实时 <span class="count-badge live-dot-badge" id="count-gold-btc">LIVE</span>
       </button>
     </nav>
 
@@ -161,6 +164,7 @@
         <div class="macd-toolbar">
           <div class="macd-search-group">
             <input type="text" id="macd-search-input" placeholder="输入股票代码筛选 (如 NVDA, TSLA, AAPL)..." aria-label="搜索股票代码" />
+            <button type="button" class="live-query-btn" id="macd-live-query-btn" title="通过实时通道查询任意美股/ETF/期货/加密货币代码">🔄 实时查任意代码</button>
             <select id="macd-stock-select" aria-label="选择股票"></select>
           </div>
           <div class="macd-quick-picks" id="macd-quick-picks"></div>
@@ -217,9 +221,86 @@
           </table>
         </div>
       </section>
+
+      <section class="tab-panel" id="tab-gold-btc">
+        <div class="live-control-bar">
+          <div class="live-controls-left">
+            <label class="toggle-chip">
+              <input type="checkbox" id="gb-auto-refresh" checked />
+              <span>⚡ 60秒自动实时刷新</span>
+            </label>
+            <span class="live-countdown" id="gb-countdown">下次刷新: 60s</span>
+            <button type="button" class="live-action-btn" id="gb-refresh-now">🔄 立即刷新</button>
+          </div>
+          <div class="live-controls-right">
+            <button type="button" class="live-action-btn" id="gb-notify-btn">🔔 开启桌面提醒</button>
+            <label class="toggle-chip">
+              <input type="checkbox" id="gb-sound-toggle" checked />
+              <span>🔊 提示音</span>
+            </label>
+            <span class="engine-pill" id="gb-api-status">实时通道检测中...</span>
+          </div>
+        </div>
+
+        <div class="gb-summary-grid" id="gb-summary-grid"></div>
+
+        <div class="live-feed-box">
+          <div class="live-feed-header">
+            <span>🚨 实时信号播报栏（全 14 周期自动扫描）</span>
+            <span class="meta-line" id="gb-last-scan">等待首次实时扫描...</span>
+          </div>
+          <div class="live-feed-list" id="gb-alert-feed">
+            <div class="meta-line">暂无新触发的高确定性信号，系统每 60 秒自动扫描黄金与比特币全 14 周期。</div>
+          </div>
+        </div>
+
+        <div class="tf-bar">
+          <div class="gb-asset-switcher" id="gb-asset-switcher">
+            <button type="button" class="quick-chip active" data-sym="GC=F">🥇 黄金期货 GC=F</button>
+            <button type="button" class="quick-chip" data-sym="GLD">🥇 黄金ETF GLD</button>
+            <button type="button" class="quick-chip" data-sym="BTC-USD">₿ 比特币 BTC-USD</button>
+            <button type="button" class="quick-chip" data-sym="IBIT">₿ 比特币ETF IBIT</button>
+          </div>
+          <div class="tf-switcher" id="gb-tf-switcher" role="group" aria-label="选择黄金/比特币K线周期">
+            <button type="button" class="tf-btn active" data-tf="15m">15M</button>
+            <button type="button" class="tf-btn" data-tf="30m">30M</button>
+            <button type="button" class="tf-btn" data-tf="1h">1H</button>
+            <button type="button" class="tf-btn" data-tf="90m">90M</button>
+            <button type="button" class="tf-btn" data-tf="2h">2H</button>
+            <button type="button" class="tf-btn" data-tf="3h">3H</button>
+            <button type="button" class="tf-btn" data-tf="4h">4H</button>
+            <button type="button" class="tf-btn" data-tf="6h">6H</button>
+            <button type="button" class="tf-btn" data-tf="8h">8H</button>
+            <button type="button" class="tf-btn" data-tf="1d">1D</button>
+            <button type="button" class="tf-btn" data-tf="2d">2D</button>
+            <button type="button" class="tf-btn" data-tf="3d">3D</button>
+            <button type="button" class="tf-btn" data-tf="4d">4D</button>
+            <button type="button" class="tf-btn" data-tf="5d">5D</button>
+          </div>
+        </div>
+
+        <div class="mtf-panel" id="gb-mtf-panel"></div>
+
+        <div class="macd-detail-card" id="gb-detail-card"></div>
+
+        <div class="macd-chart-box">
+          <div class="macd-chart-header">
+            <div class="macd-legend">
+              <span><i class="dot" style="background:#60a5fa"></i>收盘价</span>
+              <span><i class="dot" style="background:#f59e0b"></i>EMA 52 (0轴)</span>
+              <span><i class="dot" style="background:#a855f7"></i>EMA 104 (2x目标)</span>
+              <span><i class="dot" style="background:#38bdf8"></i>DIF (12,26)</span>
+              <span><i class="dot" style="background:#c084fc"></i>DEA (9)</span>
+              <span><i class="dot" style="background:#10b981"></i>MACD 柱</span>
+            </div>
+            <div class="macd-hover-readout" id="gb-hover-readout">移动鼠标至图表可查看精确数值</div>
+          </div>
+          <div class="macd-chart-wrap" id="gb-chart-wrap"></div>
+        </div>
+      </section>
     </main>
   </div>
 
-  <script src="./app.js?v=20261223b" type="module"></script>
+  <script src="./app.js?v=20261223c" type="module"></script>
 </body>
 </html>

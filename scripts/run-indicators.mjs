@@ -51,7 +51,8 @@ async function main() {
   const universe = await readJson('config/universe.json');
   const watchlistConfig = await readJson('config/watchlist.json');
   const watchlistSet = new Set((watchlistConfig.watchlist || []).map((s) => s.toUpperCase()));
-  const poolSymbols = [...new Set([...universe.corePool, ...watchlistSet])];
+  const goldBtcSymbols = (universe.goldBtcPool || []).map((g) => g.symbol);
+  const poolSymbols = [...new Set([...universe.corePool, ...goldBtcSymbols, ...watchlistSet])];
 
   const dataDir = path.join(ROOT, 'site', 'data');
   await generateAllTimeframeIndicators({

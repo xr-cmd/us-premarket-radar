@@ -12,6 +12,7 @@ import { scoreStock } from '../src/screener.mjs';
 import { applyRiskJudge } from '../src/analyzer.mjs';
 import { calcEMASeries, calcMACDSeries, classifyMacdEma52Trend, aggregateBars, TIMEFRAMES } from '../src/marketData.mjs';
 import { evaluateMTFResonance } from '../src/indicatorsJob.mjs';
+import { extractActiveSignals } from '../src/indicatorsCore.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -135,6 +136,13 @@ async function runTests() {
   });
   assert.equal(resBounce.status, '反弹生效', 'HTF 0-axis bounce + LTF bottom signal should confirm');
 
+  const alerts = extractActiveSignals(
+    'GC=F',
+    { '15m': { signal: '刚金叉启动', ema52: 2600, ema104: 2620, divergence: null } },
+    resBounce
+  );
+  assert.ok(alerts.length >= 2, 'extractActiveSignals should capture both resonance and 15m golden cross');
+
   // 5. Verify latest.json and all 14 timeframe files if already generated
   const latestPath = path.join(ROOT, 'site', 'data', 'latest.json');
   try {
@@ -167,6 +175,8 @@ async function runTests() {
     const parsedMtf = JSON.parse(rawMtf);
     assert.equal(parsedMtf.timeframes.length, 14, 'indicators-mtf.json must list 14 timeframes');
     assert.ok(parsedMtf.stocks.length >= 50, 'indicators-mtf.json must have >= 50 stocks');
+    assert.ok(parsedMtf.stocks.some((s) => s.symbol === 'GC=F'), 'indicators-mtf.json must include GC=F');
+    assert.ok(parsedMtf.stocks.some((s) => s.symbol === 'BTC-USD'), 'indicators-mtf.json must include BTC-USD');
   } catch (err) {
     if (err.code !== 'ENOENT') throw err;
   }

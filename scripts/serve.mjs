@@ -1,11 +1,13 @@
 /**
- * Zero-dependency static web server for local dashboard preview.
+ * Zero-dependency static web server + local /api/live & /api/mtf mirror
+ * Mirrors the Cloudflare Worker endpoints so localhost preview works identically.
  */
 
 import http from 'node:http';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import workerHandler from '../worker/src/index.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const SITE_DIR = path.resolve(__dirname, '..', 'site');
@@ -23,7 +25,22 @@ const MIME = {
 
 const server = http.createServer(async (req, res) => {
   try {
-    const urlPath = (req.url || '/').split('?')[0];
+    const rawUrl = req.url || '/';
+    if (rawUrl.startsWith('/api/')) {
+      const fullUrl = `http://127.0.0.1:${PORT}${rawUrl}`;
+      const webReq = new Request(fullUrl, { method: req.method });
+      const webRes = await workerHandler.fetch(webReq);
+      const body = await webRes.text();
+      const headers = {};
+      webRes.headers.forEach((v, k) => {
+        headers[k] = v;
+      });
+      res.writeHead(webRes.status, headers);
+      res.end(body);
+      return;
+    }
+
+    const urlPath = rawUrl.split('?')[0];
     const relPath = urlPath === '/' ? 'index.html' : urlPath.replace(/^\/+/, '');
     const safePath = path.normalize(path.join(SITE_DIR, relPath));
 
@@ -47,5 +64,5 @@ const server = http.createServer(async (req, res) => {
 });
 
 server.listen(PORT, '127.0.0.1', () => {
-  console.log(`US Pre-Market Radar dashboard serving at http://localhost:${PORT}`);
+  console.log(`US Pre-Market Radar dashboard + live API serving at http://localhost:${PORT}`);
 });

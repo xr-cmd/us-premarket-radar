@@ -23,6 +23,12 @@
     { "symbol": "XLU", "name": "公用事业" },
     { "symbol": "XLRE", "name": "房地产" }
   ],
+  "goldBtcPool": [
+    { "symbol": "GC=F", "name": "黄金期货" },
+    { "symbol": "GLD", "name": "黄金 ETF" },
+    { "symbol": "BTC-USD", "name": "比特币现货" },
+    { "symbol": "IBIT", "name": "比特币 ETF" }
+  ],
   "corePool": [
     "NVDA", "AAPL", "MSFT", "AMZN", "META", "GOOGL", "TSLA", "AMD",
     "AVGO", "MU", "PLTR", "NFLX", "CRM", "ORCL", "QCOM", "INTC",

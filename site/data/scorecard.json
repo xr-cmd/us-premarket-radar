@@ -1,14 +1,110 @@
 {
-  "updatedAt": "2026-12-28T13:36:09.725Z",
+  "updatedAt": "2026-12-29T13:29:26.577Z",
   "summary": {
-    "evaluatedOpportunities": 12,
-    "opportunityWinRate": 100,
-    "evaluatedAvoids": 12,
-    "avoidHitRate": 16.7,
-    "bearSaves": 0,
-    "totalRecords": 24
+    "evaluatedOpportunities": 16,
+    "opportunityWinRate": 81.3,
+    "evaluatedAvoids": 16,
+    "avoidHitRate": 18.8,
+    "bearSaves": 1,
+    "totalRecords": 32
   },
   "records": [
+    {
+      "date": "2026-12-28",
+      "symbol": "V",
+      "callType": "机会关注",
+      "verdict": "降级观望",
+      "downgraded": true,
+      "entryPrice": 447.41,
+      "t1ReturnPct": -0.07,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "反方成功避雷"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "MA",
+      "callType": "机会关注",
+      "verdict": "轻仓试错 / 严守止损",
+      "downgraded": false,
+      "entryPrice": 685.49,
+      "t1ReturnPct": -0.51,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "小幅走弱"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "TMO",
+      "callType": "机会关注",
+      "verdict": "轻仓试错 / 严守止损",
+      "downgraded": false,
+      "entryPrice": 728.27,
+      "t1ReturnPct": -0.14,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "小幅走弱"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "AAPL",
+      "callType": "机会关注",
+      "verdict": "轻仓试错 / 严守止损",
+      "downgraded": false,
+      "entryPrice": 345.67,
+      "t1ReturnPct": -0.55,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "小幅走弱"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "AVGO",
+      "callType": "风险避坑",
+      "verdict": "危险度 6/10",
+      "downgraded": false,
+      "entryPrice": 398.38,
+      "t1ReturnPct": 1.44,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "小幅震荡"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "APP",
+      "callType": "风险避坑",
+      "verdict": "危险度 6/10",
+      "downgraded": false,
+      "entryPrice": 505.65,
+      "t1ReturnPct": -1.3,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "成功避坑"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "ANET",
+      "callType": "风险避坑",
+      "verdict": "危险度 6/10",
+      "downgraded": false,
+      "entryPrice": 234.54,
+      "t1ReturnPct": 0.06,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "小幅震荡"
+    },
+    {
+      "date": "2026-12-28",
+      "symbol": "CRM",
+      "callType": "风险避坑",
+      "verdict": "危险度 5/10",
+      "downgraded": false,
+      "entryPrice": 156.67,
+      "t1ReturnPct": -0.41,
+      "t3ReturnPct": null,
+      "t5ReturnPct": null,
+      "outcome": "成功避坑"
+    },
     {
       "date": "2026-12-24",
       "symbol": "AMZN",
@@ -113,7 +209,7 @@
       "downgraded": false,
       "entryPrice": 347.91,
       "t1ReturnPct": 2.35,
-      "t3ReturnPct": null,
+      "t3ReturnPct": 3.25,
       "t5ReturnPct": null,
       "outcome": "命中上涨"
     },
@@ -125,7 +221,7 @@
       "downgraded": false,
       "entryPrice": 718.05,
       "t1ReturnPct": 0.24,
-      "t3ReturnPct": null,
+      "t3ReturnPct": 1.28,
       "t5ReturnPct": null,
       "outcome": "命中上涨"
     },
@@ -137,7 +233,7 @@
       "downgraded": false,
       "entryPrice": 94.75,
       "t1ReturnPct": 0.61,
-      "t3ReturnPct": null,
+      "t3ReturnPct": 0.47,
       "t5ReturnPct": null,
       "outcome": "命中上涨"
     },
@@ -149,7 +245,7 @@
       "downgraded": false,
       "entryPrice": 272.83,
       "t1ReturnPct": 0.15,
-      "t3ReturnPct": null,
+      "t3ReturnPct": 0.44,
       "t5ReturnPct": null,
       "outcome": "命中上涨"
     },
@@ -161,9 +257,9 @@
       "downgraded": false,
       "entryPrice": 226.3,
       "t1ReturnPct": 2.44,
-      "t3ReturnPct": null,
+      "t3ReturnPct": 3.71,
       "t5ReturnPct": null,
-      "outcome": "小幅震荡"
+      "outcome": "踏空反弹"
     },
     {
       "date": "2026-12-23",
@@ -173,9 +269,9 @@
       "downgraded": false,
       "entryPrice": 61.51,
       "t1ReturnPct": -0.16,
-      "t3ReturnPct": null,
+      "t3ReturnPct": 3.4,
       "t5ReturnPct": null,
-      "outcome": "成功避坑"
+      "outcome": "踏空反弹"
     },
     {
       "date": "2026-12-23",
@@ -185,7 +281,7 @@
       "downgraded": false,
       "entryPrice": 205.75,
       "t1ReturnPct": 1.01,
-      "t3ReturnPct": null,
+      "t3ReturnPct": 0.52,
       "t5ReturnPct": null,
       "outcome": "小幅震荡"
     },
@@ -197,7 +293,7 @@
       "downgraded": false,
       "entryPrice": 492.88,
       "t1ReturnPct": 0.75,
-      "t3ReturnPct": null,
+      "t3ReturnPct": 1.47,
       "t5ReturnPct": null,
       "outcome": "小幅震荡"
     },

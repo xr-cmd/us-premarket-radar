@@ -2,45 +2,36 @@
   "timeframe": "90m",
   "label": "90分钟 (90M)",
   "date": "2026-12-29",
-  "nyTimeFormatted": "2026-12-29 12:39 ET",
-  "generatedAtUtc": "2026-12-29T17:39:47.006Z",
+  "nyTimeFormatted": "2026-12-29 13:43 ET",
+  "generatedAtUtc": "2026-12-29T18:43:17.448Z",
   "stocks": [
     {
       "symbol": "AAPL",
       "isWatchlist": true,
-      "price": 342.11,
-      "changePct": -0.37,
-      "rsi14": 52.3,
+      "price": 342.79,
+      "changePct": -0.19,
+      "rsi14": 60.9,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
-        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
+        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 341.02,
-        "ema104": 342.52,
-        "distToEma52Pct": 0.32,
-        "distToEma104Pct": -0.12,
+        "ema52": 341.13,
+        "ema104": 342.55,
+        "distToEma52Pct": 0.49,
+        "distToEma104Pct": 0.07,
         "ema52SlopePct": 0.15,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 1.575,
-        "dea": 1.862,
-        "hist": -0.287,
+        "dif": 1.512,
+        "dea": 1.809,
+        "hist": -0.297,
         "goldenCross": false,
-        "deathCross": true,
+        "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 352.16,
-          "ema52": 349.91,
-          "ema104": 349.17,
-          "dif": -0.091,
-          "dea": -0.817,
-          "hist": 0.726
-        },
         {
           "date": "12-08 14:30",
           "close": 352.8,
@@ -564,52 +555,52 @@
           "hist": -0.127
         },
         {
-          "date": "12-29 12:39",
-          "close": 342.11,
-          "ema52": 341.02,
-          "ema104": 342.52,
-          "dif": 1.575,
-          "dea": 1.862,
-          "hist": -0.287
+          "date": "12-29 13:00",
+          "close": 343.43,
+          "ema52": 341.07,
+          "ema104": 342.54,
+          "dif": 1.681,
+          "dea": 1.883,
+          "hist": -0.202
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 342.79,
+          "ema52": 341.13,
+          "ema104": 342.55,
+          "dif": 1.512,
+          "dea": 1.809,
+          "hist": -0.297
         }
       ]
     },
     {
       "symbol": "AMD",
       "isWatchlist": true,
-      "price": 478.55,
-      "changePct": -0.11,
-      "rsi14": 53.1,
+      "price": 476.01,
+      "changePct": -0.26,
+      "rsi14": 51.1,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 469.47,
-        "ema104": 468.85,
-        "distToEma52Pct": 1.93,
-        "distToEma104Pct": 2.07,
-        "ema52SlopePct": 0.43,
+        "ema52": 469.67,
+        "ema104": 468.96,
+        "distToEma52Pct": 1.35,
+        "distToEma104Pct": 1.5,
+        "ema52SlopePct": 0.41,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 1.835,
-        "dea": 3.114,
-        "hist": -1.279,
+        "dif": 1.387,
+        "dea": 2.752,
+        "hist": -1.365,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 420.4,
-          "ema52": 451.64,
-          "ema104": 475.48,
-          "dif": -8.352,
-          "dea": -3.547,
-          "hist": -4.805
-        },
         {
           "date": "12-08 14:30",
           "close": 417.55,
@@ -1133,52 +1124,52 @@
           "hist": -1.415
         },
         {
-          "date": "12-29 12:39",
-          "close": 478.55,
-          "ema52": 469.47,
-          "ema104": 468.85,
-          "dif": 1.835,
-          "dea": 3.114,
-          "hist": -1.279
+          "date": "12-29 13:00",
+          "close": 477.25,
+          "ema52": 469.42,
+          "ema104": 468.83,
+          "dif": 1.731,
+          "dea": 3.093,
+          "hist": -1.362
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 476.01,
+          "ema52": 469.67,
+          "ema104": 468.96,
+          "dif": 1.387,
+          "dea": 2.752,
+          "hist": -1.365
         }
       ]
     },
     {
       "symbol": "NVDA",
       "isWatchlist": true,
-      "price": 140.42,
-      "changePct": -0.37,
-      "rsi14": 68.6,
+      "price": 139.44,
+      "changePct": -0.19,
+      "rsi14": 62.9,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 137.41,
-        "ema104": 143.29,
-        "distToEma52Pct": 2.19,
-        "distToEma104Pct": -2,
-        "ema52SlopePct": 0.58,
+        "ema52": 137.46,
+        "ema104": 143.21,
+        "distToEma52Pct": 1.44,
+        "distToEma104Pct": -2.63,
+        "ema52SlopePct": 0.51,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 1.804,
-        "dea": 1.951,
-        "hist": -0.147,
+        "dif": 1.555,
+        "dea": 1.863,
+        "hist": -0.307,
         "goldenCross": false,
         "deathCross": true,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 130.6,
-          "ema52": 147.57,
-          "ema104": 161.54,
-          "dif": -5.891,
-          "dea": -4.906,
-          "hist": -0.984
-        },
         {
           "date": "12-08 14:30",
           "close": 130.19,
@@ -1702,52 +1693,52 @@
           "hist": -0.049
         },
         {
-          "date": "12-29 12:39",
-          "close": 140.42,
-          "ema52": 137.41,
-          "ema104": 143.29,
-          "dif": 1.804,
-          "dea": 1.951,
-          "hist": -0.147
+          "date": "12-29 13:00",
+          "close": 139.71,
+          "ema52": 137.38,
+          "ema104": 143.28,
+          "dif": 1.747,
+          "dea": 1.94,
+          "hist": -0.193
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 139.44,
+          "ema52": 137.46,
+          "ema104": 143.21,
+          "dif": 1.555,
+          "dea": 1.863,
+          "hist": -0.307
         }
       ]
     },
     {
       "symbol": "PLTR",
       "isWatchlist": true,
-      "price": 208.16,
-      "changePct": -0.43,
-      "rsi14": 61.6,
+      "price": 207.68,
+      "changePct": -0.18,
+      "rsi14": 53.9,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 197.69,
-        "ema104": 189.99,
-        "distToEma52Pct": 5.3,
-        "distToEma104Pct": 9.57,
-        "ema52SlopePct": 1.14,
+        "ema52": 198.06,
+        "ema104": 190.32,
+        "distToEma52Pct": 4.86,
+        "distToEma104Pct": 9.12,
+        "ema52SlopePct": 1.11,
         "zeroAxisState": "远离零轴",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 3.137,
-        "dea": 3.783,
-        "hist": -0.646,
+        "dif": 2.923,
+        "dea": 3.61,
+        "hist": -0.687,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 183.8,
-          "ema52": 174.18,
-          "ema104": 174.46,
-          "dif": 2.387,
-          "dea": 2.626,
-          "hist": -0.239
-        },
         {
           "date": "12-08 14:30",
           "close": 184.73,
@@ -2271,52 +2262,52 @@
           "hist": -0.637
         },
         {
-          "date": "12-29 12:39",
-          "close": 208.16,
+          "date": "12-29 13:00",
+          "close": 208.06,
           "ema52": 197.69,
-          "ema104": 189.99,
-          "dif": 3.137,
-          "dea": 3.783,
-          "hist": -0.646
+          "ema104": 189.98,
+          "dif": 3.129,
+          "dea": 3.781,
+          "hist": -0.653
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 207.68,
+          "ema52": 198.06,
+          "ema104": 190.32,
+          "dif": 2.923,
+          "dea": 3.61,
+          "hist": -0.687
         }
       ]
     },
     {
       "symbol": "TSLA",
       "isWatchlist": true,
-      "price": 385.3,
-      "changePct": -0.04,
-      "rsi14": 36.9,
+      "price": 383.77,
+      "changePct": -0.18,
+      "rsi14": 37.1,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 383.33,
-        "ema104": 382.28,
-        "distToEma52Pct": 0.51,
-        "distToEma104Pct": 0.79,
-        "ema52SlopePct": 0.11,
+        "ema52": 383.32,
+        "ema104": 382.29,
+        "distToEma52Pct": 0.12,
+        "distToEma104Pct": 0.39,
+        "ema52SlopePct": 0.09,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.882,
-        "dea": 2.375,
-        "hist": -1.493,
+        "dif": 0.504,
+        "dea": 1.99,
+        "hist": -1.486,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 357.79,
-          "ema52": 393.22,
-          "ema104": 389.99,
-          "dif": -12.595,
-          "dea": -5.439,
-          "hist": -7.156
-        },
         {
           "date": "12-08 14:30",
           "close": 361.18,
@@ -2840,52 +2831,52 @@
           "hist": -1.618
         },
         {
-          "date": "12-29 12:39",
-          "close": 385.3,
-          "ema52": 383.33,
-          "ema104": 382.28,
-          "dif": 0.882,
-          "dea": 2.375,
-          "hist": -1.493
+          "date": "12-29 13:00",
+          "close": 384.46,
+          "ema52": 383.3,
+          "ema104": 382.26,
+          "dif": 0.815,
+          "dea": 2.362,
+          "hist": -1.546
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 383.77,
+          "ema52": 383.32,
+          "ema104": 382.29,
+          "dif": 0.504,
+          "dea": 1.99,
+          "hist": -1.486
         }
       ]
     },
     {
       "symbol": "ABBV",
       "isWatchlist": false,
-      "price": 294.32,
-      "changePct": 0.06,
-      "rsi14": 71.7,
+      "price": 294.5,
+      "changePct": -0.01,
+      "rsi14": 64.1,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 289.49,
-        "ema104": 288.87,
-        "distToEma52Pct": 1.67,
-        "distToEma104Pct": 1.88,
+        "ema52": 289.69,
+        "ema104": 288.98,
+        "distToEma52Pct": 1.66,
+        "distToEma104Pct": 1.91,
         "ema52SlopePct": 0.32,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 1.885,
-        "dea": 1.671,
-        "hist": 0.215,
+        "dif": 1.902,
+        "dea": 1.72,
+        "hist": 0.182,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 290.61,
-          "ema52": 289.38,
-          "ema104": 288.84,
-          "dif": 0.315,
-          "dea": -0.168,
-          "hist": 0.483
-        },
         {
           "date": "12-08 14:30",
           "close": 291.06,
@@ -3409,52 +3400,52 @@
           "hist": 0.255
         },
         {
-          "date": "12-29 12:39",
-          "close": 294.32,
-          "ema52": 289.49,
+          "date": "12-29 13:00",
+          "close": 294.52,
+          "ema52": 289.5,
           "ema104": 288.87,
-          "dif": 1.885,
-          "dea": 1.671,
-          "hist": 0.215
+          "dif": 1.902,
+          "dea": 1.674,
+          "hist": 0.228
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 294.5,
+          "ema52": 289.69,
+          "ema104": 288.98,
+          "dif": 1.902,
+          "dea": 1.72,
+          "hist": 0.182
         }
       ]
     },
     {
       "symbol": "ABNB",
       "isWatchlist": false,
-      "price": 181.14,
-      "changePct": -0.27,
-      "rsi14": 26.4,
+      "price": 181.03,
+      "changePct": -0.1,
+      "rsi14": 30.8,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-1.28%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
-        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。 ⚠️ 距 EMA104 目标位 ($182.48) 空间仅 +0.73%，盈亏比不足 (R:R=0.49)，谨防赢小亏大！",
-        "ema52": 183.49,
-        "ema104": 182.48,
-        "distToEma52Pct": -1.28,
-        "distToEma104Pct": -0.73,
-        "ema52SlopePct": -0.19,
+        "forecastSummary": "股价受压于 EMA52 (-1.29%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。 ⚠️ 距 EMA104 目标位 ($182.45) 空间仅 +0.78%，盈亏比不足 (R:R=0.52)，谨防赢小亏大！",
+        "ema52": 183.4,
+        "ema104": 182.45,
+        "distToEma52Pct": -1.29,
+        "distToEma104Pct": -0.78,
+        "ema52SlopePct": -0.21,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
-        "rrToEma104": 0.49,
-        "dif": -0.679,
-        "dea": -0.384,
-        "hist": -0.295,
+        "rrToEma104": 0.52,
+        "dif": -0.749,
+        "dea": -0.456,
+        "hist": -0.294,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 185.39,
-          "ema52": 180.88,
-          "ema104": 178.93,
-          "dif": 1.387,
-          "dea": 1.276,
-          "hist": 0.111
-        },
         {
           "date": "12-08 14:30",
           "close": 185.64,
@@ -3978,52 +3969,52 @@
           "hist": -0.275
         },
         {
-          "date": "12-29 12:38",
-          "close": 181.14,
-          "ema52": 183.49,
+          "date": "12-29 13:00",
+          "close": 181.21,
+          "ema52": 183.5,
           "ema104": 182.48,
-          "dif": -0.679,
-          "dea": -0.384,
-          "hist": -0.295
+          "dif": -0.674,
+          "dea": -0.383,
+          "hist": -0.291
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 181.03,
+          "ema52": 183.4,
+          "ema104": 182.45,
+          "dif": -0.749,
+          "dea": -0.456,
+          "hist": -0.294
         }
       ]
     },
     {
       "symbol": "ADBE",
       "isWatchlist": false,
-      "price": 203.68,
-      "changePct": -0.1,
-      "rsi14": 43.2,
+      "price": 204.12,
+      "changePct": 0.02,
+      "rsi14": 50.8,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-1.59%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "forecastSummary": "股价受压于 EMA52 (-1.33%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
         "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
-        "ema52": 206.96,
-        "ema104": 212.97,
-        "distToEma52Pct": -1.59,
-        "distToEma104Pct": -4.36,
-        "ema52SlopePct": -0.17,
+        "ema52": 206.87,
+        "ema104": 212.81,
+        "distToEma52Pct": -1.33,
+        "distToEma104Pct": -4.08,
+        "ema52SlopePct": -0.23,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
-        "rrToEma104": 3.04,
-        "dif": 0.214,
-        "dea": 0.563,
-        "hist": -0.348,
+        "rrToEma104": 2.84,
+        "dif": 0.095,
+        "dea": 0.474,
+        "hist": -0.379,
         "goldenCross": false,
-        "deathCross": true,
+        "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 219.07,
-          "ema52": 224.82,
-          "ema104": 230.31,
-          "dif": -2.066,
-          "dea": -2.33,
-          "hist": 0.264
-        },
         {
           "date": "12-08 14:30",
           "close": 220.82,
@@ -4547,52 +4538,52 @@
           "hist": -0.21
         },
         {
-          "date": "12-29 12:39",
-          "close": 203.68,
-          "ema52": 206.96,
-          "ema104": 212.97,
-          "dif": 0.214,
-          "dea": 0.563,
-          "hist": -0.348
+          "date": "12-29 13:00",
+          "close": 204.07,
+          "ema52": 206.98,
+          "ema104": 212.98,
+          "dif": 0.245,
+          "dea": 0.569,
+          "hist": -0.323
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 204.12,
+          "ema52": 206.87,
+          "ema104": 212.81,
+          "dif": 0.095,
+          "dea": 0.474,
+          "hist": -0.379
         }
       ]
     },
     {
       "symbol": "AMZN",
       "isWatchlist": false,
-      "price": 273.02,
-      "changePct": 0.02,
-      "rsi14": 51.1,
+      "price": 272.56,
+      "changePct": -0.07,
+      "rsi14": 66.6,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 265.77,
-        "ema104": 262.18,
-        "distToEma52Pct": 2.73,
-        "distToEma104Pct": 4.14,
-        "ema52SlopePct": 0.61,
+        "ema52": 266.01,
+        "ema104": 262.37,
+        "distToEma52Pct": 2.46,
+        "distToEma104Pct": 3.88,
+        "ema52SlopePct": 0.56,
         "zeroAxisState": "零轴反弹位",
         "divergence": "顶部背离预警",
         "rrToEma104": null,
-        "dif": 2.752,
-        "dea": 3.328,
-        "hist": -0.576,
+        "dif": 2.516,
+        "dea": 3.162,
+        "hist": -0.646,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 260.25,
-          "ema52": 257.04,
-          "ema104": 257.47,
-          "dif": 0.246,
-          "dea": -0.048,
-          "hist": 0.294
-        },
         {
           "date": "12-08 14:30",
           "close": 260.34,
@@ -5116,52 +5107,52 @@
           "hist": -0.526
         },
         {
-          "date": "12-29 12:39",
-          "close": 273.02,
-          "ema52": 265.77,
+          "date": "12-29 13:00",
+          "close": 272.76,
+          "ema52": 265.76,
           "ema104": 262.18,
-          "dif": 2.752,
-          "dea": 3.328,
-          "hist": -0.576
+          "dif": 2.731,
+          "dea": 3.324,
+          "hist": -0.593
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 272.56,
+          "ema52": 266.01,
+          "ema104": 262.37,
+          "dif": 2.516,
+          "dea": 3.162,
+          "hist": -0.646
         }
       ]
     },
     {
       "symbol": "ANET",
       "isWatchlist": false,
-      "price": 233.69,
-      "changePct": -0.62,
-      "rsi14": 73.4,
+      "price": 233.26,
+      "changePct": -0.12,
+      "rsi14": 63.6,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 218.82,
-        "ema104": 207.93,
-        "distToEma52Pct": 6.79,
-        "distToEma104Pct": 12.39,
-        "ema52SlopePct": 1.57,
+        "ema52": 219.36,
+        "ema104": 208.41,
+        "distToEma52Pct": 6.34,
+        "distToEma104Pct": 11.92,
+        "ema52SlopePct": 1.47,
         "zeroAxisState": "远离零轴",
         "divergence": "顶部背离预警",
         "rrToEma104": null,
-        "dif": 5.009,
-        "dea": 5.824,
-        "hist": -0.814,
+        "dif": 4.634,
+        "dea": 5.584,
+        "hist": -0.95,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 194.82,
-          "ema52": 188.69,
-          "ema104": 187.59,
-          "dif": 1.772,
-          "dea": 2.666,
-          "hist": -0.894
-        },
         {
           "date": "12-08 14:30",
           "close": 192.32,
@@ -5685,52 +5676,52 @@
           "hist": -0.666
         },
         {
-          "date": "12-29 12:39",
-          "close": 233.69,
+          "date": "12-29 13:00",
+          "close": 233.55,
           "ema52": 218.82,
           "ema104": 207.93,
-          "dif": 5.009,
-          "dea": 5.824,
-          "hist": -0.814
+          "dif": 4.998,
+          "dea": 5.821,
+          "hist": -0.823
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 233.26,
+          "ema52": 219.36,
+          "ema104": 208.41,
+          "dif": 4.634,
+          "dea": 5.584,
+          "hist": -0.95
         }
       ]
     },
     {
       "symbol": "APP",
       "isWatchlist": false,
-      "price": 494.68,
-      "changePct": -0.2,
-      "rsi14": 45.7,
+      "price": 494.57,
+      "changePct": -0.11,
+      "rsi14": 41.2,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 472.37,
-        "ema104": 442.32,
-        "distToEma52Pct": 4.72,
-        "distToEma104Pct": 11.84,
-        "ema52SlopePct": 1.12,
+        "ema52": 473.23,
+        "ema104": 443.32,
+        "distToEma52Pct": 4.51,
+        "distToEma104Pct": 11.56,
+        "ema52SlopePct": 1.03,
         "zeroAxisState": "远离零轴",
         "divergence": "顶部背离预警",
         "rrToEma104": null,
-        "dif": 7.202,
-        "dea": 10.057,
-        "hist": -2.855,
+        "dif": 6.468,
+        "dea": 9.345,
+        "hist": -2.877,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 398.95,
-          "ema52": 394.83,
-          "ema104": 375.69,
-          "dif": -1.172,
-          "dea": -1.097,
-          "hist": -0.075
-        },
         {
           "date": "12-08 14:30",
           "close": 425.38,
@@ -6254,52 +6245,52 @@
           "hist": -2.713
         },
         {
-          "date": "12-29 12:39",
-          "close": 494.68,
-          "ema52": 472.37,
+          "date": "12-29 13:00",
+          "close": 495.13,
+          "ema52": 472.39,
           "ema104": 442.32,
-          "dif": 7.202,
-          "dea": 10.057,
-          "hist": -2.855
+          "dif": 7.238,
+          "dea": 10.064,
+          "hist": -2.826
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 494.57,
+          "ema52": 473.23,
+          "ema104": 443.32,
+          "dif": 6.468,
+          "dea": 9.345,
+          "hist": -2.877
         }
       ]
     },
     {
       "symbol": "ARM",
       "isWatchlist": false,
-      "price": 182.24,
-      "changePct": -0.33,
-      "rsi14": 33.1,
+      "price": 181,
+      "changePct": -0.3,
+      "rsi14": 38.3,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 179.89,
-        "ema104": 179.49,
-        "distToEma52Pct": 1.3,
-        "distToEma104Pct": 1.53,
-        "ema52SlopePct": 0.51,
+        "ema52": 179.91,
+        "ema104": 179.5,
+        "distToEma52Pct": 0.61,
+        "distToEma104Pct": 0.83,
+        "ema52SlopePct": 0.39,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.662,
-        "dea": 1.676,
-        "hist": -1.014,
+        "dif": 0.29,
+        "dea": 1.39,
+        "hist": -1.1,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 152.28,
-          "ema52": 168.78,
-          "ema104": 182.01,
-          "dif": -5.779,
-          "dea": -4.04,
-          "hist": -1.739
-        },
         {
           "date": "12-08 14:30",
           "close": 152.69,
@@ -6823,52 +6814,52 @@
           "hist": -0.983
         },
         {
-          "date": "12-29 12:39",
-          "close": 182.24,
-          "ema52": 179.89,
-          "ema104": 179.49,
-          "dif": 0.662,
-          "dea": 1.676,
-          "hist": -1.014
+          "date": "12-29 13:00",
+          "close": 181.55,
+          "ema52": 179.87,
+          "ema104": 179.47,
+          "dif": 0.607,
+          "dea": 1.665,
+          "hist": -1.058
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 181,
+          "ema52": 179.91,
+          "ema104": 179.5,
+          "dif": 0.29,
+          "dea": 1.39,
+          "hist": -1.1
         }
       ]
     },
     {
       "symbol": "AVGO",
       "isWatchlist": false,
-      "price": 401.03,
-      "changePct": -0.48,
-      "rsi14": 73.7,
+      "price": 398.76,
+      "changePct": -0.28,
+      "rsi14": 59.4,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 377.83,
-        "ema104": 361.32,
-        "distToEma52Pct": 6.14,
-        "distToEma104Pct": 10.99,
-        "ema52SlopePct": 1.39,
+        "ema52": 378.57,
+        "ema104": 362.01,
+        "distToEma52Pct": 5.33,
+        "distToEma104Pct": 10.15,
+        "ema52SlopePct": 1.31,
         "zeroAxisState": "远离零轴",
         "divergence": "顶部背离预警",
         "rrToEma104": null,
-        "dif": 7.033,
-        "dea": 7.776,
-        "hist": -0.743,
+        "dif": 6.415,
+        "dea": 7.489,
+        "hist": -1.074,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 307.26,
-          "ema52": 322.9,
-          "ema104": 327.85,
-          "dif": -5.541,
-          "dea": -3.19,
-          "hist": -2.351
-        },
         {
           "date": "12-08 14:30",
           "close": 308.21,
@@ -7392,52 +7383,52 @@
           "hist": -0.565
         },
         {
-          "date": "12-29 12:39",
-          "close": 401.03,
-          "ema52": 377.83,
-          "ema104": 361.32,
-          "dif": 7.033,
-          "dea": 7.776,
-          "hist": -0.743
+          "date": "12-29 13:00",
+          "close": 399.88,
+          "ema52": 377.78,
+          "ema104": 361.3,
+          "dif": 6.941,
+          "dea": 7.758,
+          "hist": -0.817
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 398.76,
+          "ema52": 378.57,
+          "ema104": 362.01,
+          "dif": 6.415,
+          "dea": 7.489,
+          "hist": -1.074
         }
       ]
     },
     {
       "symbol": "BA",
       "isWatchlist": false,
-      "price": 161.13,
-      "changePct": -0.08,
-      "rsi14": 51,
+      "price": 160.65,
+      "changePct": -0.05,
+      "rsi14": 46.9,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 159.68,
-        "ema104": 162.05,
-        "distToEma52Pct": 0.91,
-        "distToEma104Pct": -0.56,
-        "ema52SlopePct": 0.23,
+        "ema52": 159.7,
+        "ema104": 162.01,
+        "distToEma52Pct": 0.59,
+        "distToEma104Pct": -0.84,
+        "ema52SlopePct": 0.2,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 1.077,
-        "dea": 1.247,
-        "hist": -0.17,
+        "dif": 0.938,
+        "dea": 1.18,
+        "hist": -0.242,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 163.49,
-          "ema52": 168.16,
-          "ema104": 170.5,
-          "dif": -1.566,
-          "dea": -0.433,
-          "hist": -1.133
-        },
         {
           "date": "12-08 14:30",
           "close": 164.18,
@@ -7961,52 +7952,52 @@
           "hist": -0.131
         },
         {
-          "date": "12-29 12:39",
-          "close": 161.13,
-          "ema52": 159.68,
-          "ema104": 162.05,
-          "dif": 1.077,
-          "dea": 1.247,
-          "hist": -0.17
+          "date": "12-29 13:00",
+          "close": 160.74,
+          "ema52": 159.67,
+          "ema104": 162.04,
+          "dif": 1.045,
+          "dea": 1.241,
+          "hist": -0.195
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 160.65,
+          "ema52": 159.7,
+          "ema104": 162.01,
+          "dif": 0.938,
+          "dea": 1.18,
+          "hist": -0.242
         }
       ]
     },
     {
       "symbol": "BAC",
       "isWatchlist": false,
-      "price": 47.2,
-      "changePct": -0.02,
-      "rsi14": 74,
+      "price": 47.12,
+      "changePct": -0.14,
+      "rsi14": 67.5,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 46.63,
+        "ema52": 46.65,
         "ema104": 47.12,
-        "distToEma52Pct": 1.22,
-        "distToEma104Pct": 0.17,
-        "ema52SlopePct": 0.26,
+        "distToEma52Pct": 0.99,
+        "distToEma104Pct": -0.01,
+        "ema52SlopePct": 0.24,
         "zeroAxisState": "零轴反抽位",
         "divergence": "顶部背离预警",
         "rrToEma104": null,
-        "dif": 0.292,
-        "dea": 0.319,
-        "hist": -0.027,
+        "dif": 0.27,
+        "dea": 0.309,
+        "hist": -0.039,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 46.27,
-          "ema52": 47.98,
-          "ema104": 48.94,
-          "dif": -0.594,
-          "dea": -0.536,
-          "hist": -0.059
-        },
         {
           "date": "12-08 14:30",
           "close": 46.43,
@@ -8530,52 +8521,52 @@
           "hist": -0.019
         },
         {
-          "date": "12-29 12:39",
-          "close": 47.2,
+          "date": "12-29 13:00",
+          "close": 47.18,
           "ema52": 46.63,
           "ema104": 47.12,
-          "dif": 0.292,
+          "dif": 0.291,
           "dea": 0.319,
-          "hist": -0.027
+          "hist": -0.028
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 47.12,
+          "ema52": 46.65,
+          "ema104": 47.12,
+          "dif": 0.27,
+          "dea": 0.309,
+          "hist": -0.039
         }
       ]
     },
     {
       "symbol": "BLK",
       "isWatchlist": false,
-      "price": 1134.67,
-      "changePct": 0.09,
-      "rsi14": 67.5,
+      "price": 1132.63,
+      "changePct": -0.14,
+      "rsi14": 67.9,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 1120.81,
-        "ema104": 1126.16,
-        "distToEma52Pct": 1.24,
-        "distToEma104Pct": 0.76,
-        "ema52SlopePct": 0.3,
+        "ema52": 1121.24,
+        "ema104": 1126.28,
+        "distToEma52Pct": 1.02,
+        "distToEma104Pct": 0.56,
+        "ema52SlopePct": 0.27,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 8.321,
-        "dea": 8.864,
-        "hist": -0.543,
+        "dif": 7.594,
+        "dea": 8.604,
+        "hist": -1.01,
         "goldenCross": false,
         "deathCross": true,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 1123.31,
-          "ema52": 1152.63,
-          "ema104": 1154.43,
-          "dif": -10.013,
-          "dea": -6.878,
-          "hist": -3.135
-        },
         {
           "date": "12-08 14:30",
           "close": 1133.45,
@@ -9099,621 +9090,621 @@
           "hist": -0.113
         },
         {
-          "date": "12-29 12:39",
-          "close": 1134.67,
-          "ema52": 1120.81,
-          "ema104": 1126.16,
-          "dif": 8.321,
-          "dea": 8.864,
-          "hist": -0.543
+          "date": "12-29 13:00",
+          "close": 1134.25,
+          "ema52": 1120.79,
+          "ema104": 1126.15,
+          "dif": 8.287,
+          "dea": 8.857,
+          "hist": -0.57
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 1132.63,
+          "ema52": 1121.24,
+          "ema104": 1126.28,
+          "dif": 7.594,
+          "dea": 8.604,
+          "hist": -1.01
         }
       ]
     },
     {
       "symbol": "BTCUSDT",
       "isWatchlist": false,
-      "price": 48220.88,
-      "changePct": 0.04,
-      "rsi14": 37.2,
+      "price": 47841.29,
+      "changePct": -0.45,
+      "rsi14": 35.2,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-1.17%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
-        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。 ⚠️ 距 EMA104 目标位 ($48398.43) 空间仅 +0.37%，盈亏比不足 (R:R=0.25)，谨防赢小亏大！",
-        "ema52": 48791.83,
-        "ema104": 48398.43,
-        "distToEma52Pct": -1.17,
-        "distToEma104Pct": -0.37,
-        "ema52SlopePct": -0.23,
+        "forecastSummary": "股价受压于 EMA52 (-1.85%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。 ⚠️ 距 EMA104 目标位 ($48365.22) 空间仅 +1.08%，盈亏比不足 (R:R=0.73)，谨防赢小亏大！",
+        "ema52": 48741.78,
+        "ema104": 48365.22,
+        "distToEma52Pct": -1.85,
+        "distToEma104Pct": -1.08,
+        "ema52SlopePct": -0.27,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
-        "rrToEma104": 0.25,
-        "dif": -191.461,
-        "dea": -147.956,
-        "hist": -43.505,
+        "rrToEma104": 0.73,
+        "dif": -228.293,
+        "dea": -155.214,
+        "hist": -73.079,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
       "series": [
         {
-          "date": "12-25 20:30",
-          "close": 50013.41,
-          "ema52": 48561.3,
-          "ema104": 47276.32,
-          "dif": 417.196,
-          "dea": 488.881,
-          "hist": -71.685
+          "date": "12-25 21:30",
+          "close": 49530.91,
+          "ema52": 48581.61,
+          "ema104": 47284.24,
+          "dif": 360.462,
+          "dea": 444.407,
+          "hist": -83.945
         },
         {
-          "date": "12-25 22:00",
-          "close": 49432.48,
-          "ema52": 48594.17,
-          "ema104": 47317.39,
-          "dif": 363.85,
-          "dea": 463.875,
-          "hist": -100.025
+          "date": "12-25 23:00",
+          "close": 48882.31,
+          "ema52": 48592.96,
+          "ema104": 47314.68,
+          "dif": 272.883,
+          "dea": 410.102,
+          "hist": -137.219
         },
         {
-          "date": "12-25 23:30",
-          "close": 49087.78,
-          "ema52": 48612.8,
-          "ema104": 47351.11,
-          "dif": 290.41,
-          "dea": 429.182,
-          "hist": -138.772
+          "date": "12-26 00:30",
+          "close": 49002.79,
+          "ema52": 48608.42,
+          "ema104": 47346.84,
+          "dif": 210.769,
+          "dea": 370.235,
+          "hist": -159.467
         },
         {
-          "date": "12-26 01:00",
-          "close": 48961.69,
-          "ema52": 48625.96,
-          "ema104": 47381.79,
-          "dif": 219.504,
-          "dea": 387.247,
-          "hist": -167.742
+          "date": "12-26 02:00",
+          "close": 49019.41,
+          "ema52": 48623.93,
+          "ema104": 47378.7,
+          "dif": 161.027,
+          "dea": 328.394,
+          "hist": -167.366
         },
         {
-          "date": "12-26 02:30",
-          "close": 49230.27,
-          "ema52": 48648.77,
-          "ema104": 47417,
-          "dif": 182.875,
-          "dea": 346.372,
-          "hist": -163.497
+          "date": "12-26 03:30",
+          "close": 49141.78,
+          "ema52": 48643.47,
+          "ema104": 47412.28,
+          "dif": 129.983,
+          "dea": 288.712,
+          "hist": -158.729
         },
         {
-          "date": "12-26 04:00",
-          "close": 49101.2,
-          "ema52": 48665.84,
-          "ema104": 47449.08,
-          "dif": 141.796,
-          "dea": 305.457,
-          "hist": -163.661
+          "date": "12-26 05:00",
+          "close": 48947.44,
+          "ema52": 48654.94,
+          "ema104": 47441.52,
+          "dif": 88.676,
+          "dea": 248.704,
+          "hist": -160.028
         },
         {
-          "date": "12-26 05:30",
-          "close": 49389.52,
-          "ema52": 48693.15,
-          "ema104": 47486.04,
-          "dif": 130.996,
-          "dea": 270.565,
-          "hist": -139.569
+          "date": "12-26 06:30",
+          "close": 49282.84,
+          "ema52": 48678.64,
+          "ema104": 47476.59,
+          "dif": 82.058,
+          "dea": 215.375,
+          "hist": -133.317
         },
         {
-          "date": "12-26 07:00",
-          "close": 49262.86,
-          "ema52": 48714.65,
-          "ema104": 47519.89,
-          "dif": 110.938,
-          "dea": 238.64,
-          "hist": -127.702
+          "date": "12-26 08:00",
+          "close": 49345.92,
+          "ema52": 48703.82,
+          "ema104": 47512.2,
+          "dif": 80.97,
+          "dea": 188.494,
+          "hist": -107.524
         },
         {
-          "date": "12-26 08:30",
-          "close": 49456.28,
-          "ema52": 48742.63,
-          "ema104": 47556.77,
-          "dif": 109.388,
-          "dea": 212.789,
-          "hist": -103.401
+          "date": "12-26 09:30",
+          "close": 49333.4,
+          "ema52": 48727.57,
+          "ema104": 47546.89,
+          "dif": 78.196,
+          "dea": 166.435,
+          "hist": -88.238
         },
         {
-          "date": "12-26 10:00",
-          "close": 49430.34,
-          "ema52": 48768.58,
-          "ema104": 47592.46,
-          "dif": 104.858,
-          "dea": 191.203,
-          "hist": -86.345
+          "date": "12-26 11:00",
+          "close": 49322.33,
+          "ema52": 48750.02,
+          "ema104": 47580.71,
+          "dif": 74.249,
+          "dea": 147.997,
+          "hist": -73.749
         },
         {
-          "date": "12-26 11:30",
-          "close": 49363.49,
-          "ema52": 48791.03,
-          "ema104": 47626.19,
-          "dif": 94.781,
-          "dea": 171.919,
-          "hist": -77.138
+          "date": "12-26 12:30",
+          "close": 49391.54,
+          "ema52": 48774.23,
+          "ema104": 47615.2,
+          "dif": 75.831,
+          "dea": 133.564,
+          "hist": -57.733
         },
         {
-          "date": "12-26 13:00",
-          "close": 49639.96,
-          "ema52": 48823.07,
-          "ema104": 47664.55,
-          "dif": 107.86,
-          "dea": 159.107,
-          "hist": -51.247
+          "date": "12-26 14:00",
+          "close": 49470.77,
+          "ema52": 48800.51,
+          "ema104": 47650.54,
+          "dif": 82.526,
+          "dea": 123.357,
+          "hist": -40.83
         },
         {
-          "date": "12-26 14:30",
-          "close": 49504.36,
-          "ema52": 48848.78,
-          "ema104": 47699.59,
-          "dif": 106.061,
-          "dea": 148.498,
-          "hist": -42.437
+          "date": "12-26 15:30",
+          "close": 49445.82,
+          "ema52": 48824.86,
+          "ema104": 47684.74,
+          "dif": 84.842,
+          "dea": 115.654,
+          "hist": -30.812
         },
         {
-          "date": "12-26 16:00",
-          "close": 49228.24,
-          "ema52": 48863.1,
-          "ema104": 47728.71,
-          "dif": 81.416,
-          "dea": 135.082,
-          "hist": -53.665
+          "date": "12-26 17:00",
+          "close": 49139.89,
+          "ema52": 48836.75,
+          "ema104": 47712.46,
+          "dif": 61.284,
+          "dea": 104.78,
+          "hist": -43.496
         },
         {
-          "date": "12-26 17:30",
-          "close": 49263.19,
-          "ema52": 48878.2,
-          "ema104": 47757.94,
-          "dif": 63.968,
-          "dea": 120.859,
-          "hist": -56.891
+          "date": "12-26 18:30",
+          "close": 49345.75,
+          "ema52": 48855.96,
+          "ema104": 47743.57,
+          "dif": 58.551,
+          "dea": 95.534,
+          "hist": -36.983
         },
         {
-          "date": "12-26 19:00",
-          "close": 49428.53,
+          "date": "12-26 20:00",
+          "close": 49318.64,
+          "ema52": 48873.42,
+          "ema104": 47773.57,
+          "dif": 53.579,
+          "dea": 87.143,
+          "hist": -33.564
+        },
+        {
+          "date": "12-26 21:30",
+          "close": 49218.4,
+          "ema52": 48886.44,
+          "ema104": 47801.09,
+          "dif": 41.077,
+          "dea": 77.93,
+          "hist": -36.853
+        },
+        {
+          "date": "12-26 23:00",
+          "close": 49253.75,
+          "ema52": 48900.3,
+          "ema104": 47828.76,
+          "dif": 33.634,
+          "dea": 69.071,
+          "hist": -35.437
+        },
+        {
+          "date": "12-27 00:30",
+          "close": 49252.59,
+          "ema52": 48913.59,
+          "ema104": 47855.88,
+          "dif": 27.327,
+          "dea": 60.722,
+          "hist": -33.395
+        },
+        {
+          "date": "12-27 02:00",
+          "close": 49545.16,
+          "ema52": 48937.42,
+          "ema104": 47888.06,
+          "dif": 45.413,
+          "dea": 57.66,
+          "hist": -12.247
+        },
+        {
+          "date": "12-27 03:30",
+          "close": 49768.82,
+          "ema52": 48968.8,
+          "ema104": 47923.88,
+          "dif": 76.907,
+          "dea": 61.509,
+          "hist": 15.397
+        },
+        {
+          "date": "12-27 05:00",
+          "close": 49831.86,
+          "ema52": 49001.37,
+          "ema104": 47960.22,
+          "dif": 105.734,
+          "dea": 70.354,
+          "hist": 35.38
+        },
+        {
+          "date": "12-27 06:30",
+          "close": 50017.82,
+          "ema52": 49039.72,
+          "ema104": 47999.41,
+          "dif": 141.949,
+          "dea": 84.673,
+          "hist": 57.276
+        },
+        {
+          "date": "12-27 08:00",
+          "close": 49830.22,
+          "ema52": 49069.55,
+          "ema104": 48034.29,
+          "dif": 153.74,
+          "dea": 98.487,
+          "hist": 55.253
+        },
+        {
+          "date": "12-27 09:30",
+          "close": 49845.65,
+          "ema52": 49098.84,
+          "ema104": 48068.79,
+          "dif": 162.456,
+          "dea": 111.28,
+          "hist": 51.176
+        },
+        {
+          "date": "12-27 11:00",
+          "close": 49850.01,
+          "ema52": 49127.18,
+          "ema104": 48102.72,
+          "dif": 167.782,
+          "dea": 122.581,
+          "hist": 45.201
+        },
+        {
+          "date": "12-27 12:30",
+          "close": 50177.92,
+          "ema52": 49166.84,
+          "ema104": 48142.24,
+          "dif": 196.2,
+          "dea": 137.305,
+          "hist": 58.896
+        },
+        {
+          "date": "12-27 14:00",
+          "close": 50235.21,
+          "ema52": 49207.15,
+          "ema104": 48182.11,
+          "dif": 220.8,
+          "dea": 154.004,
+          "hist": 66.796
+        },
+        {
+          "date": "12-27 15:30",
+          "close": 49767.18,
+          "ema52": 49228.28,
+          "ema104": 48212.3,
+          "dif": 200.221,
+          "dea": 163.247,
+          "hist": 36.974
+        },
+        {
+          "date": "12-27 17:00",
+          "close": 49634.85,
+          "ema52": 49243.63,
+          "ema104": 48239.4,
+          "dif": 171.26,
+          "dea": 164.85,
+          "hist": 6.41
+        },
+        {
+          "date": "12-27 18:30",
+          "close": 49282.2,
+          "ema52": 49245.08,
+          "ema104": 48259.26,
+          "dif": 118.486,
+          "dea": 155.577,
+          "hist": -37.091
+        },
+        {
+          "date": "12-27 20:00",
+          "close": 49031.46,
+          "ema52": 49237.02,
+          "ema104": 48273.97,
+          "dif": 55.787,
+          "dea": 135.619,
+          "hist": -79.832
+        },
+        {
+          "date": "12-27 21:30",
+          "close": 48519.63,
+          "ema52": 49209.95,
+          "ema104": 48278.65,
+          "dif": -34.801,
+          "dea": 101.535,
+          "hist": -136.336
+        },
+        {
+          "date": "12-27 23:00",
+          "close": 48354.71,
+          "ema52": 49177.68,
+          "ema104": 48280.1,
+          "dif": -118.535,
+          "dea": 57.521,
+          "hist": -176.056
+        },
+        {
+          "date": "12-28 00:30",
+          "close": 48414.09,
+          "ema52": 49148.86,
+          "ema104": 48282.65,
+          "dif": -178.05,
+          "dea": 10.407,
+          "hist": -188.457
+        },
+        {
+          "date": "12-28 02:00",
+          "close": 47934.38,
+          "ema52": 49103.03,
+          "ema104": 48276.02,
+          "dif": -260.918,
+          "dea": -43.858,
+          "hist": -217.06
+        },
+        {
+          "date": "12-28 03:30",
+          "close": 48222.83,
+          "ema52": 49069.82,
+          "ema104": 48275,
+          "dif": -299.859,
+          "dea": -95.058,
+          "hist": -204.8
+        },
+        {
+          "date": "12-28 05:00",
+          "close": 48276.84,
+          "ema52": 49039.89,
+          "ema104": 48275.04,
+          "dif": -322.642,
+          "dea": -140.575,
+          "hist": -182.067
+        },
+        {
+          "date": "12-28 06:30",
+          "close": 48152.4,
+          "ema52": 49006.4,
+          "ema104": 48272.7,
+          "dif": -346.743,
+          "dea": -181.809,
+          "hist": -164.934
+        },
+        {
+          "date": "12-28 08:00",
+          "close": 48534.18,
+          "ema52": 48988.58,
+          "ema104": 48277.68,
+          "dif": -331.218,
+          "dea": -211.69,
+          "hist": -119.527
+        },
+        {
+          "date": "12-28 09:30",
+          "close": 48532.14,
+          "ema52": 48971.36,
+          "ema104": 48282.53,
+          "dif": -315.443,
+          "dea": -232.441,
+          "hist": -83.002
+        },
+        {
+          "date": "12-28 11:00",
+          "close": 48299.57,
+          "ema52": 48946.01,
+          "ema104": 48282.85,
+          "dif": -318.041,
+          "dea": -249.561,
+          "hist": -68.48
+        },
+        {
+          "date": "12-28 12:30",
+          "close": 48609.29,
+          "ema52": 48933.3,
+          "ema104": 48289.07,
+          "dif": -291.745,
+          "dea": -257.998,
+          "hist": -33.748
+        },
+        {
+          "date": "12-28 14:00",
+          "close": 48523.76,
+          "ema52": 48917.85,
+          "ema104": 48293.54,
+          "dif": -274.641,
+          "dea": -261.326,
+          "hist": -13.315
+        },
+        {
+          "date": "12-28 15:30",
+          "close": 48670.9,
+          "ema52": 48908.53,
+          "ema104": 48300.73,
+          "dif": -246.374,
+          "dea": -258.336,
+          "hist": 11.962
+        },
+        {
+          "date": "12-28 17:00",
+          "close": 48598.22,
+          "ema52": 48896.82,
+          "ema104": 48306.4,
+          "dif": -227.216,
+          "dea": -252.112,
+          "hist": 24.896
+        },
+        {
+          "date": "12-28 18:30",
+          "close": 49024.35,
+          "ema52": 48901.63,
+          "ema104": 48320.07,
+          "dif": -175.625,
+          "dea": -236.815,
+          "hist": 61.19
+        },
+        {
+          "date": "12-28 20:00",
+          "close": 49009.9,
+          "ema52": 48905.72,
+          "ema104": 48333.21,
+          "dif": -134.355,
+          "dea": -216.323,
+          "hist": 81.968
+        },
+        {
+          "date": "12-28 21:30",
+          "close": 48890.06,
+          "ema52": 48905.13,
+          "ema104": 48343.82,
+          "dif": -110.05,
+          "dea": -195.068,
+          "hist": 85.018
+        },
+        {
+          "date": "12-28 23:00",
+          "close": 49216.36,
+          "ema52": 48916.87,
+          "ema104": 48360.44,
+          "dif": -63.724,
+          "dea": -168.799,
+          "hist": 105.075
+        },
+        {
+          "date": "12-29 00:30",
+          "close": 49045.09,
+          "ema52": 48921.71,
+          "ema104": 48373.48,
+          "dif": -40.365,
+          "dea": -143.112,
+          "hist": 102.747
+        },
+        {
+          "date": "12-29 02:00",
+          "close": 48873.28,
+          "ema52": 48919.88,
+          "ema104": 48383,
+          "dif": -35.309,
+          "dea": -121.552,
+          "hist": 86.242
+        },
+        {
+          "date": "12-29 03:30",
+          "close": 48691.2,
+          "ema52": 48911.25,
+          "ema104": 48388.87,
+          "dif": -45.471,
+          "dea": -106.336,
+          "hist": 60.865
+        },
+        {
+          "date": "12-29 05:00",
+          "close": 48585.49,
           "ema52": 48898.96,
-          "ema104": 47789.76,
-          "dif": 62.758,
-          "dea": 109.239,
-          "hist": -46.48
+          "ema104": 48392.61,
+          "dif": -61.347,
+          "dea": -97.338,
+          "hist": 35.991
         },
         {
-          "date": "12-26 20:30",
-          "close": 49286.32,
-          "ema52": 48913.58,
-          "ema104": 47818.26,
-          "dif": 49.751,
-          "dea": 97.341,
-          "hist": -47.59
+          "date": "12-29 06:30",
+          "close": 48287.06,
+          "ema52": 48875.87,
+          "ema104": 48390.6,
+          "dif": -96.893,
+          "dea": -97.249,
+          "hist": 0.356
         },
         {
-          "date": "12-26 22:00",
-          "close": 49253.14,
-          "ema52": 48926.39,
-          "ema104": 47845.59,
-          "dif": 36.346,
-          "dea": 85.142,
-          "hist": -48.796
+          "date": "12-29 08:00",
+          "close": 48226.6,
+          "ema52": 48851.37,
+          "ema104": 48387.48,
+          "dif": -128.461,
+          "dea": -103.491,
+          "hist": -24.969
         },
         {
-          "date": "12-26 23:30",
-          "close": 49199.61,
-          "ema52": 48936.7,
-          "ema104": 47871.39,
-          "dif": 21.159,
-          "dea": 72.346,
-          "hist": -51.186
+          "date": "12-29 09:30",
+          "close": 48374.02,
+          "ema52": 48833.36,
+          "ema104": 48387.22,
+          "dif": -139.969,
+          "dea": -110.787,
+          "hist": -29.183
         },
         {
-          "date": "12-27 01:00",
-          "close": 49254.22,
-          "ema52": 48948.69,
-          "ema104": 47897.73,
-          "dif": 13.376,
-          "dea": 60.552,
-          "hist": -47.176
-        },
-        {
-          "date": "12-27 02:30",
-          "close": 49610.6,
-          "ema52": 48973.66,
-          "ema104": 47930.35,
-          "dif": 35.555,
-          "dea": 55.552,
-          "hist": -19.997
-        },
-        {
-          "date": "12-27 04:00",
-          "close": 49834.29,
-          "ema52": 49006.14,
-          "ema104": 47966.62,
-          "dif": 70.37,
-          "dea": 58.516,
-          "hist": 11.854
-        },
-        {
-          "date": "12-27 05:30",
-          "close": 49790.9,
-          "ema52": 49035.75,
-          "ema104": 48001.37,
-          "dif": 93.384,
-          "dea": 65.49,
-          "hist": 27.895
-        },
-        {
-          "date": "12-27 07:00",
-          "close": 49720.73,
-          "ema52": 49061.6,
-          "ema104": 48034.12,
-          "dif": 104.753,
-          "dea": 73.342,
-          "hist": 31.411
-        },
-        {
-          "date": "12-27 08:30",
-          "close": 49596.53,
-          "ema52": 49081.79,
-          "ema104": 48063.88,
-          "dif": 102.559,
-          "dea": 79.186,
-          "hist": 23.373
-        },
-        {
-          "date": "12-27 10:00",
-          "close": 49957.11,
-          "ema52": 49114.82,
-          "ema104": 48099.94,
-          "dif": 128.436,
-          "dea": 89.036,
-          "hist": 39.4
-        },
-        {
-          "date": "12-27 11:30",
-          "close": 49893.84,
-          "ema52": 49144.22,
-          "ema104": 48134.11,
-          "dif": 142.198,
-          "dea": 99.668,
-          "hist": 42.53
-        },
-        {
-          "date": "12-27 13:00",
-          "close": 50183.34,
-          "ema52": 49183.43,
-          "ema104": 48173.14,
-          "dif": 174.455,
-          "dea": 114.625,
-          "hist": 59.829
-        },
-        {
-          "date": "12-27 14:30",
-          "close": 50198.7,
-          "ema52": 49221.74,
-          "ema104": 48211.72,
-          "dif": 198.964,
-          "dea": 131.493,
-          "hist": 67.471
-        },
-        {
-          "date": "12-27 16:00",
-          "close": 49710.94,
-          "ema52": 49240.2,
-          "ema104": 48240.28,
-          "dif": 176.989,
-          "dea": 140.592,
-          "hist": 36.397
-        },
-        {
-          "date": "12-27 17:30",
-          "close": 49577.63,
-          "ema52": 49252.93,
-          "ema104": 48265.75,
-          "dif": 147.121,
-          "dea": 141.898,
-          "hist": 5.223
-        },
-        {
-          "date": "12-27 19:00",
-          "close": 49173.4,
-          "ema52": 49249.93,
-          "ema104": 48283.04,
-          "dif": 89.797,
-          "dea": 131.478,
-          "hist": -41.681
-        },
-        {
-          "date": "12-27 20:30",
-          "close": 48812.09,
-          "ema52": 49233.41,
-          "ema104": 48293.12,
-          "dif": 15.04,
-          "dea": 108.19,
-          "hist": -93.15
-        },
-        {
-          "date": "12-27 22:00",
-          "close": 48544.37,
-          "ema52": 49207.41,
-          "ema104": 48297.9,
-          "dif": -65.059,
-          "dea": 73.541,
-          "hist": -138.599
-        },
-        {
-          "date": "12-27 23:30",
-          "close": 48344.67,
-          "ema52": 49174.85,
-          "ema104": 48298.79,
-          "dif": -143.003,
-          "dea": 30.232,
-          "hist": -173.235
-        },
-        {
-          "date": "12-28 01:00",
-          "close": 48412.75,
-          "ema52": 49146.09,
-          "ema104": 48300.96,
-          "dif": -197.01,
-          "dea": -15.217,
-          "hist": -181.794
-        },
-        {
-          "date": "12-28 02:30",
-          "close": 48008.42,
-          "ema52": 49103.16,
-          "ema104": 48295.39,
-          "dif": -269.333,
-          "dea": -66.04,
-          "hist": -203.293
-        },
-        {
-          "date": "12-28 04:00",
-          "close": 48354.59,
-          "ema52": 49074.91,
-          "ema104": 48296.52,
-          "dif": -295.311,
-          "dea": -111.894,
-          "hist": -183.417
-        },
-        {
-          "date": "12-28 05:30",
-          "close": 48201.87,
-          "ema52": 49041.97,
-          "ema104": 48294.72,
-          "dif": -324.482,
-          "dea": -154.412,
-          "hist": -170.071
-        },
-        {
-          "date": "12-28 07:00",
-          "close": 48178.38,
-          "ema52": 49009.38,
-          "ema104": 48292.5,
-          "dif": -345.513,
-          "dea": -192.632,
-          "hist": -152.881
-        },
-        {
-          "date": "12-28 08:30",
-          "close": 48620.7,
-          "ema52": 48994.71,
-          "ema104": 48298.75,
-          "dif": -322.768,
-          "dea": -218.659,
-          "hist": -104.109
-        },
-        {
-          "date": "12-28 10:00",
-          "close": 48829.93,
-          "ema52": 48988.5,
-          "ema104": 48308.87,
-          "dif": -284.579,
-          "dea": -231.843,
-          "hist": -52.736
-        },
-        {
-          "date": "12-28 11:30",
-          "close": 48651.32,
-          "ema52": 48975.77,
-          "ema104": 48315.39,
-          "dif": -265.664,
-          "dea": -238.607,
-          "hist": -27.056
-        },
-        {
-          "date": "12-28 13:00",
-          "close": 48598.99,
-          "ema52": 48961.55,
-          "ema104": 48320.79,
-          "dif": -251.991,
-          "dea": -241.284,
-          "hist": -10.707
-        },
-        {
-          "date": "12-28 14:30",
-          "close": 48593.23,
-          "ema52": 48947.65,
-          "ema104": 48325.98,
-          "dif": -238.867,
-          "dea": -240.801,
-          "hist": 1.934
-        },
-        {
-          "date": "12-28 16:00",
-          "close": 48804.78,
-          "ema52": 48942.26,
-          "ema104": 48335.1,
-          "dif": -208.986,
-          "dea": -234.438,
-          "hist": 25.452
-        },
-        {
-          "date": "12-28 17:30",
-          "close": 48712.98,
-          "ema52": 48933.61,
-          "ema104": 48342.3,
-          "dif": -190.517,
-          "dea": -225.654,
-          "hist": 35.137
-        },
-        {
-          "date": "12-28 19:00",
-          "close": 48966.1,
-          "ema52": 48934.84,
-          "ema104": 48354.18,
-          "dif": -153.684,
-          "dea": -211.26,
-          "hist": 57.576
-        },
-        {
-          "date": "12-28 20:30",
-          "close": 48968.74,
-          "ema52": 48936.12,
-          "ema104": 48365.89,
-          "dif": -122.864,
-          "dea": -193.581,
-          "hist": 70.717
-        },
-        {
-          "date": "12-28 22:00",
-          "close": 48986.68,
-          "ema52": 48938.02,
-          "ema104": 48377.71,
-          "dif": -95.886,
-          "dea": -174.042,
-          "hist": 78.156
-        },
-        {
-          "date": "12-28 23:30",
-          "close": 49194.78,
-          "ema52": 48947.71,
-          "ema104": 48393.28,
-          "dif": -57.056,
-          "dea": -150.644,
-          "hist": 93.588
-        },
-        {
-          "date": "12-29 01:00",
-          "close": 48983.23,
-          "ema52": 48949.05,
-          "ema104": 48404.51,
-          "dif": -42.859,
-          "dea": -129.087,
-          "hist": 86.228
-        },
-        {
-          "date": "12-29 02:30",
-          "close": 48513.47,
-          "ema52": 48932.62,
-          "ema104": 48406.59,
-          "dif": -68.722,
-          "dea": -117.014,
-          "hist": 48.292
-        },
-        {
-          "date": "12-29 04:00",
-          "close": 48785.13,
-          "ema52": 48927.05,
-          "ema104": 48413.8,
-          "dif": -66.531,
-          "dea": -106.918,
-          "hist": 40.387
-        },
-        {
-          "date": "12-29 05:30",
-          "close": 48327.25,
-          "ema52": 48904.42,
-          "ema104": 48412.15,
-          "dif": -100.582,
-          "dea": -105.65,
-          "hist": 5.069
-        },
-        {
-          "date": "12-29 07:00",
-          "close": 48398.35,
-          "ema52": 48885.32,
-          "ema104": 48411.89,
-          "dif": -120.442,
-          "dea": -108.609,
-          "hist": -11.833
-        },
-        {
-          "date": "12-29 08:30",
-          "close": 48263.37,
-          "ema52": 48861.85,
-          "ema104": 48409.06,
-          "dif": -145.397,
-          "dea": -115.966,
-          "hist": -29.43
-        },
-        {
-          "date": "12-29 10:00",
-          "close": 48238.33,
-          "ema52": 48838.32,
-          "ema104": 48405.81,
-          "dif": -165.289,
-          "dea": -125.831,
-          "hist": -39.458
-        },
-        {
-          "date": "12-29 11:30",
-          "close": 48199.63,
-          "ema52": 48814.22,
-          "ema104": 48401.88,
-          "dif": -182.077,
-          "dea": -137.08,
-          "hist": -44.997
+          "date": "12-29 11:00",
+          "close": 48091.88,
+          "ema52": 48805.38,
+          "ema104": 48381.6,
+          "dif": -169.898,
+          "dea": -122.609,
+          "hist": -47.289
         },
         {
           "date": "12-29 12:30",
-          "close": 48220.88,
-          "ema52": 48791.83,
-          "ema104": 48398.43,
-          "dif": -191.461,
-          "dea": -147.956,
-          "hist": -43.505
+          "close": 48055.84,
+          "ema52": 48777.09,
+          "ema104": 48375.39,
+          "dif": -194.285,
+          "dea": -136.944,
+          "hist": -57.341
+        },
+        {
+          "date": "12-29 13:30",
+          "close": 47841.29,
+          "ema52": 48741.78,
+          "ema104": 48365.22,
+          "dif": -228.293,
+          "dea": -155.214,
+          "hist": -73.079
         }
       ]
     },
     {
       "symbol": "CAT",
       "isWatchlist": false,
-      "price": 586.19,
-      "changePct": -0.02,
-      "rsi14": 72,
+      "price": 584.31,
+      "changePct": -0.16,
+      "rsi14": 68.1,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 571.9,
-        "ema104": 576.11,
-        "distToEma52Pct": 2.5,
-        "distToEma104Pct": 1.75,
-        "ema52SlopePct": 0.54,
-        "zeroAxisState": "远离零轴",
+        "ema52": 572.34,
+        "ema104": 576.24,
+        "distToEma52Pct": 2.09,
+        "distToEma104Pct": 1.4,
+        "ema52SlopePct": 0.5,
+        "zeroAxisState": "零轴反抽位",
         "divergence": "顶部背离预警",
         "rrToEma104": null,
-        "dif": 5.876,
-        "dea": 6.579,
-        "hist": -0.703,
+        "dif": 5.357,
+        "dea": 6.322,
+        "hist": -0.965,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 560.86,
-          "ema52": 573.7,
-          "ema104": 595.75,
-          "dif": -3.933,
-          "dea": 0.67,
-          "hist": -4.603
-        },
         {
           "date": "12-08 14:30",
           "close": 563.16,
@@ -10237,52 +10228,52 @@
           "hist": -0.57
         },
         {
-          "date": "12-29 12:39",
-          "close": 586.19,
-          "ema52": 571.9,
-          "ema104": 576.11,
-          "dif": 5.876,
-          "dea": 6.579,
-          "hist": -0.703
+          "date": "12-29 13:00",
+          "close": 585.22,
+          "ema52": 571.87,
+          "ema104": 576.09,
+          "dif": 5.798,
+          "dea": 6.563,
+          "hist": -0.765
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 584.31,
+          "ema52": 572.34,
+          "ema104": 576.24,
+          "dif": 5.357,
+          "dea": 6.322,
+          "hist": -0.965
         }
       ]
     },
     {
       "symbol": "COIN",
       "isWatchlist": false,
-      "price": 96.47,
-      "changePct": -0.13,
-      "rsi14": 47.6,
+      "price": 95.3,
+      "changePct": 0.13,
+      "rsi14": 44.6,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-0.77%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "forecastSummary": "股价受压于 EMA52 (-1.85%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
         "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
-        "ema52": 97.21,
-        "ema104": 103.17,
-        "distToEma52Pct": -0.77,
-        "distToEma104Pct": -6.49,
-        "ema52SlopePct": 0.01,
+        "ema52": 97.1,
+        "ema104": 102.99,
+        "distToEma52Pct": -1.85,
+        "distToEma104Pct": -7.47,
+        "ema52SlopePct": -0.13,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
-        "rrToEma104": 4.63,
-        "dif": 0.666,
-        "dea": 0.974,
-        "hist": -0.308,
+        "rrToEma104": 5.38,
+        "dif": 0.356,
+        "dea": 0.834,
+        "hist": -0.477,
         "goldenCross": false,
-        "deathCross": true,
+        "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 98.34,
-          "ema52": 105.05,
-          "ema104": 117.85,
-          "dif": -2.5,
-          "dea": -2.974,
-          "hist": 0.474
-        },
         {
           "date": "12-08 14:30",
           "close": 98.88,
@@ -10806,52 +10797,52 @@
           "hist": -0.22
         },
         {
-          "date": "12-29 12:39",
-          "close": 96.47,
-          "ema52": 97.21,
-          "ema104": 103.17,
-          "dif": 0.666,
-          "dea": 0.974,
-          "hist": -0.308
+          "date": "12-29 13:00",
+          "close": 95.18,
+          "ema52": 97.17,
+          "ema104": 103.14,
+          "dif": 0.563,
+          "dea": 0.953,
+          "hist": -0.39
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 95.3,
+          "ema52": 97.1,
+          "ema104": 102.99,
+          "dif": 0.356,
+          "dea": 0.834,
+          "hist": -0.477
         }
       ]
     },
     {
       "symbol": "COP",
       "isWatchlist": false,
-      "price": 139.68,
-      "changePct": 0.27,
-      "rsi14": 77.4,
+      "price": 139.36,
+      "changePct": -0.06,
+      "rsi14": 78.4,
       "macdEma52": {
         "signal": "多头共振上行",
         "bias": "Bullish",
-        "forecastSummary": "股价稳居 EMA52 (+4.29%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
+        "forecastSummary": "股价稳居 EMA52 (+3.9%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
         "counterWarning": "反方提示：多头趋势中需防 MACD 红柱后续缩量背离，若收盘跌破 EMA52 则共振破坏。",
-        "ema52": 133.93,
-        "ema104": 134.4,
-        "distToEma52Pct": 4.29,
-        "distToEma104Pct": 3.93,
-        "ema52SlopePct": 0.74,
+        "ema52": 134.13,
+        "ema104": 134.49,
+        "distToEma52Pct": 3.9,
+        "distToEma104Pct": 3.62,
+        "ema52SlopePct": 0.77,
         "zeroAxisState": "远离零轴",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 2.112,
-        "dea": 1.949,
-        "hist": 0.164,
+        "dif": 2.092,
+        "dea": 1.974,
+        "hist": 0.118,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 136.85,
-          "ema52": 137.81,
-          "ema104": 138.39,
-          "dif": -0.441,
-          "dea": -0.215,
-          "hist": -0.226
-        },
         {
           "date": "12-08 14:30",
           "close": 137.14,
@@ -11375,52 +11366,52 @@
           "hist": 0.147
         },
         {
-          "date": "12-29 12:39",
-          "close": 139.68,
-          "ema52": 133.93,
+          "date": "12-29 13:00",
+          "close": 139.44,
+          "ema52": 133.92,
           "ema104": 134.4,
-          "dif": 2.112,
-          "dea": 1.949,
-          "hist": 0.164
+          "dif": 2.093,
+          "dea": 1.945,
+          "hist": 0.148
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 139.36,
+          "ema52": 134.13,
+          "ema104": 134.49,
+          "dif": 2.092,
+          "dea": 1.974,
+          "hist": 0.118
         }
       ]
     },
     {
       "symbol": "COST",
       "isWatchlist": false,
-      "price": 1054.21,
-      "changePct": 0.1,
-      "rsi14": 63.3,
+      "price": 1055.88,
+      "changePct": 0,
+      "rsi14": 65.2,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 1049.03,
-        "ema104": 1054.03,
-        "distToEma52Pct": 0.49,
-        "distToEma104Pct": 0.02,
-        "ema52SlopePct": 0.09,
+        "ema52": 1049.35,
+        "ema104": 1054.1,
+        "distToEma52Pct": 0.62,
+        "distToEma104Pct": 0.17,
+        "ema52SlopePct": 0.1,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 4.216,
-        "dea": 3.821,
-        "hist": 0.394,
+        "dif": 4.36,
+        "dea": 3.95,
+        "hist": 0.41,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 1082.91,
-          "ema52": 1092.37,
-          "ema104": 1075.81,
-          "dif": 0.066,
-          "dea": 2.307,
-          "hist": -2.24
-        },
         {
           "date": "12-08 14:30",
           "close": 1084.87,
@@ -11944,52 +11935,52 @@
           "hist": 0.548
         },
         {
-          "date": "12-29 12:39",
-          "close": 1054.21,
-          "ema52": 1049.03,
-          "ema104": 1054.03,
-          "dif": 4.216,
-          "dea": 3.821,
-          "hist": 0.394
+          "date": "12-29 13:00",
+          "close": 1055.88,
+          "ema52": 1049.1,
+          "ema104": 1054.06,
+          "dif": 4.349,
+          "dea": 3.848,
+          "hist": 0.501
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 1055.88,
+          "ema52": 1049.35,
+          "ema104": 1054.1,
+          "dif": 4.36,
+          "dea": 3.95,
+          "hist": 0.41
         }
       ]
     },
     {
       "symbol": "CRM",
       "isWatchlist": false,
-      "price": 155.09,
-      "changePct": 0,
-      "rsi14": 52,
+      "price": 155.44,
+      "changePct": -0.09,
+      "rsi14": 59.9,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-3.6%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $160.89 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 160.89,
-        "ema104": 172.12,
-        "distToEma52Pct": -3.6,
-        "distToEma104Pct": -9.89,
-        "ema52SlopePct": -0.72,
+        "forecastSummary": "股价仍处 EMA52 下方 (-3.27%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $160.7 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 160.7,
+        "ema104": 171.81,
+        "distToEma52Pct": -3.27,
+        "distToEma104Pct": -9.53,
+        "ema52SlopePct": -0.67,
         "zeroAxisState": "远离零轴",
         "divergence": null,
-        "rrToEma104": 7.32,
-        "dif": -0.98,
-        "dea": -1.445,
-        "hist": 0.465,
+        "rrToEma104": 7.02,
+        "dif": -0.862,
+        "dea": -1.322,
+        "hist": 0.46,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 182.4,
-          "ema52": 190.22,
-          "ema104": 199.84,
-          "dif": -2.72,
-          "dea": -2.974,
-          "hist": 0.254
-        },
         {
           "date": "12-08 14:30",
           "close": 182.85,
@@ -12513,52 +12504,52 @@
           "hist": 0.52
         },
         {
-          "date": "12-29 12:39",
-          "close": 155.09,
-          "ema52": 160.89,
-          "ema104": 172.12,
-          "dif": -0.98,
-          "dea": -1.445,
-          "hist": 0.465
+          "date": "12-29 13:00",
+          "close": 155.59,
+          "ema52": 160.91,
+          "ema104": 172.13,
+          "dif": -0.94,
+          "dea": -1.437,
+          "hist": 0.496
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 155.44,
+          "ema52": 160.7,
+          "ema104": 171.81,
+          "dif": -0.862,
+          "dea": -1.322,
+          "hist": 0.46
         }
       ]
     },
     {
       "symbol": "CRWD",
       "isWatchlist": false,
-      "price": 263.33,
-      "changePct": -0.17,
-      "rsi14": 68.9,
+      "price": 262.84,
+      "changePct": -0.37,
+      "rsi14": 62.6,
       "macdEma52": {
         "signal": "刚金叉启动",
         "bias": "Bullish",
-        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (250.95) 附近/上方，短线动能刚启动，偏多看涨。",
-        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($250.95) 作为止损参考。",
-        "ema52": 250.95,
-        "ema104": 246.07,
-        "distToEma52Pct": 4.93,
-        "distToEma104Pct": 7.01,
-        "ema52SlopePct": 0.89,
+        "forecastSummary": "MACD 近3日金叉向上且股价位于 EMA52 (251.42) 附近/上方，短线动能刚启动，偏多看涨。",
+        "counterWarning": "反方提示：刚金叉若缺乏量能配合或大盘拖累，易演变为假金叉，需以跌破 EMA52 ($251.42) 作为止损参考。",
+        "ema52": 251.42,
+        "ema104": 246.4,
+        "distToEma52Pct": 4.54,
+        "distToEma104Pct": 6.67,
+        "ema52SlopePct": 0.92,
         "zeroAxisState": "远离零轴",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 3.669,
-        "dea": 3.555,
-        "hist": 0.114,
+        "dif": 3.696,
+        "dea": 3.589,
+        "hist": 0.106,
         "goldenCross": true,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 260.77,
-          "ema52": 242.25,
-          "ema104": 239.14,
-          "dif": 6.1,
-          "dea": 7.504,
-          "hist": -1.404
-        },
         {
           "date": "12-08 14:30",
           "close": 253.71,
@@ -13082,52 +13073,52 @@
           "hist": 0.044
         },
         {
-          "date": "12-29 12:39",
-          "close": 263.33,
-          "ema52": 250.95,
-          "ema104": 246.07,
-          "dif": 3.669,
-          "dea": 3.555,
-          "hist": 0.114
+          "date": "12-29 13:00",
+          "close": 263.83,
+          "ema52": 250.97,
+          "ema104": 246.08,
+          "dif": 3.708,
+          "dea": 3.563,
+          "hist": 0.146
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 262.84,
+          "ema52": 251.42,
+          "ema104": 246.4,
+          "dif": 3.696,
+          "dea": 3.589,
+          "hist": 0.106
         }
       ]
     },
     {
       "symbol": "CVX",
       "isWatchlist": false,
-      "price": 215.11,
-      "changePct": 0.18,
-      "rsi14": 74.4,
+      "price": 214.99,
+      "changePct": -0.04,
+      "rsi14": 74.2,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 206.86,
-        "ema104": 207.82,
-        "distToEma52Pct": 3.99,
-        "distToEma104Pct": 3.5,
-        "ema52SlopePct": 0.75,
+        "ema52": 207.16,
+        "ema104": 207.96,
+        "distToEma52Pct": 3.78,
+        "distToEma104Pct": 3.38,
+        "ema52SlopePct": 0.77,
         "zeroAxisState": "远离零轴",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 3.206,
-        "dea": 2.822,
-        "hist": 0.384,
+        "dif": 3.207,
+        "dea": 2.899,
+        "hist": 0.309,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 212.18,
-          "ema52": 212.86,
-          "ema104": 214,
-          "dif": -0.142,
-          "dea": 0.041,
-          "hist": -0.183
-        },
         {
           "date": "12-08 14:30",
           "close": 212.91,
@@ -13651,52 +13642,52 @@
           "hist": 0.418
         },
         {
-          "date": "12-29 12:39",
-          "close": 215.11,
+          "date": "12-29 13:00",
+          "close": 215.07,
           "ema52": 206.86,
           "ema104": 207.82,
-          "dif": 3.206,
+          "dif": 3.204,
           "dea": 2.822,
-          "hist": 0.384
+          "hist": 0.382
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 214.99,
+          "ema52": 207.16,
+          "ema104": 207.96,
+          "dif": 3.207,
+          "dea": 2.899,
+          "hist": 0.309
         }
       ]
     },
     {
       "symbol": "DE",
       "isWatchlist": false,
-      "price": 637.93,
-      "changePct": 0.17,
-      "rsi14": 63.2,
+      "price": 636.58,
+      "changePct": -0.1,
+      "rsi14": 57.2,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 633.66,
-        "ema104": 637.91,
-        "distToEma52Pct": 0.67,
-        "distToEma104Pct": 0,
-        "ema52SlopePct": 0.15,
+        "ema52": 633.74,
+        "ema104": 637.87,
+        "distToEma52Pct": 0.45,
+        "distToEma104Pct": -0.2,
+        "ema52SlopePct": 0.12,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 3.13,
-        "dea": 3.304,
-        "hist": -0.174,
+        "dif": 2.81,
+        "dea": 3.196,
+        "hist": -0.386,
         "goldenCross": false,
         "deathCross": true,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 651.24,
-          "ema52": 654.13,
-          "ema104": 653.43,
-          "dif": 1.292,
-          "dea": 3.83,
-          "hist": -2.538
-        },
         {
           "date": "12-08 14:30",
           "close": 653.02,
@@ -14220,52 +14211,52 @@
           "hist": -0.051
         },
         {
-          "date": "12-29 12:38",
-          "close": 637.93,
-          "ema52": 633.66,
-          "ema104": 637.91,
-          "dif": 3.13,
-          "dea": 3.304,
-          "hist": -0.174
+          "date": "12-29 13:00",
+          "close": 637.21,
+          "ema52": 633.63,
+          "ema104": 637.89,
+          "dif": 3.072,
+          "dea": 3.293,
+          "hist": -0.221
+        },
+        {
+          "date": "12-29 13:42",
+          "close": 636.58,
+          "ema52": 633.74,
+          "ema104": 637.87,
+          "dif": 2.81,
+          "dea": 3.196,
+          "hist": -0.386
         }
       ]
     },
     {
       "symbol": "GE",
       "isWatchlist": false,
-      "price": 353.95,
-      "changePct": -0.14,
-      "rsi14": 60.1,
+      "price": 352.82,
+      "changePct": -0.02,
+      "rsi14": 52.1,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
-        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
+        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 345.58,
-        "ema104": 338.69,
-        "distToEma52Pct": 2.42,
-        "distToEma104Pct": 4.51,
-        "ema52SlopePct": 0.68,
+        "ema52": 345.82,
+        "ema104": 338.94,
+        "distToEma52Pct": 2.02,
+        "distToEma104Pct": 4.1,
+        "ema52SlopePct": 0.57,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 4.271,
-        "dea": 5.083,
-        "hist": -0.812,
+        "dif": 3.668,
+        "dea": 4.786,
+        "hist": -1.118,
         "goldenCross": false,
-        "deathCross": true,
+        "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 330.54,
-          "ema52": 329.9,
-          "ema104": 325.42,
-          "dif": 0.008,
-          "dea": 1.369,
-          "hist": -1.361
-        },
         {
           "date": "12-08 14:30",
           "close": 334.17,
@@ -14789,52 +14780,52 @@
           "hist": -0.506
         },
         {
-          "date": "12-29 12:39",
-          "close": 353.95,
-          "ema52": 345.58,
-          "ema104": 338.69,
-          "dif": 4.271,
-          "dea": 5.083,
-          "hist": -0.812
+          "date": "12-29 13:00",
+          "close": 352.88,
+          "ema52": 345.54,
+          "ema104": 338.67,
+          "dif": 4.186,
+          "dea": 5.066,
+          "hist": -0.88
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 352.82,
+          "ema52": 345.82,
+          "ema104": 338.94,
+          "dif": 3.668,
+          "dea": 4.786,
+          "hist": -1.118
         }
       ]
     },
     {
       "symbol": "GLD",
       "isWatchlist": false,
-      "price": 325.44,
-      "changePct": 0.04,
-      "rsi14": 38.4,
+      "price": 324.82,
+      "changePct": -0.12,
+      "rsi14": 41.8,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-2.31%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "forecastSummary": "股价受压于 EMA52 (-2.4%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
         "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
-        "ema52": 333.13,
-        "ema104": 337.93,
-        "distToEma52Pct": -2.31,
-        "distToEma104Pct": -3.7,
-        "ema52SlopePct": -0.4,
+        "ema52": 332.81,
+        "ema104": 337.67,
+        "distToEma52Pct": -2.4,
+        "distToEma104Pct": -3.81,
+        "ema52SlopePct": -0.43,
         "zeroAxisState": "零轴反抽位",
-        "divergence": null,
-        "rrToEma104": 2.56,
-        "dif": -1.994,
-        "dea": -1.679,
-        "hist": -0.315,
+        "divergence": "底部背离酝酿",
+        "rrToEma104": 2.64,
+        "dif": -2.149,
+        "dea": -1.776,
+        "hist": -0.373,
         "goldenCross": false,
-        "deathCross": true,
+        "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 345.55,
-          "ema52": 340.87,
-          "ema104": 346.98,
-          "dif": 2.92,
-          "dea": 2.918,
-          "hist": 0.002
-        },
         {
           "date": "12-08 14:30",
           "close": 344.74,
@@ -15358,52 +15349,52 @@
           "hist": -0.249
         },
         {
-          "date": "12-29 12:39",
-          "close": 325.44,
-          "ema52": 333.13,
-          "ema104": 337.93,
-          "dif": -1.994,
-          "dea": -1.679,
-          "hist": -0.315
+          "date": "12-29 13:00",
+          "close": 325.23,
+          "ema52": 333.12,
+          "ema104": 337.92,
+          "dif": -2.012,
+          "dea": -1.682,
+          "hist": -0.329
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 324.82,
+          "ema52": 332.81,
+          "ema104": 337.67,
+          "dif": -2.149,
+          "dea": -1.776,
+          "hist": -0.373
         }
       ]
     },
     {
       "symbol": "GOOGL",
       "isWatchlist": false,
-      "price": 286.7,
-      "changePct": 0.17,
-      "rsi14": 42.1,
+      "price": 285.07,
+      "changePct": -0.15,
+      "rsi14": 44.1,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 284.19,
-        "ema104": 285.43,
-        "distToEma52Pct": 0.88,
-        "distToEma104Pct": 0.44,
-        "ema52SlopePct": 0.3,
+        "ema52": 284.18,
+        "ema104": 285.4,
+        "distToEma52Pct": 0.32,
+        "distToEma104Pct": -0.12,
+        "ema52SlopePct": 0.21,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 1.725,
-        "dea": 2.674,
-        "hist": -0.949,
+        "dif": 1.252,
+        "dea": 2.375,
+        "hist": -1.122,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 286.2,
-          "ema52": 287.38,
-          "ema104": 293.26,
-          "dif": -0.265,
-          "dea": 0.424,
-          "hist": -0.689
-        },
         {
           "date": "12-08 14:30",
           "close": 286.02,
@@ -15927,52 +15918,52 @@
           "hist": -0.866
         },
         {
-          "date": "12-29 12:39",
-          "close": 286.7,
-          "ema52": 284.19,
-          "ema104": 285.43,
-          "dif": 1.725,
-          "dea": 2.674,
-          "hist": -0.949
+          "date": "12-29 13:00",
+          "close": 285.52,
+          "ema52": 284.14,
+          "ema104": 285.41,
+          "dif": 1.631,
+          "dea": 2.655,
+          "hist": -1.024
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 285.07,
+          "ema52": 284.18,
+          "ema104": 285.4,
+          "dif": 1.252,
+          "dea": 2.375,
+          "hist": -1.122
         }
       ]
     },
     {
       "symbol": "GS",
       "isWatchlist": false,
-      "price": 815.38,
-      "changePct": -0.03,
-      "rsi14": 56.6,
+      "price": 813.29,
+      "changePct": -0.2,
+      "rsi14": 63.6,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
         "ema52": 812.81,
-        "ema104": 821.51,
-        "distToEma52Pct": 0.32,
-        "distToEma104Pct": -0.75,
-        "ema52SlopePct": 0.1,
+        "ema104": 821.34,
+        "distToEma52Pct": 0.06,
+        "distToEma104Pct": -0.98,
+        "ema52SlopePct": 0.07,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 2.027,
-        "dea": 2.412,
-        "hist": -0.385,
+        "dif": 1.646,
+        "dea": 2.253,
+        "hist": -0.607,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 801.01,
-          "ema52": 831.51,
-          "ema104": 849.13,
-          "dif": -9.489,
-          "dea": -6.03,
-          "hist": -3.459
-        },
         {
           "date": "12-08 14:30",
           "close": 801.55,
@@ -16496,52 +16487,52 @@
           "hist": -0.273
         },
         {
-          "date": "12-29 12:39",
-          "close": 815.38,
+          "date": "12-29 13:00",
+          "close": 814.93,
+          "ema52": 812.79,
+          "ema104": 821.5,
+          "dif": 1.991,
+          "dea": 2.405,
+          "hist": -0.414
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 813.29,
           "ema52": 812.81,
-          "ema104": 821.51,
-          "dif": 2.027,
-          "dea": 2.412,
-          "hist": -0.385
+          "ema104": 821.34,
+          "dif": 1.646,
+          "dea": 2.253,
+          "hist": -0.607
         }
       ]
     },
     {
       "symbol": "HD",
       "isWatchlist": false,
-      "price": 329.53,
-      "changePct": 0.05,
-      "rsi14": 44.8,
+      "price": 329.33,
+      "changePct": 0.06,
+      "rsi14": 44.5,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
         "forecastSummary": "股价仍处 EMA52 下方 (-1.43%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $334.3 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 334.3,
-        "ema104": 337.27,
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $334.1 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 334.1,
+        "ema104": 337.11,
         "distToEma52Pct": -1.43,
-        "distToEma104Pct": -2.3,
-        "ema52SlopePct": -0.26,
+        "distToEma104Pct": -2.31,
+        "ema52SlopePct": -0.28,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": 1.57,
-        "dif": -0.639,
-        "dea": -0.758,
-        "hist": 0.119,
+        "dif": -0.712,
+        "dea": -0.754,
+        "hist": 0.042,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 348.9,
-          "ema52": 352.61,
-          "ema104": 345.22,
-          "dif": -1.072,
-          "dea": -0.045,
-          "hist": -1.027
-        },
         {
           "date": "12-08 14:30",
           "close": 349.31,
@@ -17065,52 +17056,52 @@
           "hist": 0.201
         },
         {
-          "date": "12-29 12:39",
-          "close": 329.53,
-          "ema52": 334.3,
-          "ema104": 337.27,
-          "dif": -0.639,
-          "dea": -0.758,
-          "hist": 0.119
+          "date": "12-29 13:00",
+          "close": 329.15,
+          "ema52": 334.29,
+          "ema104": 337.26,
+          "dif": -0.669,
+          "dea": -0.764,
+          "hist": 0.095
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 329.33,
+          "ema52": 334.1,
+          "ema104": 337.11,
+          "dif": -0.712,
+          "dea": -0.754,
+          "hist": 0.042
         }
       ]
     },
     {
       "symbol": "HOOD",
       "isWatchlist": false,
-      "price": 72.67,
-      "changePct": -0.28,
-      "rsi14": 31.9,
+      "price": 71.81,
+      "changePct": -0.24,
+      "rsi14": 29.8,
       "macdEma52": {
-        "signal": "高位回调预警",
-        "bias": "Caution",
-        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
-        "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 72.5,
-        "ema104": 73.17,
-        "distToEma52Pct": 0.24,
-        "distToEma104Pct": -0.69,
-        "ema52SlopePct": 0.26,
+        "signal": "空头共振下行",
+        "bias": "Bearish",
+        "forecastSummary": "股价受压于 EMA52 (-0.88%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
+        "ema52": 72.45,
+        "ema104": 73.13,
+        "distToEma52Pct": -0.88,
+        "distToEma104Pct": -1.81,
+        "ema52SlopePct": 0.11,
         "zeroAxisState": "零轴反抽位",
-        "divergence": "顶部背离预警",
-        "rrToEma104": null,
-        "dif": 0.403,
-        "dea": 0.957,
-        "hist": -0.554,
+        "divergence": "顶背离跌破确认",
+        "rrToEma104": 1.23,
+        "dif": 0.154,
+        "dea": 0.787,
+        "hist": -0.633,
         "goldenCross": false,
         "deathCross": false,
-        "aboveEma52": true
+        "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 69.47,
-          "ema52": 70.99,
-          "ema104": 75.79,
-          "dif": -0.648,
-          "dea": -0.244,
-          "hist": -0.403
-        },
         {
           "date": "12-08 14:30",
           "close": 69.24,
@@ -17634,52 +17625,52 @@
           "hist": -0.522
         },
         {
-          "date": "12-29 12:39",
-          "close": 72.67,
-          "ema52": 72.5,
-          "ema104": 73.17,
-          "dif": 0.403,
-          "dea": 0.957,
-          "hist": -0.554
+          "date": "12-29 13:00",
+          "close": 71.98,
+          "ema52": 72.47,
+          "ema104": 73.16,
+          "dif": 0.348,
+          "dea": 0.946,
+          "hist": -0.598
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 71.81,
+          "ema52": 72.45,
+          "ema104": 73.13,
+          "dif": 0.154,
+          "dea": 0.787,
+          "hist": -0.633
         }
       ]
     },
     {
       "symbol": "IBIT",
       "isWatchlist": false,
-      "price": 27.25,
-      "changePct": 0.02,
-      "rsi14": 59.4,
+      "price": 27.03,
+      "changePct": -0.02,
+      "rsi14": 59.8,
       "macdEma52": {
-        "signal": "高位回调预警",
-        "bias": "Caution",
-        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
-        "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 27.09,
-        "ema104": 29.31,
-        "distToEma52Pct": 0.59,
-        "distToEma104Pct": -7.05,
-        "ema52SlopePct": 0.2,
+        "signal": "空头共振下行",
+        "bias": "Bearish",
+        "forecastSummary": "股价受压于 EMA52 (-0.17%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
+        "ema52": 27.08,
+        "ema104": 29.26,
+        "distToEma52Pct": -0.17,
+        "distToEma104Pct": -7.64,
+        "ema52SlopePct": 0.11,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
-        "rrToEma104": null,
-        "dif": 0.369,
-        "dea": 0.346,
-        "hist": 0.022,
+        "rrToEma104": 4.23,
+        "dif": 0.315,
+        "dea": 0.338,
+        "hist": -0.022,
         "goldenCross": false,
-        "deathCross": false,
-        "aboveEma52": true
+        "deathCross": true,
+        "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 26.84,
-          "ema52": 31.87,
-          "ema104": 35.36,
-          "dif": -1.834,
-          "dea": -1.732,
-          "hist": -0.102
-        },
         {
           "date": "12-08 14:30",
           "close": 26.97,
@@ -18203,52 +18194,52 @@
           "hist": 0.052
         },
         {
-          "date": "12-29 12:39",
-          "close": 27.25,
-          "ema52": 27.09,
+          "date": "12-29 13:00",
+          "close": 27.03,
+          "ema52": 27.08,
           "ema104": 29.31,
-          "dif": 0.369,
-          "dea": 0.346,
-          "hist": 0.022
+          "dif": 0.352,
+          "dea": 0.343,
+          "hist": 0.009
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 27.03,
+          "ema52": 27.08,
+          "ema104": 29.26,
+          "dif": 0.315,
+          "dea": 0.338,
+          "hist": -0.022
         }
       ]
     },
     {
       "symbol": "INTC",
       "isWatchlist": false,
-      "price": 57.65,
-      "changePct": 0.09,
-      "rsi14": 57.8,
+      "price": 57.69,
+      "changePct": 0.01,
+      "rsi14": 66.8,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 56.68,
-        "ema104": 58.41,
+        "ema52": 56.72,
+        "ema104": 58.4,
         "distToEma52Pct": 1.7,
-        "distToEma104Pct": -1.31,
+        "distToEma104Pct": -1.23,
         "ema52SlopePct": 0.4,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.394,
-        "dea": 0.375,
-        "hist": 0.019,
+        "dif": 0.39,
+        "dea": 0.378,
+        "hist": 0.011,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 54.68,
-          "ema52": 58.21,
-          "ema104": 63.18,
-          "dif": -1.165,
-          "dea": -0.436,
-          "hist": -0.729
-        },
         {
           "date": "12-08 14:30",
           "close": 54.9,
@@ -18772,52 +18763,52 @@
           "hist": 0.03
         },
         {
-          "date": "12-29 12:39",
-          "close": 57.65,
+          "date": "12-29 13:00",
+          "close": 57.68,
           "ema52": 56.68,
           "ema104": 58.41,
-          "dif": 0.394,
+          "dif": 0.396,
           "dea": 0.375,
-          "hist": 0.019
+          "hist": 0.021
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 57.69,
+          "ema52": 56.72,
+          "ema104": 58.4,
+          "dif": 0.39,
+          "dea": 0.378,
+          "hist": 0.011
         }
       ]
     },
     {
       "symbol": "ISRG",
       "isWatchlist": false,
-      "price": 433.98,
-      "changePct": -0.31,
-      "rsi14": 57.1,
+      "price": 431.58,
+      "changePct": -0.16,
+      "rsi14": 46.3,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 425.74,
-        "ema104": 424.03,
-        "distToEma52Pct": 1.93,
-        "distToEma104Pct": 2.35,
-        "ema52SlopePct": 0.52,
+        "ema52": 425.9,
+        "ema104": 424.14,
+        "distToEma52Pct": 1.33,
+        "distToEma104Pct": 1.75,
+        "ema52SlopePct": 0.42,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 4.293,
-        "dea": 5.285,
-        "hist": -0.992,
+        "dif": 3.571,
+        "dea": 4.921,
+        "hist": -1.35,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 421.7,
-          "ema52": 423.65,
-          "ema104": 427.24,
-          "dif": -0.519,
-          "dea": -0.871,
-          "hist": 0.352
-        },
         {
           "date": "12-08 14:30",
           "close": 424.16,
@@ -19341,52 +19332,52 @@
           "hist": -0.757
         },
         {
-          "date": "12-29 12:39",
-          "close": 433.98,
-          "ema52": 425.74,
-          "ema104": 424.03,
-          "dif": 4.293,
-          "dea": 5.285,
-          "hist": -0.992
+          "date": "12-29 13:00",
+          "close": 432.29,
+          "ema52": 425.68,
+          "ema104": 423.99,
+          "dif": 4.158,
+          "dea": 5.258,
+          "hist": -1.1
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 431.58,
+          "ema52": 425.9,
+          "ema104": 424.14,
+          "dif": 3.571,
+          "dea": 4.921,
+          "hist": -1.35
         }
       ]
     },
     {
       "symbol": "JPM",
       "isWatchlist": false,
-      "price": 311.14,
-      "changePct": -0.03,
-      "rsi14": 79.5,
+      "price": 310.65,
+      "changePct": -0.14,
+      "rsi14": 77.6,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 307.67,
-        "ema104": 311.6,
-        "distToEma52Pct": 1.13,
-        "distToEma104Pct": -0.15,
-        "ema52SlopePct": 0.25,
+        "ema52": 307.78,
+        "ema104": 311.58,
+        "distToEma52Pct": 0.93,
+        "distToEma104Pct": -0.3,
+        "ema52SlopePct": 0.23,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 2.144,
-        "dea": 2.227,
-        "hist": -0.084,
+        "dif": 1.996,
+        "dea": 2.181,
+        "hist": -0.184,
         "goldenCross": false,
         "deathCross": true,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 309.58,
-          "ema52": 321.13,
-          "ema104": 325.56,
-          "dif": -3.076,
-          "dea": -1.961,
-          "hist": -1.114
-        },
         {
           "date": "12-08 14:30",
           "close": 311.32,
@@ -19910,52 +19901,52 @@
           "hist": -0.001
         },
         {
-          "date": "12-29 12:39",
-          "close": 311.14,
+          "date": "12-29 13:00",
+          "close": 311.08,
           "ema52": 307.67,
           "ema104": 311.6,
-          "dif": 2.144,
+          "dif": 2.139,
           "dea": 2.227,
-          "hist": -0.084
+          "hist": -0.087
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 310.65,
+          "ema52": 307.78,
+          "ema104": 311.58,
+          "dif": 1.996,
+          "dea": 2.181,
+          "hist": -0.184
         }
       ]
     },
     {
       "symbol": "LLY",
       "isWatchlist": false,
-      "price": 1347.23,
-      "changePct": 0.22,
-      "rsi14": 77.3,
+      "price": 1348.2,
+      "changePct": -0.04,
+      "rsi14": 71.8,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 1345.6,
-        "ema104": 1355.14,
-        "distToEma52Pct": 0.12,
-        "distToEma104Pct": -0.58,
+        "ema52": 1345.75,
+        "ema104": 1355.03,
+        "distToEma52Pct": 0.18,
+        "distToEma104Pct": -0.5,
         "ema52SlopePct": 0.01,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 3.918,
-        "dea": 1.687,
-        "hist": 2.231,
+        "dif": 4.193,
+        "dea": 2.207,
+        "hist": 1.986,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 1431.78,
-          "ema52": 1404.82,
-          "ema104": 1382.26,
-          "dif": 9.493,
-          "dea": 7.547,
-          "hist": 1.946
-        },
         {
           "date": "12-08 14:30",
           "close": 1431.27,
@@ -20479,52 +20470,52 @@
           "hist": 2.596
         },
         {
-          "date": "12-29 12:39",
-          "close": 1347.23,
-          "ema52": 1345.6,
-          "ema104": 1355.14,
-          "dif": 3.918,
-          "dea": 1.687,
-          "hist": 2.231
+          "date": "12-29 13:00",
+          "close": 1348.7,
+          "ema52": 1345.65,
+          "ema104": 1355.16,
+          "dif": 4.036,
+          "dea": 1.71,
+          "hist": 2.325
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 1348.2,
+          "ema52": 1345.75,
+          "ema104": 1355.03,
+          "dif": 4.193,
+          "dea": 2.207,
+          "hist": 1.986
         }
       ]
     },
     {
       "symbol": "LMT",
       "isWatchlist": false,
-      "price": 627.53,
-      "changePct": 0.06,
-      "rsi14": 76.2,
+      "price": 626.64,
+      "changePct": 0.03,
+      "rsi14": 61.9,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 612.29,
-        "ema104": 605.65,
-        "distToEma52Pct": 2.49,
-        "distToEma104Pct": 3.61,
-        "ema52SlopePct": 0.5,
+        "ema52": 612.8,
+        "ema104": 606.03,
+        "distToEma52Pct": 2.26,
+        "distToEma104Pct": 3.4,
+        "ema52SlopePct": 0.47,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 6.151,
-        "dea": 6.159,
-        "hist": -0.008,
+        "dif": 5.842,
+        "dea": 6.082,
+        "hist": -0.24,
         "goldenCross": false,
         "deathCross": true,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 619.27,
-          "ema52": 605.77,
-          "ema104": 594.77,
-          "dif": 4.866,
-          "dea": 5.939,
-          "hist": -1.074
-        },
         {
           "date": "12-08 14:30",
           "close": 622.73,
@@ -21048,52 +21039,52 @@
           "hist": 0.122
         },
         {
-          "date": "12-29 12:39",
-          "close": 627.53,
-          "ema52": 612.29,
-          "ema104": 605.65,
-          "dif": 6.151,
-          "dea": 6.159,
-          "hist": -0.008
+          "date": "12-29 13:00",
+          "close": 626.47,
+          "ema52": 612.25,
+          "ema104": 605.63,
+          "dif": 6.067,
+          "dea": 6.142,
+          "hist": -0.075
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 626.64,
+          "ema52": 612.8,
+          "ema104": 606.03,
+          "dif": 5.842,
+          "dea": 6.082,
+          "hist": -0.24
         }
       ]
     },
     {
       "symbol": "MA",
       "isWatchlist": false,
-      "price": 682.9,
+      "price": 682.93,
       "changePct": -0.07,
-      "rsi14": 74.5,
+      "rsi14": 70.7,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 667.93,
-        "ema104": 661.45,
-        "distToEma52Pct": 2.24,
-        "distToEma104Pct": 3.24,
-        "ema52SlopePct": 0.48,
+        "ema52": 668.52,
+        "ema104": 661.87,
+        "distToEma52Pct": 2.16,
+        "distToEma104Pct": 3.18,
+        "ema52SlopePct": 0.46,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 6.575,
-        "dea": 6.577,
-        "hist": -0.002,
+        "dif": 6.323,
+        "dea": 6.532,
+        "hist": -0.21,
         "goldenCross": false,
         "deathCross": true,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 675.46,
-          "ema52": 662.58,
-          "ema104": 652.04,
-          "dif": 4.079,
-          "dea": 4.169,
-          "hist": -0.091
-        },
         {
           "date": "12-08 14:30",
           "close": 677.31,
@@ -21617,52 +21608,52 @@
           "hist": 0.267
         },
         {
-          "date": "12-29 12:39",
-          "close": 682.9,
-          "ema52": 667.93,
-          "ema104": 661.45,
-          "dif": 6.575,
-          "dea": 6.577,
-          "hist": -0.002
+          "date": "12-29 13:00",
+          "close": 683.41,
+          "ema52": 667.95,
+          "ema104": 661.46,
+          "dif": 6.615,
+          "dea": 6.585,
+          "hist": 0.031
+        },
+        {
+          "date": "12-29 13:42",
+          "close": 682.93,
+          "ema52": 668.52,
+          "ema104": 661.87,
+          "dif": 6.323,
+          "dea": 6.532,
+          "hist": -0.21
         }
       ]
     },
     {
       "symbol": "MCD",
       "isWatchlist": false,
-      "price": 288.9,
-      "changePct": 0,
-      "rsi14": 78.9,
+      "price": 288.58,
+      "changePct": -0.06,
+      "rsi14": 72.7,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 284.42,
-        "ema104": 281,
-        "distToEma52Pct": 1.58,
-        "distToEma104Pct": 2.81,
-        "ema52SlopePct": 0.34,
+        "ema52": 284.58,
+        "ema104": 281.14,
+        "distToEma52Pct": 1.41,
+        "distToEma104Pct": 2.65,
+        "ema52SlopePct": 0.31,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 1.679,
-        "dea": 1.397,
-        "hist": 0.282,
+        "dif": 1.616,
+        "dea": 1.439,
+        "hist": 0.177,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 282.28,
-          "ema52": 279.39,
-          "ema104": 273.62,
-          "dif": 1.584,
-          "dea": 1.739,
-          "hist": -0.156
-        },
         {
           "date": "12-08 14:30",
           "close": 282.71,
@@ -22186,52 +22177,52 @@
           "hist": 0.364
         },
         {
-          "date": "12-29 12:39",
-          "close": 288.9,
+          "date": "12-29 13:00",
+          "close": 288.75,
           "ema52": 284.42,
           "ema104": 281,
-          "dif": 1.679,
-          "dea": 1.397,
-          "hist": 0.282
+          "dif": 1.667,
+          "dea": 1.395,
+          "hist": 0.272
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 288.58,
+          "ema52": 284.58,
+          "ema104": 281.14,
+          "dif": 1.616,
+          "dea": 1.439,
+          "hist": 0.177
         }
       ]
     },
     {
       "symbol": "META",
       "isWatchlist": false,
-      "price": 723.93,
-      "changePct": -0.2,
-      "rsi14": 41.1,
+      "price": 721.3,
+      "changePct": -0.19,
+      "rsi14": 44.8,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 705.21,
-        "ema104": 683.6,
-        "distToEma52Pct": 2.65,
-        "distToEma104Pct": 5.9,
-        "ema52SlopePct": 0.67,
+        "ema52": 705.77,
+        "ema104": 684.3,
+        "distToEma52Pct": 2.2,
+        "distToEma104Pct": 5.41,
+        "ema52SlopePct": 0.58,
         "zeroAxisState": "零轴反弹位",
         "divergence": "顶部背离预警",
         "rrToEma104": null,
-        "dif": 5.856,
-        "dea": 8.845,
-        "hist": -2.989,
+        "dif": 4.803,
+        "dea": 8.021,
+        "hist": -3.218,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 666.74,
-          "ema52": 632.96,
-          "ema104": 636.79,
-          "dif": 9.122,
-          "dea": 6.885,
-          "hist": 2.237
-        },
         {
           "date": "12-08 14:30",
           "close": 663.61,
@@ -22755,52 +22746,52 @@
           "hist": -2.844
         },
         {
-          "date": "12-29 12:39",
-          "close": 723.93,
-          "ema52": 705.21,
-          "ema104": 683.6,
-          "dif": 5.856,
-          "dea": 8.845,
-          "hist": -2.989
+          "date": "12-29 13:00",
+          "close": 722.67,
+          "ema52": 705.17,
+          "ema104": 683.58,
+          "dif": 5.756,
+          "dea": 8.825,
+          "hist": -3.069
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 721.3,
+          "ema52": 705.77,
+          "ema104": 684.3,
+          "dif": 4.803,
+          "dea": 8.021,
+          "hist": -3.218
         }
       ]
     },
     {
       "symbol": "MRK",
       "isWatchlist": false,
-      "price": 138.11,
-      "changePct": 0.04,
-      "rsi14": 67.9,
+      "price": 138.24,
+      "changePct": 0,
+      "rsi14": 58.3,
       "macdEma52": {
-        "signal": "底部酝酿反弹",
-        "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-0.07%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $138.2 前仍属弱势反抽，切忌重仓抄底。 ⚠️ 距 EMA104 目标位 ($139.44) 空间仅 +0.95%，盈亏比不足 (R:R=0.64)，谨防赢小亏大！",
-        "ema52": 138.2,
-        "ema104": 139.44,
-        "distToEma52Pct": -0.07,
-        "distToEma104Pct": -0.95,
+        "signal": "高位回调预警",
+        "bias": "Caution",
+        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
+        "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
+        "ema52": 138.21,
+        "ema104": 139.42,
+        "distToEma52Pct": 0.02,
+        "distToEma104Pct": -0.85,
         "ema52SlopePct": -0.01,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
-        "rrToEma104": 0.64,
-        "dif": 0.221,
-        "dea": 0.18,
-        "hist": 0.041,
+        "rrToEma104": null,
+        "dif": 0.23,
+        "dea": 0.192,
+        "hist": 0.039,
         "goldenCross": false,
         "deathCross": false,
-        "aboveEma52": false
+        "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 143.98,
-          "ema52": 142.6,
-          "ema104": 142.87,
-          "dif": 0.571,
-          "dea": 0.694,
-          "hist": -0.123
-        },
         {
           "date": "12-08 14:30",
           "close": 143.63,
@@ -23324,52 +23315,52 @@
           "hist": 0.061
         },
         {
-          "date": "12-29 12:39",
-          "close": 138.11,
-          "ema52": 138.2,
+          "date": "12-29 13:00",
+          "close": 138.24,
+          "ema52": 138.21,
           "ema104": 139.44,
-          "dif": 0.221,
-          "dea": 0.18,
-          "hist": 0.041
+          "dif": 0.232,
+          "dea": 0.182,
+          "hist": 0.05
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 138.24,
+          "ema52": 138.21,
+          "ema104": 139.42,
+          "dif": 0.23,
+          "dea": 0.192,
+          "hist": 0.039
         }
       ]
     },
     {
       "symbol": "MRVL",
       "isWatchlist": false,
-      "price": 159.61,
-      "changePct": -0.01,
-      "rsi14": 42.2,
+      "price": 159.09,
+      "changePct": -0.4,
+      "rsi14": 48.2,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-0.19%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $159.91 前仍属弱势反抽，切忌重仓抄底。 ⚠️ 距 EMA104 目标位 ($160.85) 空间仅 +0.77%，盈亏比不足 (R:R=0.32)，谨防赢小亏大！",
-        "ema52": 159.91,
-        "ema104": 160.85,
-        "distToEma52Pct": -0.19,
-        "distToEma104Pct": -0.77,
-        "ema52SlopePct": 0,
+        "forecastSummary": "股价仍处 EMA52 下方 (-0.5%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $159.89 前仍属弱势反抽，切忌重仓抄底。 ⚠️ 距 EMA104 目标位 ($160.81) 空间仅 +1.07%，盈亏比不足 (R:R=0.52)，谨防赢小亏大！",
+        "ema52": 159.89,
+        "ema104": 160.81,
+        "distToEma52Pct": -0.5,
+        "distToEma104Pct": -1.07,
+        "ema52SlopePct": -0.01,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
-        "rrToEma104": 0.32,
-        "dif": -0.859,
-        "dea": -0.506,
-        "hist": -0.353,
+        "rrToEma104": 0.52,
+        "dif": -0.899,
+        "dea": -0.583,
+        "hist": -0.316,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 146.68,
-          "ema52": 149.23,
-          "ema104": 161.98,
-          "dif": -0.375,
-          "dea": 1.109,
-          "hist": -1.485
-        },
         {
           "date": "12-08 14:30",
           "close": 146.65,
@@ -23893,52 +23884,52 @@
           "hist": -0.421
         },
         {
-          "date": "12-29 12:39",
-          "close": 159.61,
-          "ema52": 159.91,
+          "date": "12-29 13:00",
+          "close": 159.73,
+          "ema52": 159.92,
           "ema104": 160.85,
-          "dif": -0.859,
-          "dea": -0.506,
-          "hist": -0.353
+          "dif": -0.85,
+          "dea": -0.504,
+          "hist": -0.346
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 159.09,
+          "ema52": 159.89,
+          "ema104": 160.81,
+          "dif": -0.899,
+          "dea": -0.583,
+          "hist": -0.316
         }
       ]
     },
     {
       "symbol": "MS",
       "isWatchlist": false,
-      "price": 167.16,
-      "changePct": -0.08,
-      "rsi14": 49.3,
+      "price": 166.72,
+      "changePct": -0.18,
+      "rsi14": 55.7,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (0%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
-        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。 ⚠️ 距 EMA104 目标位 ($169.43) 空间仅 +1.34%，盈亏比不足 (R:R=0.9)，谨防赢小亏大！",
-        "ema52": 167.16,
-        "ema104": 169.43,
-        "distToEma52Pct": 0,
-        "distToEma104Pct": -1.34,
-        "ema52SlopePct": 0.05,
+        "forecastSummary": "股价受压于 EMA52 (-0.25%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。 ⚠️ 距 EMA104 目标位 ($169.37) 空间仅 +1.57%，盈亏比不足 (R:R=1.06)，谨防赢小亏大！",
+        "ema52": 167.14,
+        "ema104": 169.37,
+        "distToEma52Pct": -0.25,
+        "distToEma104Pct": -1.57,
+        "ema52SlopePct": 0.02,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
-        "rrToEma104": 0.9,
-        "dif": 0.373,
-        "dea": 0.53,
-        "hist": -0.158,
+        "rrToEma104": 1.06,
+        "dif": 0.268,
+        "dea": 0.476,
+        "hist": -0.208,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 168.04,
-          "ema52": 172.96,
-          "ema104": 176.61,
-          "dif": -1.767,
-          "dea": -1.346,
-          "hist": -0.421
-        },
         {
           "date": "12-08 14:30",
           "close": 168.63,
@@ -24462,52 +24453,52 @@
           "hist": -0.125
         },
         {
-          "date": "12-29 12:38",
-          "close": 167.16,
+          "date": "12-29 13:00",
+          "close": 167.02,
           "ema52": 167.16,
           "ema104": 169.43,
-          "dif": 0.373,
-          "dea": 0.53,
-          "hist": -0.158
+          "dif": 0.362,
+          "dea": 0.528,
+          "hist": -0.167
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 166.72,
+          "ema52": 167.14,
+          "ema104": 169.37,
+          "dif": 0.268,
+          "dea": 0.476,
+          "hist": -0.208
         }
       ]
     },
     {
       "symbol": "MSFT",
       "isWatchlist": false,
-      "price": 459.38,
-      "changePct": -0.44,
-      "rsi14": 51.1,
+      "price": 459.91,
+      "changePct": 0.04,
+      "rsi14": 62.5,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
-        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
+        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 456.21,
-        "ema104": 464.95,
-        "distToEma52Pct": 0.69,
-        "distToEma104Pct": -1.2,
-        "ema52SlopePct": 0.29,
+        "ema52": 456.36,
+        "ema104": 464.86,
+        "distToEma52Pct": 0.78,
+        "distToEma104Pct": -1.07,
+        "ema52SlopePct": 0.24,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 3.557,
-        "dea": 4.344,
-        "hist": -0.787,
+        "dif": 3.184,
+        "dea": 4.116,
+        "hist": -0.932,
         "goldenCross": false,
-        "deathCross": true,
+        "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 473.55,
-          "ema52": 478.85,
-          "ema104": 494.39,
-          "dif": -4.826,
-          "dea": -7.767,
-          "hist": 2.942
-        },
         {
           "date": "12-08 14:30",
           "close": 477.13,
@@ -25031,52 +25022,52 @@
           "hist": -0.479
         },
         {
-          "date": "12-29 12:39",
-          "close": 459.38,
-          "ema52": 456.21,
-          "ema104": 464.95,
-          "dif": 3.557,
-          "dea": 4.344,
-          "hist": -0.787
+          "date": "12-29 13:00",
+          "close": 459.72,
+          "ema52": 456.22,
+          "ema104": 464.96,
+          "dif": 3.584,
+          "dea": 4.35,
+          "hist": -0.766
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 459.91,
+          "ema52": 456.36,
+          "ema104": 464.86,
+          "dif": 3.184,
+          "dea": 4.116,
+          "hist": -0.932
         }
       ]
     },
     {
       "symbol": "MSTR",
       "isWatchlist": false,
-      "price": 62.52,
-      "changePct": 0.35,
-      "rsi14": 53.6,
+      "price": 61.9,
+      "changePct": 0.05,
+      "rsi14": 60,
       "macdEma52": {
-        "signal": "底部酝酿反弹",
-        "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-0.3%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $62.71 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 62.71,
-        "ema104": 71.44,
-        "distToEma52Pct": -0.3,
-        "distToEma104Pct": -12.49,
-        "ema52SlopePct": 0.06,
+        "signal": "空头共振下行",
+        "bias": "Bearish",
+        "forecastSummary": "股价受压于 EMA52 (-1.21%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
+        "ema52": 62.66,
+        "ema104": 71.25,
+        "distToEma52Pct": -1.21,
+        "distToEma104Pct": -13.12,
+        "ema52SlopePct": -0.05,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
-        "rrToEma104": 3.34,
-        "dif": 0.967,
-        "dea": 0.946,
-        "hist": 0.022,
+        "rrToEma104": 7.76,
+        "dif": 0.804,
+        "dea": 0.909,
+        "hist": -0.105,
         "goldenCross": false,
-        "deathCross": false,
+        "deathCross": true,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 64.42,
-          "ema52": 78.96,
-          "ema104": 94.11,
-          "dif": -5.002,
-          "dea": -4.888,
-          "hist": -0.114
-        },
         {
           "date": "12-08 14:30",
           "close": 64.5,
@@ -25600,52 +25591,52 @@
           "hist": 0.107
         },
         {
-          "date": "12-29 12:39",
-          "close": 62.52,
-          "ema52": 62.71,
-          "ema104": 71.44,
-          "dif": 0.967,
-          "dea": 0.946,
-          "hist": 0.022
+          "date": "12-29 13:00",
+          "close": 61.87,
+          "ema52": 62.69,
+          "ema104": 71.43,
+          "dif": 0.915,
+          "dea": 0.935,
+          "hist": -0.02
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 61.9,
+          "ema52": 62.66,
+          "ema104": 71.25,
+          "dif": 0.804,
+          "dea": 0.909,
+          "hist": -0.105
         }
       ]
     },
     {
       "symbol": "MU",
       "isWatchlist": false,
-      "price": 718.35,
-      "changePct": -0.96,
-      "rsi14": 20,
+      "price": 713.63,
+      "changePct": -0.42,
+      "rsi14": 21.9,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-5.35%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "forecastSummary": "股价受压于 EMA52 (-5.75%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
         "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
-        "ema52": 758.94,
-        "ema104": 757.73,
-        "distToEma52Pct": -5.35,
-        "distToEma104Pct": -5.2,
-        "ema52SlopePct": -0.77,
+        "ema52": 757.17,
+        "ema104": 756.86,
+        "distToEma52Pct": -5.75,
+        "distToEma104Pct": -5.71,
+        "ema52SlopePct": -0.89,
         "zeroAxisState": "远离零轴",
         "divergence": null,
-        "rrToEma104": 3.65,
-        "dif": -14.069,
-        "dea": -9.157,
-        "hist": -4.912,
+        "rrToEma104": 4.04,
+        "dif": -15.535,
+        "dea": -10.454,
+        "hist": -5.081,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 667.42,
-          "ema52": 701.39,
-          "ema104": 737.81,
-          "dif": -8.627,
-          "dea": 0.765,
-          "hist": -9.391
-        },
         {
           "date": "12-08 14:30",
           "close": 666.44,
@@ -26169,52 +26160,52 @@
           "hist": -4.678
         },
         {
-          "date": "12-29 12:39",
-          "close": 718.35,
-          "ema52": 758.94,
-          "ema104": 757.73,
-          "dif": -14.069,
-          "dea": -9.157,
-          "hist": -4.912
+          "date": "12-29 13:00",
+          "close": 716.66,
+          "ema52": 758.87,
+          "ema104": 757.7,
+          "dif": -14.204,
+          "dea": -9.184,
+          "hist": -5.02
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 713.63,
+          "ema52": 757.17,
+          "ema104": 756.86,
+          "dif": -15.535,
+          "dea": -10.454,
+          "hist": -5.081
         }
       ]
     },
     {
       "symbol": "NFLX",
       "isWatchlist": false,
-      "price": 63.47,
+      "price": 63.28,
       "changePct": -0.17,
-      "rsi14": 52.2,
+      "rsi14": 34.1,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 62.45,
-        "ema104": 61.86,
-        "distToEma52Pct": 1.64,
-        "distToEma104Pct": 2.61,
-        "ema52SlopePct": 0.57,
+        "ema52": 62.47,
+        "ema104": 61.88,
+        "distToEma52Pct": 1.29,
+        "distToEma104Pct": 2.26,
+        "ema52SlopePct": 0.45,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.65,
-        "dea": 0.935,
-        "hist": -0.285,
+        "dif": 0.523,
+        "dea": 0.852,
+        "hist": -0.328,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 59.28,
-          "ema52": 59.8,
-          "ema104": 61.2,
-          "dif": -0.22,
-          "dea": -0.254,
-          "hist": 0.035
-        },
         {
           "date": "12-08 14:30",
           "close": 59.63,
@@ -26738,52 +26729,52 @@
           "hist": -0.23
         },
         {
-          "date": "12-29 12:39",
-          "close": 63.47,
-          "ema52": 62.45,
-          "ema104": 61.86,
-          "dif": 0.65,
-          "dea": 0.935,
-          "hist": -0.285
+          "date": "12-29 13:00",
+          "close": 63.39,
+          "ema52": 62.44,
+          "ema104": 61.85,
+          "dif": 0.644,
+          "dea": 0.934,
+          "hist": -0.29
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 63.28,
+          "ema52": 62.47,
+          "ema104": 61.88,
+          "dif": 0.523,
+          "dea": 0.852,
+          "hist": -0.328
         }
       ]
     },
     {
       "symbol": "NKE",
       "isWatchlist": false,
-      "price": 33.64,
-      "changePct": 0.04,
-      "rsi14": 76.1,
+      "price": 33.63,
+      "changePct": -0.3,
+      "rsi14": 78.5,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
         "ema52": 33.53,
-        "ema104": 34.26,
-        "distToEma52Pct": 0.34,
-        "distToEma104Pct": -1.81,
-        "ema52SlopePct": 0.08,
+        "ema104": 34.25,
+        "distToEma52Pct": 0.3,
+        "distToEma104Pct": -1.8,
+        "ema52SlopePct": 0.1,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.142,
-        "dea": 0.005,
-        "hist": 0.136,
+        "dif": 0.157,
+        "dea": 0.037,
+        "hist": 0.12,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 34.1,
-          "ema52": 35.52,
-          "ema104": 36.02,
-          "dif": -0.412,
-          "dea": -0.296,
-          "hist": -0.116
-        },
         {
           "date": "12-08 14:30",
           "close": 34.25,
@@ -27307,52 +27298,52 @@
           "hist": 0.155
         },
         {
-          "date": "12-29 12:39",
-          "close": 33.64,
+          "date": "12-29 13:00",
+          "close": 33.73,
           "ema52": 33.53,
           "ema104": 34.26,
-          "dif": 0.142,
-          "dea": 0.005,
-          "hist": 0.136
+          "dif": 0.149,
+          "dea": 0.007,
+          "hist": 0.142
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 33.63,
+          "ema52": 33.53,
+          "ema104": 34.25,
+          "dif": 0.157,
+          "dea": 0.037,
+          "hist": 0.12
         }
       ]
     },
     {
       "symbol": "NOW",
       "isWatchlist": false,
-      "price": 79.42,
-      "changePct": -0.16,
-      "rsi14": 54.6,
+      "price": 79.61,
+      "changePct": 0.2,
+      "rsi14": 64.5,
       "macdEma52": {
         "signal": "底部酝酿反弹",
         "bias": "Rebound",
-        "forecastSummary": "股价仍处 EMA52 下方 (-0.76%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
-        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $80.02 前仍属弱势反抽，切忌重仓抄底。",
-        "ema52": 80.02,
-        "ema104": 85.22,
-        "distToEma52Pct": -0.76,
-        "distToEma104Pct": -6.82,
+        "forecastSummary": "股价仍处 EMA52 下方 (-0.51%)，但 MACD 出现金叉或绿柱连续收窄，空头动能衰减，酝酿超跌反抽。",
+        "counterWarning": "反方提示：EMA52 之下反弹常受均线反压，未放量收复 $80.01 前仍属弱势反抽，切忌重仓抄底。",
+        "ema52": 80.01,
+        "ema104": 85.12,
+        "distToEma52Pct": -0.51,
+        "distToEma104Pct": -6.48,
         "ema52SlopePct": -0.1,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
-        "rrToEma104": 4.32,
-        "dif": 0.264,
-        "dea": 0.19,
-        "hist": 0.074,
+        "rrToEma104": 3.59,
+        "dif": 0.261,
+        "dea": 0.205,
+        "hist": 0.056,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 84.83,
-          "ema52": 89.91,
-          "ema104": 98.62,
-          "dif": -1.661,
-          "dea": -1.672,
-          "hist": 0.011
-        },
         {
           "date": "12-08 14:30",
           "close": 85.27,
@@ -27876,52 +27867,52 @@
           "hist": 0.113
         },
         {
-          "date": "12-29 12:39",
-          "close": 79.42,
-          "ema52": 80.02,
-          "ema104": 85.22,
-          "dif": 0.264,
-          "dea": 0.19,
-          "hist": 0.074
+          "date": "12-29 13:00",
+          "close": 79.44,
+          "ema52": 80.03,
+          "ema104": 85.23,
+          "dif": 0.266,
+          "dea": 0.191,
+          "hist": 0.076
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 79.61,
+          "ema52": 80.01,
+          "ema104": 85.12,
+          "dif": 0.261,
+          "dea": 0.205,
+          "hist": 0.056
         }
       ]
     },
     {
       "symbol": "NVO",
       "isWatchlist": false,
-      "price": 40.17,
+      "price": 40.26,
       "changePct": -0.01,
-      "rsi14": 75.5,
+      "rsi14": 73.7,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 39.8,
-        "ema104": 39.97,
-        "distToEma52Pct": 0.94,
-        "distToEma104Pct": 0.52,
-        "ema52SlopePct": 0.27,
+        "ema52": 39.82,
+        "ema104": 39.98,
+        "distToEma52Pct": 1.09,
+        "distToEma104Pct": 0.7,
+        "ema52SlopePct": 0.25,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.253,
-        "dea": 0.128,
-        "hist": 0.125,
+        "dif": 0.262,
+        "dea": 0.156,
+        "hist": 0.106,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 41.08,
-          "ema52": 40.84,
-          "ema104": 40.43,
-          "dif": 0.045,
-          "dea": 0.133,
-          "hist": -0.088
-        },
         {
           "date": "12-08 14:30",
           "close": 41.03,
@@ -28445,52 +28436,52 @@
           "hist": 0.156
         },
         {
-          "date": "12-29 12:39",
-          "close": 40.17,
+          "date": "12-29 13:00",
+          "close": 40.26,
           "ema52": 39.8,
           "ema104": 39.97,
-          "dif": 0.253,
-          "dea": 0.128,
-          "hist": 0.125
+          "dif": 0.259,
+          "dea": 0.129,
+          "hist": 0.13
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 40.26,
+          "ema52": 39.82,
+          "ema104": 39.98,
+          "dif": 0.262,
+          "dea": 0.156,
+          "hist": 0.106
         }
       ]
     },
     {
       "symbol": "ORCL",
       "isWatchlist": false,
-      "price": 115.83,
-      "changePct": -0.18,
-      "rsi14": 41.2,
+      "price": 115.43,
+      "changePct": -0.3,
+      "rsi14": 44.3,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 114.02,
-        "ema104": 112.89,
-        "distToEma52Pct": 1.59,
-        "distToEma104Pct": 2.6,
-        "ema52SlopePct": 0.48,
+        "ema52": 114.07,
+        "ema104": 112.94,
+        "distToEma52Pct": 1.19,
+        "distToEma104Pct": 2.21,
+        "ema52SlopePct": 0.4,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.466,
-        "dea": 1.131,
-        "hist": -0.665,
+        "dif": 0.297,
+        "dea": 0.964,
+        "hist": -0.666,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 95.99,
-          "ema52": 105.31,
-          "ema104": 112.08,
-          "dif": -3.79,
-          "dea": -3.452,
-          "hist": -0.338
-        },
         {
           "date": "12-08 14:30",
           "close": 96.38,
@@ -29014,52 +29005,52 @@
           "hist": -0.667
         },
         {
-          "date": "12-29 12:39",
-          "close": 115.83,
+          "date": "12-29 13:00",
+          "close": 115.78,
           "ema52": 114.02,
           "ema104": 112.89,
-          "dif": 0.466,
-          "dea": 1.131,
-          "hist": -0.665
+          "dif": 0.462,
+          "dea": 1.13,
+          "hist": -0.668
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 115.43,
+          "ema52": 114.07,
+          "ema104": 112.94,
+          "dif": 0.297,
+          "dea": 0.964,
+          "hist": -0.666
         }
       ]
     },
     {
       "symbol": "OXY",
       "isWatchlist": false,
-      "price": 53.56,
-      "changePct": 0.14,
-      "rsi14": 70.1,
+      "price": 53.44,
+      "changePct": -0.03,
+      "rsi14": 83.3,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 51.98,
+        "ema52": 52.03,
         "ema104": 52.93,
-        "distToEma52Pct": 3.05,
-        "distToEma104Pct": 1.2,
-        "ema52SlopePct": 0.55,
+        "distToEma52Pct": 2.72,
+        "distToEma104Pct": 0.96,
+        "ema52SlopePct": 0.56,
         "zeroAxisState": "远离零轴",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.692,
-        "dea": 0.614,
-        "hist": 0.077,
+        "dif": 0.678,
+        "dea": 0.626,
+        "hist": 0.053,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 54.36,
-          "ema52": 55.14,
-          "ema104": 56.22,
-          "dif": -0.216,
-          "dea": -0.133,
-          "hist": -0.084
-        },
         {
           "date": "12-08 14:30",
           "close": 54.47,
@@ -29583,52 +29574,52 @@
           "hist": 0.083
         },
         {
-          "date": "12-29 12:39",
-          "close": 53.56,
-          "ema52": 51.98,
+          "date": "12-29 13:00",
+          "close": 53.46,
+          "ema52": 51.97,
+          "ema104": 52.92,
+          "dif": 0.683,
+          "dea": 0.612,
+          "hist": 0.071
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 53.44,
+          "ema52": 52.03,
           "ema104": 52.93,
-          "dif": 0.692,
-          "dea": 0.614,
-          "hist": 0.077
+          "dif": 0.678,
+          "dea": 0.626,
+          "hist": 0.053
         }
       ]
     },
     {
       "symbol": "PANW",
       "isWatchlist": false,
-      "price": 509.73,
-      "changePct": 0.02,
-      "rsi14": 69.1,
+      "price": 507.36,
+      "changePct": -0.15,
+      "rsi14": 61,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 477.03,
-        "ema104": 449.29,
-        "distToEma52Pct": 6.86,
-        "distToEma104Pct": 13.45,
-        "ema52SlopePct": 1.27,
+        "ema52": 478.11,
+        "ema104": 450.37,
+        "distToEma52Pct": 6.12,
+        "distToEma104Pct": 12.65,
+        "ema52SlopePct": 1.26,
         "zeroAxisState": "远离零轴",
         "divergence": "顶部背离预警",
         "rrToEma104": null,
-        "dif": 8.577,
-        "dea": 8.93,
-        "hist": -0.353,
+        "dif": 8.278,
+        "dea": 8.779,
+        "hist": -0.501,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 477.23,
-          "ema52": 411.5,
-          "ema104": 388.44,
-          "dif": 20.563,
-          "dea": 21.542,
-          "hist": -0.978
-        },
         {
           "date": "12-08 14:30",
           "close": 467.99,
@@ -30152,52 +30143,52 @@
           "hist": -0.553
         },
         {
-          "date": "12-29 12:39",
-          "close": 509.73,
-          "ema52": 477.03,
-          "ema104": 449.29,
-          "dif": 8.577,
-          "dea": 8.93,
-          "hist": -0.353
+          "date": "12-29 13:00",
+          "close": 508.1,
+          "ema52": 476.97,
+          "ema104": 449.26,
+          "dif": 8.447,
+          "dea": 8.904,
+          "hist": -0.457
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 507.36,
+          "ema52": 478.11,
+          "ema104": 450.37,
+          "dif": 8.278,
+          "dea": 8.779,
+          "hist": -0.501
         }
       ]
     },
     {
       "symbol": "QCOM",
       "isWatchlist": false,
-      "price": 163.16,
-      "changePct": -0.08,
-      "rsi14": 57.3,
+      "price": 162.65,
+      "changePct": -0.14,
+      "rsi14": 51.8,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 161.75,
-        "ema104": 162.68,
-        "distToEma52Pct": 0.88,
-        "distToEma104Pct": 0.3,
-        "ema52SlopePct": 0.2,
+        "ema52": 161.77,
+        "ema104": 162.67,
+        "distToEma52Pct": 0.54,
+        "distToEma104Pct": -0.02,
+        "ema52SlopePct": 0.18,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.604,
-        "dea": 0.778,
-        "hist": -0.174,
+        "dif": 0.502,
+        "dea": 0.719,
+        "hist": -0.218,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 156.21,
-          "ema52": 164.89,
-          "ema104": 167.43,
-          "dif": -3.304,
-          "dea": -2.441,
-          "hist": -0.863
-        },
         {
           "date": "12-08 14:30",
           "close": 156.49,
@@ -30721,52 +30712,52 @@
           "hist": -0.17
         },
         {
-          "date": "12-29 12:39",
-          "close": 163.16,
-          "ema52": 161.75,
-          "ema104": 162.68,
-          "dif": 0.604,
-          "dea": 0.778,
-          "hist": -0.174
+          "date": "12-29 13:00",
+          "close": 162.88,
+          "ema52": 161.74,
+          "ema104": 162.67,
+          "dif": 0.582,
+          "dea": 0.774,
+          "hist": -0.192
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 162.65,
+          "ema52": 161.77,
+          "ema104": 162.67,
+          "dif": 0.502,
+          "dea": 0.719,
+          "hist": -0.218
         }
       ]
     },
     {
       "symbol": "RTX",
       "isWatchlist": false,
-      "price": 209.17,
-      "changePct": -0.07,
-      "rsi14": 63.2,
+      "price": 208.97,
+      "changePct": 0.2,
+      "rsi14": 53.1,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
-        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
+        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 205.62,
-        "ema104": 203.09,
-        "distToEma52Pct": 1.73,
-        "distToEma104Pct": 2.99,
-        "ema52SlopePct": 0.44,
+        "ema52": 205.72,
+        "ema104": 203.19,
+        "distToEma52Pct": 1.58,
+        "distToEma104Pct": 2.85,
+        "ema52SlopePct": 0.37,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 1.778,
-        "dea": 2.03,
-        "hist": -0.253,
+        "dif": 1.57,
+        "dea": 1.93,
+        "hist": -0.36,
         "goldenCross": false,
-        "deathCross": true,
+        "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 202.77,
-          "ema52": 200.93,
-          "ema104": 198.35,
-          "dif": 0.864,
-          "dea": 1.51,
-          "hist": -0.646
-        },
         {
           "date": "12-08 14:30",
           "close": 204.1,
@@ -31290,52 +31281,52 @@
           "hist": -0.145
         },
         {
-          "date": "12-29 12:39",
-          "close": 209.17,
-          "ema52": 205.62,
-          "ema104": 203.09,
-          "dif": 1.778,
-          "dea": 2.03,
-          "hist": -0.253
+          "date": "12-29 13:00",
+          "close": 208.55,
+          "ema52": 205.6,
+          "ema104": 203.08,
+          "dif": 1.729,
+          "dea": 2.021,
+          "hist": -0.292
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 208.97,
+          "ema52": 205.72,
+          "ema104": 203.19,
+          "dif": 1.57,
+          "dea": 1.93,
+          "hist": -0.36
         }
       ]
     },
     {
       "symbol": "SBUX",
       "isWatchlist": false,
-      "price": 108.06,
-      "changePct": -0.01,
-      "rsi14": 90.8,
+      "price": 107.97,
+      "changePct": 0,
+      "rsi14": 87.8,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 105.61,
-        "ema104": 105.57,
-        "distToEma52Pct": 2.32,
-        "distToEma104Pct": 2.36,
-        "ema52SlopePct": 0.48,
+        "ema52": 105.7,
+        "ema104": 105.61,
+        "distToEma52Pct": 2.15,
+        "distToEma104Pct": 2.24,
+        "ema52SlopePct": 0.46,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 1.101,
-        "dea": 0.869,
-        "hist": 0.233,
+        "dif": 1.081,
+        "dea": 0.91,
+        "hist": 0.171,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 108.47,
-          "ema52": 108.81,
-          "ema104": 106.96,
-          "dif": 0.001,
-          "dea": 0.323,
-          "hist": -0.322
-        },
         {
           "date": "12-08 14:30",
           "close": 108.71,
@@ -31859,52 +31850,52 @@
           "hist": 0.284
         },
         {
-          "date": "12-29 12:39",
-          "close": 108.06,
+          "date": "12-29 13:00",
+          "close": 107.97,
           "ema52": 105.61,
           "ema104": 105.57,
-          "dif": 1.101,
-          "dea": 0.869,
-          "hist": 0.233
+          "dif": 1.094,
+          "dea": 0.867,
+          "hist": 0.227
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 107.97,
+          "ema52": 105.7,
+          "ema104": 105.61,
+          "dif": 1.081,
+          "dea": 0.91,
+          "hist": 0.171
         }
       ]
     },
     {
       "symbol": "SCHW",
       "isWatchlist": false,
-      "price": 94.95,
-      "changePct": -0.06,
-      "rsi14": 55.8,
+      "price": 94.86,
+      "changePct": -0.11,
+      "rsi14": 44.9,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 93.63,
-        "ema104": 93.04,
-        "distToEma52Pct": 1.41,
-        "distToEma104Pct": 2.05,
-        "ema52SlopePct": 0.35,
+        "ema52": 93.67,
+        "ema104": 93.08,
+        "distToEma52Pct": 1.27,
+        "distToEma104Pct": 1.92,
+        "ema52SlopePct": 0.32,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.612,
-        "dea": 0.77,
-        "hist": -0.158,
+        "dif": 0.549,
+        "dea": 0.726,
+        "hist": -0.177,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 92.93,
-          "ema52": 92.17,
-          "ema104": 92.41,
-          "dif": -0.203,
-          "dea": -0.47,
-          "hist": 0.267
-        },
         {
           "date": "12-08 14:30",
           "close": 93.6,
@@ -32428,52 +32419,52 @@
           "hist": -0.134
         },
         {
-          "date": "12-29 12:39",
-          "close": 94.95,
+          "date": "12-29 13:00",
+          "close": 94.97,
           "ema52": 93.63,
           "ema104": 93.04,
-          "dif": 0.612,
+          "dif": 0.613,
           "dea": 0.77,
-          "hist": -0.158
+          "hist": -0.157
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 94.86,
+          "ema52": 93.67,
+          "ema104": 93.08,
+          "dif": 0.549,
+          "dea": 0.726,
+          "hist": -0.177
         }
       ]
     },
     {
       "symbol": "SLB",
       "isWatchlist": false,
-      "price": 47.53,
-      "changePct": 0.23,
-      "rsi14": 73.6,
+      "price": 47.46,
+      "changePct": -0.05,
+      "rsi14": 82.7,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 46.08,
-        "ema104": 46.66,
-        "distToEma52Pct": 3.14,
-        "distToEma104Pct": 1.86,
+        "ema52": 46.13,
+        "ema104": 46.68,
+        "distToEma52Pct": 2.87,
+        "distToEma104Pct": 1.67,
         "ema52SlopePct": 0.58,
         "zeroAxisState": "远离零轴",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.66,
+        "dif": 0.642,
         "dea": 0.639,
-        "hist": 0.021,
+        "hist": 0.003,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 47.73,
-          "ema52": 48.68,
-          "ema104": 49.09,
-          "dif": -0.327,
-          "dea": -0.2,
-          "hist": -0.127
-        },
         {
           "date": "12-08 14:30",
           "close": 48.28,
@@ -32997,52 +32988,52 @@
           "hist": 0.029
         },
         {
-          "date": "12-29 12:39",
-          "close": 47.53,
+          "date": "12-29 13:00",
+          "close": 47.48,
           "ema52": 46.08,
           "ema104": 46.66,
-          "dif": 0.66,
+          "dif": 0.656,
+          "dea": 0.638,
+          "hist": 0.018
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 47.46,
+          "ema52": 46.13,
+          "ema104": 46.68,
+          "dif": 0.642,
           "dea": 0.639,
-          "hist": 0.021
+          "hist": 0.003
         }
       ]
     },
     {
       "symbol": "SMCI",
       "isWatchlist": false,
-      "price": 26.56,
-      "changePct": -0.09,
-      "rsi14": 56.8,
+      "price": 26.38,
+      "changePct": -0.36,
+      "rsi14": 47.7,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 25.44,
-        "ema104": 25.5,
-        "distToEma52Pct": 4.37,
-        "distToEma104Pct": 4.15,
-        "ema52SlopePct": 1.01,
+        "ema52": 25.48,
+        "ema104": 25.51,
+        "distToEma52Pct": 3.55,
+        "distToEma104Pct": 3.4,
+        "ema52SlopePct": 0.91,
         "zeroAxisState": "远离零轴",
         "divergence": "顶部背离预警",
         "rrToEma104": null,
-        "dif": 0.482,
-        "dea": 0.67,
-        "hist": -0.188,
+        "dif": 0.414,
+        "dea": 0.618,
+        "hist": -0.204,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 21.92,
-          "ema52": 24.52,
-          "ema104": 26.51,
-          "dif": -0.653,
-          "dea": -0.275,
-          "hist": -0.379
-        },
         {
           "date": "12-08 14:30",
           "close": 22.22,
@@ -33566,52 +33557,52 @@
           "hist": -0.179
         },
         {
-          "date": "12-29 12:39",
-          "close": 26.56,
+          "date": "12-29 13:00",
+          "close": 26.48,
           "ema52": 25.44,
           "ema104": 25.5,
-          "dif": 0.482,
-          "dea": 0.67,
-          "hist": -0.188
+          "dif": 0.476,
+          "dea": 0.669,
+          "hist": -0.193
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 26.38,
+          "ema52": 25.48,
+          "ema104": 25.51,
+          "dif": 0.414,
+          "dea": 0.618,
+          "hist": -0.204
         }
       ]
     },
     {
       "symbol": "SNOW",
       "isWatchlist": false,
-      "price": 303.75,
-      "changePct": -0.01,
-      "rsi14": 79.4,
+      "price": 303.71,
+      "changePct": 0.04,
+      "rsi14": 78.7,
       "macdEma52": {
-        "signal": "多头共振上行",
-        "bias": "Bullish",
-        "forecastSummary": "股价稳居 EMA52 (+3.7%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
-        "counterWarning": "反方提示：多头趋势中需防 MACD 红柱后续缩量背离，若收盘跌破 EMA52 则共振破坏。",
-        "ema52": 292.91,
-        "ema104": 291.75,
-        "distToEma52Pct": 3.7,
-        "distToEma104Pct": 4.11,
-        "ema52SlopePct": 0.73,
+        "signal": "高位回调预警",
+        "bias": "Caution",
+        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
+        "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
+        "ema52": 293.31,
+        "ema104": 291.98,
+        "distToEma52Pct": 3.55,
+        "distToEma104Pct": 4.02,
+        "ema52SlopePct": 0.74,
         "zeroAxisState": "远离零轴",
         "divergence": "顶部背离预警",
         "rrToEma104": null,
-        "dif": 3.519,
-        "dea": 3.002,
-        "hist": 0.517,
+        "dif": 3.533,
+        "dea": 3.106,
+        "hist": 0.428,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 297.84,
-          "ema52": 288.36,
-          "ema104": 292.53,
-          "dif": 2.285,
-          "dea": 2.225,
-          "hist": 0.06
-        },
         {
           "date": "12-08 14:30",
           "close": 299.11,
@@ -34135,52 +34126,52 @@
           "hist": 0.56
         },
         {
-          "date": "12-29 12:39",
-          "close": 303.75,
+          "date": "12-29 13:00",
+          "close": 303.58,
           "ema52": 292.91,
           "ema104": 291.75,
-          "dif": 3.519,
-          "dea": 3.002,
-          "hist": 0.517
+          "dif": 3.505,
+          "dea": 2.999,
+          "hist": 0.506
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 303.71,
+          "ema52": 293.31,
+          "ema104": 291.98,
+          "dif": 3.533,
+          "dea": 3.106,
+          "hist": 0.428
         }
       ]
     },
     {
       "symbol": "TMO",
       "isWatchlist": false,
-      "price": 727.55,
-      "changePct": 0.09,
-      "rsi14": 71.6,
+      "price": 726.1,
+      "changePct": 0,
+      "rsi14": 67.5,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 710.98,
-        "ema104": 702.93,
-        "distToEma52Pct": 2.33,
-        "distToEma104Pct": 3.5,
-        "ema52SlopePct": 0.47,
+        "ema52": 711.5,
+        "ema104": 703.34,
+        "distToEma52Pct": 2.05,
+        "distToEma104Pct": 3.24,
+        "ema52SlopePct": 0.44,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 5.643,
-        "dea": 6.466,
-        "hist": -0.823,
+        "dif": 5.206,
+        "dea": 6.195,
+        "hist": -0.99,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 714.8,
-          "ema52": 697.52,
-          "ema104": 693.71,
-          "dif": 5.911,
-          "dea": 4.816,
-          "hist": 1.095
-        },
         {
           "date": "12-08 14:30",
           "close": 716.68,
@@ -34704,52 +34695,52 @@
           "hist": -0.814
         },
         {
-          "date": "12-29 12:39",
-          "close": 727.55,
-          "ema52": 710.98,
-          "ema104": 702.93,
-          "dif": 5.643,
-          "dea": 6.466,
-          "hist": -0.823
+          "date": "12-29 13:00",
+          "close": 726.11,
+          "ema52": 710.92,
+          "ema104": 702.9,
+          "dif": 5.528,
+          "dea": 6.443,
+          "hist": -0.915
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 726.1,
+          "ema52": 711.5,
+          "ema104": 703.34,
+          "dif": 5.206,
+          "dea": 6.195,
+          "hist": -0.99
         }
       ]
     },
     {
       "symbol": "TSM",
       "isWatchlist": false,
-      "price": 344.29,
-      "changePct": -0.02,
-      "rsi14": 44.5,
+      "price": 343.23,
+      "changePct": -0.14,
+      "rsi14": 51.2,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-0.4%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "forecastSummary": "股价受压于 EMA52 (-0.67%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
         "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
-        "ema52": 345.68,
-        "ema104": 352.51,
-        "distToEma52Pct": -0.4,
-        "distToEma104Pct": -2.33,
-        "ema52SlopePct": -0.02,
+        "ema52": 345.56,
+        "ema104": 352.32,
+        "distToEma52Pct": -0.67,
+        "distToEma104Pct": -2.58,
+        "ema52SlopePct": -0.04,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
-        "rrToEma104": 1.59,
-        "dif": 0.051,
-        "dea": 0.681,
-        "hist": -0.63,
+        "rrToEma104": 1.77,
+        "dif": -0.2,
+        "dea": 0.498,
+        "hist": -0.697,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 338.61,
-          "ema52": 360.43,
-          "ema104": 374.13,
-          "dif": -6.711,
-          "dea": -3.674,
-          "hist": -3.037
-        },
         {
           "date": "12-08 14:30",
           "close": 338.66,
@@ -35273,52 +35264,52 @@
           "hist": -0.62
         },
         {
-          "date": "12-29 12:39",
-          "close": 344.29,
-          "ema52": 345.68,
-          "ema104": 352.51,
-          "dif": 0.051,
-          "dea": 0.681,
-          "hist": -0.63
+          "date": "12-29 13:00",
+          "close": 343.73,
+          "ema52": 345.65,
+          "ema104": 352.5,
+          "dif": 0.006,
+          "dea": 0.672,
+          "hist": -0.666
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 343.23,
+          "ema52": 345.56,
+          "ema104": 352.32,
+          "dif": -0.2,
+          "dea": 0.498,
+          "hist": -0.697
         }
       ]
     },
     {
       "symbol": "UBER",
       "isWatchlist": false,
-      "price": 59.44,
-      "changePct": -0.66,
-      "rsi14": 32.7,
+      "price": 59.2,
+      "changePct": -0.25,
+      "rsi14": 30.7,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-2.28%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "forecastSummary": "股价受压于 EMA52 (-2.56%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
         "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
-        "ema52": 60.82,
-        "ema104": 62.24,
-        "distToEma52Pct": -2.28,
-        "distToEma104Pct": -4.51,
-        "ema52SlopePct": -0.21,
+        "ema52": 60.76,
+        "ema104": 62.18,
+        "distToEma52Pct": -2.56,
+        "distToEma104Pct": -4.79,
+        "ema52SlopePct": -0.31,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
-        "rrToEma104": 3.15,
-        "dif": -0.016,
-        "dea": 0.187,
-        "hist": -0.204,
+        "rrToEma104": 3.35,
+        "dif": -0.122,
+        "dea": 0.124,
+        "hist": -0.246,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": false
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 62.05,
-          "ema52": 65.37,
-          "ema104": 66.49,
-          "dif": -0.879,
-          "dea": -0.59,
-          "hist": -0.289
-        },
         {
           "date": "12-08 14:30",
           "close": 62.36,
@@ -35842,52 +35833,52 @@
           "hist": -0.15
         },
         {
-          "date": "12-29 12:39",
-          "close": 59.44,
+          "date": "12-29 13:00",
+          "close": 59.35,
           "ema52": 60.82,
           "ema104": 62.24,
-          "dif": -0.016,
-          "dea": 0.187,
-          "hist": -0.204
+          "dif": -0.023,
+          "dea": 0.186,
+          "hist": -0.209
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 59.2,
+          "ema52": 60.76,
+          "ema104": 62.18,
+          "dif": -0.122,
+          "dea": 0.124,
+          "hist": -0.246
         }
       ]
     },
     {
       "symbol": "UNH",
       "isWatchlist": false,
-      "price": 353.94,
-      "changePct": -0.04,
-      "rsi14": 74.5,
+      "price": 353.82,
+      "changePct": -0.01,
+      "rsi14": 68.4,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 349.52,
-        "ema104": 354.38,
-        "distToEma52Pct": 1.26,
-        "distToEma104Pct": -0.13,
-        "ema52SlopePct": 0.29,
+        "ema52": 349.68,
+        "ema104": 354.37,
+        "distToEma52Pct": 1.18,
+        "distToEma104Pct": -0.16,
+        "ema52SlopePct": 0.27,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 2.282,
-        "dea": 1.758,
-        "hist": 0.523,
+        "dif": 2.236,
+        "dea": 1.853,
+        "hist": 0.383,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 361.24,
-          "ema52": 360.55,
-          "ema104": 368.71,
-          "dif": 1.786,
-          "dea": 2.224,
-          "hist": -0.438
-        },
         {
           "date": "12-08 14:30",
           "close": 362.57,
@@ -36411,52 +36402,52 @@
           "hist": 0.66
         },
         {
-          "date": "12-29 12:39",
-          "close": 353.94,
+          "date": "12-29 13:00",
+          "close": 353.85,
           "ema52": 349.52,
           "ema104": 354.38,
-          "dif": 2.282,
-          "dea": 1.758,
-          "hist": 0.523
+          "dif": 2.275,
+          "dea": 1.757,
+          "hist": 0.518
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 353.82,
+          "ema52": 349.68,
+          "ema104": 354.37,
+          "dif": 2.236,
+          "dea": 1.853,
+          "hist": 0.383
         }
       ]
     },
     {
       "symbol": "V",
       "isWatchlist": false,
-      "price": 446.3,
-      "changePct": -0.04,
-      "rsi14": 74.2,
+      "price": 446.05,
+      "changePct": -0.1,
+      "rsi14": 68.4,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 出现死叉，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 436.1,
-        "ema104": 430.56,
-        "distToEma52Pct": 2.34,
-        "distToEma104Pct": 3.66,
-        "ema52SlopePct": 0.52,
+        "ema52": 436.48,
+        "ema104": 430.86,
+        "distToEma52Pct": 2.19,
+        "distToEma104Pct": 3.53,
+        "ema52SlopePct": 0.49,
         "zeroAxisState": "零轴反弹位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 4.307,
-        "dea": 4.48,
-        "hist": -0.173,
+        "dif": 4.077,
+        "dea": 4.401,
+        "hist": -0.325,
         "goldenCross": false,
         "deathCross": true,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 435.97,
-          "ema52": 426.99,
-          "ema104": 420.93,
-          "dif": 2.681,
-          "dea": 2.716,
-          "hist": -0.035
-        },
         {
           "date": "12-08 14:30",
           "close": 437.28,
@@ -36980,52 +36971,52 @@
           "hist": 0.003
         },
         {
-          "date": "12-29 12:39",
-          "close": 446.3,
-          "ema52": 436.1,
+          "date": "12-29 13:00",
+          "close": 446.48,
+          "ema52": 436.11,
           "ema104": 430.56,
-          "dif": 4.307,
-          "dea": 4.48,
-          "hist": -0.173
+          "dif": 4.321,
+          "dea": 4.483,
+          "hist": -0.162
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 446.05,
+          "ema52": 436.48,
+          "ema104": 430.86,
+          "dif": 4.077,
+          "dea": 4.401,
+          "hist": -0.325
         }
       ]
     },
     {
       "symbol": "WMT",
       "isWatchlist": false,
-      "price": 124.3,
-      "changePct": 0.18,
-      "rsi14": 70.6,
+      "price": 124.28,
+      "changePct": -0.14,
+      "rsi14": 65.5,
       "macdEma52": {
         "signal": "高位回调预警",
         "bias": "Caution",
         "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
         "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
-        "ema52": 123.37,
-        "ema104": 123.85,
-        "distToEma52Pct": 0.75,
-        "distToEma104Pct": 0.37,
-        "ema52SlopePct": 0.16,
+        "ema52": 123.41,
+        "ema104": 123.86,
+        "distToEma52Pct": 0.7,
+        "distToEma104Pct": 0.34,
+        "ema52SlopePct": 0.14,
         "zeroAxisState": "零轴反抽位",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 0.631,
-        "dea": 0.586,
-        "hist": 0.045,
+        "dif": 0.617,
+        "dea": 0.594,
+        "hist": 0.023,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 125.78,
-          "ema52": 127.48,
-          "ema104": 126.07,
-          "dif": -0.668,
-          "dea": -0.693,
-          "hist": 0.024
-        },
         {
           "date": "12-08 14:30",
           "close": 126.02,
@@ -37549,621 +37540,621 @@
           "hist": 0.075
         },
         {
-          "date": "12-29 12:39",
-          "close": 124.3,
-          "ema52": 123.37,
+          "date": "12-29 13:00",
+          "close": 124.44,
+          "ema52": 123.38,
           "ema104": 123.85,
-          "dif": 0.631,
-          "dea": 0.586,
-          "hist": 0.045
+          "dif": 0.643,
+          "dea": 0.588,
+          "hist": 0.055
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 124.28,
+          "ema52": 123.41,
+          "ema104": 123.86,
+          "dif": 0.617,
+          "dea": 0.594,
+          "hist": 0.023
         }
       ]
     },
     {
       "symbol": "XAUUSD",
       "isWatchlist": false,
-      "price": 3537.62,
-      "changePct": 0.03,
-      "rsi14": 29.8,
+      "price": 3531.52,
+      "changePct": -0.06,
+      "rsi14": 28.7,
       "macdEma52": {
         "signal": "空头共振下行",
         "bias": "Bearish",
-        "forecastSummary": "股价受压于 EMA52 (-1.4%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
-        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。 ⚠️ 距 EMA104 目标位 ($3597.67) 空间仅 +1.67%，盈亏比不足 (R:R=1.13)，谨防赢小亏大！",
-        "ema52": 3587.9,
-        "ema104": 3597.67,
-        "distToEma52Pct": -1.4,
-        "distToEma104Pct": -1.67,
-        "ema52SlopePct": -0.21,
+        "forecastSummary": "股价受压于 EMA52 (-1.54%) 下方，且 MACD 死叉/绿柱发散，中期与短线趋势同步偏空。",
+        "counterWarning": "反方提示：空头排列虽弱，但若乖离率过大或遇突发利好，极易触发短线暴力轧空，不宜盲目追空。",
+        "ema52": 3586.75,
+        "ema104": 3596.85,
+        "distToEma52Pct": -1.54,
+        "distToEma104Pct": -1.82,
+        "ema52SlopePct": -0.24,
         "zeroAxisState": "零轴反抽位",
-        "divergence": "底部背离酝酿",
-        "rrToEma104": 1.13,
-        "dif": -11.526,
-        "dea": -7.401,
-        "hist": -4.125,
+        "divergence": null,
+        "rrToEma104": 1.23,
+        "dif": -12.952,
+        "dea": -7.674,
+        "hist": -5.278,
         "goldenCross": false,
-        "deathCross": true,
+        "deathCross": false,
         "aboveEma52": false
       },
       "series": [
         {
-          "date": "12-25 20:30",
-          "close": 3614.72,
-          "ema52": 3611.03,
-          "ema104": 3611.53,
-          "dif": 1.984,
-          "dea": 2.527,
-          "hist": -0.543
+          "date": "12-25 21:30",
+          "close": 3613.94,
+          "ema52": 3610.96,
+          "ema104": 3611.35,
+          "dif": 1.82,
+          "dea": 2.405,
+          "hist": -0.585
         },
         {
-          "date": "12-25 22:00",
-          "close": 3613.5,
-          "ema52": 3611.12,
-          "ema104": 3611.57,
-          "dif": 1.709,
-          "dea": 2.364,
-          "hist": -0.655
-        },
-        {
-          "date": "12-25 23:30",
-          "close": 3612.84,
-          "ema52": 3611.19,
-          "ema104": 3611.59,
-          "dif": 1.421,
-          "dea": 2.175,
-          "hist": -0.754
-        },
-        {
-          "date": "12-26 01:00",
-          "close": 3612.08,
-          "ema52": 3611.22,
-          "ema104": 3611.6,
-          "dif": 1.119,
-          "dea": 1.964,
-          "hist": -0.845
-        },
-        {
-          "date": "12-26 02:30",
+          "date": "12-25 23:00",
           "close": 3612.64,
-          "ema52": 3611.28,
-          "ema104": 3611.62,
-          "dif": 0.915,
-          "dea": 1.754,
-          "hist": -0.839
+          "ema52": 3611.02,
+          "ema104": 3611.37,
+          "dif": 1.521,
+          "dea": 2.228,
+          "hist": -0.707
         },
         {
-          "date": "12-26 04:00",
-          "close": 3614.39,
-          "ema52": 3611.39,
-          "ema104": 3611.67,
-          "dif": 0.883,
-          "dea": 1.58,
-          "hist": -0.697
+          "date": "12-26 00:30",
+          "close": 3613.05,
+          "ema52": 3611.1,
+          "ema104": 3611.4,
+          "dif": 1.302,
+          "dea": 2.043,
+          "hist": -0.741
         },
         {
-          "date": "12-26 05:30",
-          "close": 3616.39,
-          "ema52": 3611.58,
-          "ema104": 3611.76,
-          "dif": 1.008,
-          "dea": 1.466,
-          "hist": -0.457
+          "date": "12-26 02:00",
+          "close": 3612.51,
+          "ema52": 3611.15,
+          "ema104": 3611.42,
+          "dif": 1.072,
+          "dea": 1.849,
+          "hist": -0.777
         },
         {
-          "date": "12-26 07:00",
-          "close": 3614.57,
-          "ema52": 3611.69,
-          "ema104": 3611.82,
-          "dif": 0.95,
-          "dea": 1.362,
-          "hist": -0.413
+          "date": "12-26 03:30",
+          "close": 3614.2,
+          "ema52": 3611.27,
+          "ema104": 3611.48,
+          "dif": 1.015,
+          "dea": 1.682,
+          "hist": -0.667
         },
         {
-          "date": "12-26 08:30",
-          "close": 3615.2,
-          "ema52": 3611.83,
-          "ema104": 3611.88,
-          "dif": 0.943,
-          "dea": 1.279,
-          "hist": -0.336
+          "date": "12-26 05:00",
+          "close": 3616.48,
+          "ema52": 3611.46,
+          "ema104": 3611.57,
+          "dif": 1.14,
+          "dea": 1.574,
+          "hist": -0.433
         },
         {
-          "date": "12-26 10:00",
-          "close": 3616.49,
-          "ema52": 3612,
-          "ema104": 3611.97,
-          "dif": 1.03,
-          "dea": 1.229,
-          "hist": -0.199
-        },
-        {
-          "date": "12-26 11:30",
-          "close": 3616.72,
-          "ema52": 3612.18,
-          "ema104": 3612.06,
-          "dif": 1.105,
-          "dea": 1.204,
-          "hist": -0.099
-        },
-        {
-          "date": "12-26 13:00",
-          "close": 3616.23,
-          "ema52": 3612.33,
-          "ema104": 3612.14,
+          "date": "12-26 06:30",
+          "close": 3615.06,
+          "ema52": 3611.6,
+          "ema104": 3611.64,
           "dif": 1.112,
-          "dea": 1.186,
-          "hist": -0.074
+          "dea": 1.481,
+          "hist": -0.369
         },
         {
-          "date": "12-26 14:30",
-          "close": 3616.21,
-          "ema52": 3612.48,
-          "ema104": 3612.22,
-          "dif": 1.103,
-          "dea": 1.169,
-          "hist": -0.066
+          "date": "12-26 08:00",
+          "close": 3615.12,
+          "ema52": 3611.73,
+          "ema104": 3611.71,
+          "dif": 1.083,
+          "dea": 1.402,
+          "hist": -0.319
         },
         {
-          "date": "12-26 16:00",
-          "close": 3617.05,
-          "ema52": 3612.65,
-          "ema104": 3612.31,
+          "date": "12-26 09:30",
+          "close": 3616.31,
+          "ema52": 3611.91,
+          "ema104": 3611.79,
+          "dif": 1.142,
+          "dea": 1.35,
+          "hist": -0.208
+        },
+        {
+          "date": "12-26 11:00",
+          "close": 3616.25,
+          "ema52": 3612.07,
+          "ema104": 3611.88,
+          "dif": 1.17,
+          "dea": 1.314,
+          "hist": -0.143
+        },
+        {
+          "date": "12-26 12:30",
+          "close": 3616,
+          "ema52": 3612.22,
+          "ema104": 3611.96,
+          "dif": 1.159,
+          "dea": 1.283,
+          "hist": -0.123
+        },
+        {
+          "date": "12-26 14:00",
+          "close": 3616.15,
+          "ema52": 3612.37,
+          "ema104": 3612.04,
           "dif": 1.15,
-          "dea": 1.165,
-          "hist": -0.015
+          "dea": 1.256,
+          "hist": -0.107
         },
         {
-          "date": "12-26 17:30",
-          "close": 3617.22,
-          "ema52": 3612.82,
-          "ema104": 3612.4,
-          "dif": 1.188,
-          "dea": 1.17,
-          "hist": 0.018
+          "date": "12-26 15:30",
+          "close": 3616.04,
+          "ema52": 3612.5,
+          "ema104": 3612.11,
+          "dif": 1.12,
+          "dea": 1.229,
+          "hist": -0.109
         },
         {
-          "date": "12-26 19:00",
-          "close": 3616.47,
-          "ema52": 3612.96,
-          "ema104": 3612.48,
-          "dif": 1.144,
-          "dea": 1.165,
-          "hist": -0.021
+          "date": "12-26 17:00",
+          "close": 3615.79,
+          "ema52": 3612.63,
+          "ema104": 3612.18,
+          "dif": 1.064,
+          "dea": 1.196,
+          "hist": -0.132
         },
         {
-          "date": "12-26 20:30",
-          "close": 3616.47,
-          "ema52": 3613.09,
-          "ema104": 3612.56,
-          "dif": 1.097,
-          "dea": 1.151,
-          "hist": -0.054
+          "date": "12-26 18:30",
+          "close": 3616.66,
+          "ema52": 3612.78,
+          "ema104": 3612.27,
+          "dif": 1.078,
+          "dea": 1.172,
+          "hist": -0.095
         },
         {
-          "date": "12-26 22:00",
-          "close": 3615.68,
-          "ema52": 3613.19,
-          "ema104": 3612.62,
-          "dif": 0.984,
-          "dea": 1.118,
-          "hist": -0.134
-        },
-        {
-          "date": "12-26 23:30",
-          "close": 3616.47,
-          "ema52": 3613.32,
-          "ema104": 3612.69,
-          "dif": 0.948,
-          "dea": 1.084,
-          "hist": -0.136
-        },
-        {
-          "date": "12-27 01:00",
-          "close": 3616.1,
-          "ema52": 3613.42,
-          "ema104": 3612.75,
-          "dif": 0.879,
-          "dea": 1.043,
-          "hist": -0.164
-        },
-        {
-          "date": "12-27 02:30",
-          "close": 3617.4,
-          "ema52": 3613.57,
-          "ema104": 3612.84,
-          "dif": 0.919,
-          "dea": 1.018,
-          "hist": -0.099
-        },
-        {
-          "date": "12-27 04:00",
-          "close": 3616.63,
-          "ema52": 3613.69,
-          "ema104": 3612.92,
-          "dif": 0.878,
-          "dea": 0.99,
-          "hist": -0.112
-        },
-        {
-          "date": "12-27 05:30",
-          "close": 3616.57,
-          "ema52": 3613.8,
-          "ema104": 3612.98,
-          "dif": 0.831,
-          "dea": 0.958,
-          "hist": -0.127
-        },
-        {
-          "date": "12-27 07:00",
-          "close": 3616.21,
-          "ema52": 3613.89,
-          "ema104": 3613.05,
-          "dif": 0.756,
-          "dea": 0.918,
-          "hist": -0.162
-        },
-        {
-          "date": "12-27 08:30",
-          "close": 3617.24,
-          "ema52": 3614.01,
-          "ema104": 3613.13,
-          "dif": 0.771,
-          "dea": 0.888,
+          "date": "12-26 20:00",
+          "close": 3616.04,
+          "ema52": 3612.9,
+          "ema104": 3612.34,
+          "dif": 1.027,
+          "dea": 1.143,
           "hist": -0.117
         },
         {
-          "date": "12-27 10:00",
-          "close": 3618.31,
-          "ema52": 3614.18,
-          "ema104": 3613.22,
-          "dif": 0.859,
-          "dea": 0.883,
-          "hist": -0.023
+          "date": "12-26 21:30",
+          "close": 3615.67,
+          "ema52": 3613.01,
+          "ema104": 3612.4,
+          "dif": 0.945,
+          "dea": 1.104,
+          "hist": -0.158
         },
         {
-          "date": "12-27 11:30",
-          "close": 3618.81,
-          "ema52": 3614.35,
-          "ema104": 3613.33,
-          "dif": 0.959,
-          "dea": 0.898,
-          "hist": 0.061
+          "date": "12-26 23:00",
+          "close": 3616.4,
+          "ema52": 3613.14,
+          "ema104": 3612.48,
+          "dif": 0.929,
+          "dea": 1.069,
+          "hist": -0.14
         },
         {
-          "date": "12-27 13:00",
-          "close": 3620.27,
-          "ema52": 3614.57,
-          "ema104": 3613.46,
-          "dif": 1.142,
-          "dea": 0.947,
-          "hist": 0.195
+          "date": "12-27 00:30",
+          "close": 3616.01,
+          "ema52": 3613.24,
+          "ema104": 3612.55,
+          "dif": 0.875,
+          "dea": 1.03,
+          "hist": -0.155
         },
         {
-          "date": "12-27 14:30",
-          "close": 3629.36,
-          "ema52": 3615.13,
-          "ema104": 3613.77,
-          "dif": 1.998,
-          "dea": 1.157,
-          "hist": 0.841
+          "date": "12-27 02:00",
+          "close": 3617.6,
+          "ema52": 3613.41,
+          "ema104": 3612.64,
+          "dif": 0.949,
+          "dea": 1.014,
+          "hist": -0.065
         },
         {
-          "date": "12-27 16:00",
-          "close": 3618.81,
-          "ema52": 3615.27,
-          "ema104": 3613.86,
-          "dif": 1.804,
-          "dea": 1.286,
-          "hist": 0.518
+          "date": "12-27 03:30",
+          "close": 3616.86,
+          "ema52": 3613.54,
+          "ema104": 3612.72,
+          "dif": 0.937,
+          "dea": 0.999,
+          "hist": -0.061
         },
         {
-          "date": "12-27 17:30",
-          "close": 3621.15,
-          "ema52": 3615.49,
-          "ema104": 3614,
-          "dif": 1.818,
-          "dea": 1.393,
-          "hist": 0.425
+          "date": "12-27 05:00",
+          "close": 3616.52,
+          "ema52": 3613.65,
+          "ema104": 3612.8,
+          "dif": 0.89,
+          "dea": 0.977,
+          "hist": -0.087
         },
         {
-          "date": "12-27 19:00",
-          "close": 3597.34,
-          "ema52": 3614.81,
-          "ema104": 3613.68,
-          "dif": -0.091,
-          "dea": 1.096,
-          "hist": -1.187
+          "date": "12-27 06:30",
+          "close": 3616,
+          "ema52": 3613.74,
+          "ema104": 3612.86,
+          "dif": 0.802,
+          "dea": 0.942,
+          "hist": -0.14
         },
         {
-          "date": "12-27 20:30",
-          "close": 3595.49,
-          "ema52": 3614.08,
-          "ema104": 3613.34,
-          "dif": -1.733,
-          "dea": 0.53,
-          "hist": -2.263
+          "date": "12-27 08:00",
+          "close": 3617.44,
+          "ema52": 3613.88,
+          "ema104": 3612.94,
+          "dif": 0.838,
+          "dea": 0.921,
+          "hist": -0.083
         },
         {
-          "date": "12-27 22:00",
-          "close": 3573.73,
-          "ema52": 3612.56,
-          "ema104": 3612.58,
-          "dif": -4.736,
-          "dea": -0.523,
-          "hist": -4.213
+          "date": "12-27 09:30",
+          "close": 3617.13,
+          "ema52": 3614,
+          "ema104": 3613.02,
+          "dif": 0.833,
+          "dea": 0.903,
+          "hist": -0.071
         },
         {
-          "date": "12-27 23:30",
-          "close": 3593.92,
-          "ema52": 3611.85,
-          "ema104": 3612.23,
-          "dif": -5.424,
-          "dea": -1.503,
-          "hist": -3.921
+          "date": "12-27 11:00",
+          "close": 3619.35,
+          "ema52": 3614.2,
+          "ema104": 3613.14,
+          "dif": 0.996,
+          "dea": 0.922,
+          "hist": 0.074
         },
         {
-          "date": "12-28 01:00",
-          "close": 3585.12,
-          "ema52": 3610.84,
-          "ema104": 3611.71,
-          "dif": -6.603,
-          "dea": -2.523,
-          "hist": -4.08
+          "date": "12-27 12:30",
+          "close": 3619.98,
+          "ema52": 3614.42,
+          "ema104": 3613.27,
+          "dif": 1.163,
+          "dea": 0.97,
+          "hist": 0.192
         },
         {
-          "date": "12-28 02:30",
-          "close": 3574.81,
-          "ema52": 3609.48,
-          "ema104": 3611.01,
-          "dif": -8.274,
-          "dea": -3.673,
-          "hist": -4.601
+          "date": "12-27 14:00",
+          "close": 3629.73,
+          "ema52": 3615,
+          "ema104": 3613.59,
+          "dif": 2.058,
+          "dea": 1.188,
+          "hist": 0.87
         },
         {
-          "date": "12-28 04:00",
-          "close": 3584.07,
-          "ema52": 3608.52,
-          "ema104": 3610.49,
-          "dif": -8.75,
-          "dea": -4.689,
-          "hist": -4.062
+          "date": "12-27 15:30",
+          "close": 3622.53,
+          "ema52": 3615.28,
+          "ema104": 3613.76,
+          "dif": 2.161,
+          "dea": 1.382,
+          "hist": 0.779
         },
         {
-          "date": "12-28 05:30",
-          "close": 3581.62,
-          "ema52": 3607.51,
-          "ema104": 3609.94,
-          "dif": -9.219,
-          "dea": -5.595,
-          "hist": -3.624
+          "date": "12-27 17:00",
+          "close": 3620.24,
+          "ema52": 3615.47,
+          "ema104": 3613.88,
+          "dif": 2.035,
+          "dea": 1.513,
+          "hist": 0.522
         },
         {
-          "date": "12-28 07:00",
-          "close": 3575.23,
-          "ema52": 3606.29,
-          "ema104": 3609.28,
-          "dif": -9.991,
-          "dea": -6.474,
-          "hist": -3.517
+          "date": "12-27 18:30",
+          "close": 3598.69,
+          "ema52": 3614.84,
+          "ema104": 3613.59,
+          "dif": 0.194,
+          "dea": 1.249,
+          "hist": -1.055
         },
         {
-          "date": "12-28 08:30",
-          "close": 3574.93,
-          "ema52": 3605.11,
-          "ema104": 3608.63,
-          "dif": -10.506,
-          "dea": -7.281,
-          "hist": -3.226
+          "date": "12-27 20:00",
+          "close": 3602.86,
+          "ema52": 3614.39,
+          "ema104": 3613.39,
+          "dif": -0.918,
+          "dea": 0.816,
+          "hist": -1.734
         },
         {
-          "date": "12-28 10:00",
-          "close": 3571,
-          "ema52": 3603.82,
-          "ema104": 3607.91,
-          "dif": -11.103,
-          "dea": -8.045,
-          "hist": -3.058
+          "date": "12-27 21:30",
+          "close": 3573.99,
+          "ema52": 3612.86,
+          "ema104": 3612.64,
+          "dif": -4.082,
+          "dea": -0.164,
+          "hist": -3.918
         },
         {
-          "date": "12-28 11:30",
-          "close": 3570.06,
-          "ema52": 3602.55,
-          "ema104": 3607.19,
-          "dif": -11.52,
-          "dea": -8.74,
-          "hist": -2.78
+          "date": "12-27 23:00",
+          "close": 3575.26,
+          "ema52": 3611.44,
+          "ema104": 3611.93,
+          "dif": -6.413,
+          "dea": -1.414,
+          "hist": -4.999
         },
         {
-          "date": "12-28 13:00",
-          "close": 3572.27,
-          "ema52": 3601.4,
-          "ema104": 3606.53,
-          "dif": -11.538,
-          "dea": -9.3,
-          "hist": -2.239
+          "date": "12-28 00:30",
+          "close": 3584.49,
+          "ema52": 3610.43,
+          "ema104": 3611.4,
+          "dif": -7.43,
+          "dea": -2.617,
+          "hist": -4.813
         },
         {
-          "date": "12-28 14:30",
-          "close": 3571.54,
-          "ema52": 3600.28,
-          "ema104": 3605.86,
-          "dif": -11.48,
-          "dea": -9.736,
-          "hist": -1.744
+          "date": "12-28 02:00",
+          "close": 3578.87,
+          "ema52": 3609.23,
+          "ema104": 3610.78,
+          "dif": -8.59,
+          "dea": -3.812,
+          "hist": -4.779
         },
         {
-          "date": "12-28 16:00",
-          "close": 3574.58,
-          "ema52": 3599.31,
-          "ema104": 3605.26,
-          "dif": -11.06,
-          "dea": -10.001,
-          "hist": -1.06
+          "date": "12-28 03:30",
+          "close": 3580.32,
+          "ema52": 3608.14,
+          "ema104": 3610.2,
+          "dif": -9.286,
+          "dea": -4.906,
+          "hist": -4.379
         },
         {
-          "date": "12-28 17:30",
-          "close": 3576.18,
-          "ema52": 3598.44,
-          "ema104": 3604.71,
-          "dif": -10.478,
-          "dea": -10.096,
-          "hist": -0.382
+          "date": "12-28 05:00",
+          "close": 3580.59,
+          "ema52": 3607.1,
+          "ema104": 3609.64,
+          "dif": -9.703,
+          "dea": -5.866,
+          "hist": -3.837
         },
         {
-          "date": "12-28 19:00",
-          "close": 3579.13,
-          "ema52": 3597.71,
-          "ema104": 3604.22,
-          "dif": -9.667,
-          "dea": -10.01,
-          "hist": 0.343
+          "date": "12-28 06:30",
+          "close": 3577.71,
+          "ema52": 3605.99,
+          "ema104": 3609.03,
+          "dif": -10.15,
+          "dea": -6.723,
+          "hist": -3.427
         },
         {
-          "date": "12-28 20:30",
-          "close": 3586.43,
-          "ema52": 3597.28,
-          "ema104": 3603.88,
-          "dif": -8.34,
-          "dea": -9.676,
-          "hist": 1.337
+          "date": "12-28 08:00",
+          "close": 3567.05,
+          "ema52": 3604.52,
+          "ema104": 3608.23,
+          "dif": -11.234,
+          "dea": -7.625,
+          "hist": -3.609
         },
         {
-          "date": "12-28 22:00",
-          "close": 3589.03,
-          "ema52": 3596.97,
-          "ema104": 3603.6,
-          "dif": -6.997,
-          "dea": -9.14,
-          "hist": 2.144
+          "date": "12-28 09:30",
+          "close": 3570.31,
+          "ema52": 3603.23,
+          "ema104": 3607.51,
+          "dif": -11.696,
+          "dea": -8.439,
+          "hist": -3.257
         },
         {
-          "date": "12-28 23:30",
-          "close": 3585.07,
-          "ema52": 3596.52,
-          "ema104": 3603.25,
-          "dif": -6.181,
-          "dea": -8.549,
-          "hist": 2.368
+          "date": "12-28 11:00",
+          "close": 3570.33,
+          "ema52": 3601.99,
+          "ema104": 3606.8,
+          "dif": -11.922,
+          "dea": -9.136,
+          "hist": -2.787
         },
         {
-          "date": "12-29 01:00",
-          "close": 3594.9,
-          "ema52": 3596.46,
-          "ema104": 3603.09,
-          "dif": -4.687,
-          "dea": -7.776,
-          "hist": 3.089
+          "date": "12-28 12:30",
+          "close": 3569.97,
+          "ema52": 3600.78,
+          "ema104": 3606.1,
+          "dif": -11.993,
+          "dea": -9.707,
+          "hist": -2.286
         },
         {
-          "date": "12-29 02:30",
-          "close": 3592.43,
-          "ema52": 3596.31,
-          "ema104": 3602.89,
-          "dif": -3.66,
-          "dea": -6.953,
-          "hist": 3.293
+          "date": "12-28 14:00",
+          "close": 3569.73,
+          "ema52": 3599.61,
+          "ema104": 3605.41,
+          "dif": -11.93,
+          "dea": -10.152,
+          "hist": -1.779
         },
         {
-          "date": "12-29 04:00",
-          "close": 3594.19,
-          "ema52": 3596.23,
-          "ema104": 3602.72,
-          "dif": -2.674,
-          "dea": -6.097,
-          "hist": 3.423
+          "date": "12-28 15:30",
+          "close": 3573.68,
+          "ema52": 3598.63,
+          "ema104": 3604.8,
+          "dif": -11.431,
+          "dea": -10.408,
+          "hist": -1.023
         },
         {
-          "date": "12-29 05:30",
-          "close": 3575.72,
-          "ema52": 3595.45,
-          "ema104": 3602.21,
-          "dif": -3.344,
-          "dea": -5.547,
-          "hist": 2.203
+          "date": "12-28 17:00",
+          "close": 3574.86,
+          "ema52": 3597.74,
+          "ema104": 3604.23,
+          "dif": -10.815,
+          "dea": -10.489,
+          "hist": -0.326
         },
         {
-          "date": "12-29 07:00",
-          "close": 3572.55,
-          "ema52": 3594.59,
-          "ema104": 3601.64,
-          "dif": -4.084,
-          "dea": -5.254,
-          "hist": 1.17
+          "date": "12-28 18:30",
+          "close": 3584.09,
+          "ema52": 3597.22,
+          "ema104": 3603.85,
+          "dif": -9.472,
+          "dea": -10.286,
+          "hist": 0.813
         },
         {
-          "date": "12-29 08:30",
-          "close": 3569.33,
-          "ema52": 3593.64,
-          "ema104": 3601.03,
-          "dif": -4.873,
-          "dea": -5.178,
-          "hist": 0.304
+          "date": "12-28 20:00",
+          "close": 3592.29,
+          "ema52": 3597.04,
+          "ema104": 3603.63,
+          "dif": -7.659,
+          "dea": -9.76,
+          "hist": 2.102
         },
         {
-          "date": "12-29 10:00",
-          "close": 3549.43,
-          "ema52": 3591.97,
-          "ema104": 3600.04,
-          "dif": -7.024,
-          "dea": -5.547,
-          "hist": -1.477
+          "date": "12-28 21:30",
+          "close": 3594.73,
+          "ema52": 3596.95,
+          "ema104": 3603.46,
+          "dif": -5.956,
+          "dea": -8.999,
+          "hist": 3.044
         },
         {
-          "date": "12-29 11:30",
-          "close": 3536.51,
-          "ema52": 3589.88,
-          "ema104": 3598.83,
-          "dif": -9.66,
-          "dea": -6.37,
-          "hist": -3.29
+          "date": "12-28 23:00",
+          "close": 3591.19,
+          "ema52": 3596.73,
+          "ema104": 3603.22,
+          "dif": -4.836,
+          "dea": -8.167,
+          "hist": 3.331
+        },
+        {
+          "date": "12-29 00:30",
+          "close": 3596.59,
+          "ema52": 3596.73,
+          "ema104": 3603.1,
+          "dif": -3.473,
+          "dea": -7.228,
+          "hist": 3.755
+        },
+        {
+          "date": "12-29 02:00",
+          "close": 3599.66,
+          "ema52": 3596.84,
+          "ema104": 3603.03,
+          "dif": -2.121,
+          "dea": -6.207,
+          "hist": 4.086
+        },
+        {
+          "date": "12-29 03:30",
+          "close": 3596.89,
+          "ema52": 3596.84,
+          "ema104": 3602.92,
+          "dif": -1.258,
+          "dea": -5.217,
+          "hist": 3.959
+        },
+        {
+          "date": "12-29 05:00",
+          "close": 3581.32,
+          "ema52": 3596.25,
+          "ema104": 3602.5,
+          "dif": -1.81,
+          "dea": -4.535,
+          "hist": 2.726
+        },
+        {
+          "date": "12-29 06:30",
+          "close": 3571.65,
+          "ema52": 3595.32,
+          "ema104": 3601.92,
+          "dif": -2.993,
+          "dea": -4.227,
+          "hist": 1.234
+        },
+        {
+          "date": "12-29 08:00",
+          "close": 3572.43,
+          "ema52": 3594.46,
+          "ema104": 3601.36,
+          "dif": -3.823,
+          "dea": -4.146,
+          "hist": 0.323
+        },
+        {
+          "date": "12-29 09:30",
+          "close": 3557.53,
+          "ema52": 3593.07,
+          "ema104": 3600.52,
+          "dif": -5.619,
+          "dea": -4.441,
+          "hist": -1.178
+        },
+        {
+          "date": "12-29 11:00",
+          "close": 3540.33,
+          "ema52": 3591.08,
+          "ema104": 3599.37,
+          "dif": -8.334,
+          "dea": -5.219,
+          "hist": -3.115
         },
         {
           "date": "12-29 12:30",
-          "close": 3537.62,
-          "ema52": 3587.9,
-          "ema104": 3597.67,
-          "dif": -11.526,
-          "dea": -7.401,
-          "hist": -4.125
+          "close": 3533.68,
+          "ema52": 3588.91,
+          "ema104": 3598.12,
+          "dif": -10.897,
+          "dea": -6.355,
+          "hist": -4.542
+        },
+        {
+          "date": "12-29 13:30",
+          "close": 3531.52,
+          "ema52": 3586.75,
+          "ema104": 3596.85,
+          "dif": -12.952,
+          "dea": -7.674,
+          "hist": -5.278
         }
       ]
     },
     {
       "symbol": "XOM",
       "isWatchlist": false,
-      "price": 163.13,
-      "changePct": 0.17,
-      "rsi14": 80.9,
+      "price": 162.98,
+      "changePct": -0.06,
+      "rsi14": 78.7,
       "macdEma52": {
-        "signal": "多头共振上行",
-        "bias": "Bullish",
-        "forecastSummary": "股价稳居 EMA52 (+3.35%) 上方且 MACD 处于零上/多头区间，趋势与动量形成正向共振。",
-        "counterWarning": "反方提示：多头趋势中需防 MACD 红柱后续缩量背离，若收盘跌破 EMA52 则共振破坏。",
-        "ema52": 157.85,
-        "ema104": 159.16,
-        "distToEma52Pct": 3.35,
-        "distToEma104Pct": 2.5,
-        "ema52SlopePct": 0.6,
+        "signal": "高位回调预警",
+        "bias": "Caution",
+        "forecastSummary": "股价虽仍在 EMA52 上方，但 MACD 动能柱连续收缩/走弱，短线有高位回踩确认支撑需求。",
+        "counterWarning": "反方提示：在 EMA52 生命线未被跌破前，高位死叉有时只是强势横盘洗盘，若放量反包红柱则看空预警解除。",
+        "ema52": 158.04,
+        "ema104": 159.23,
+        "distToEma52Pct": 3.12,
+        "distToEma104Pct": 2.36,
+        "ema52SlopePct": 0.62,
         "zeroAxisState": "远离零轴",
         "divergence": null,
         "rrToEma104": null,
-        "dif": 2.067,
-        "dea": 1.868,
-        "hist": 0.2,
+        "dif": 2.064,
+        "dea": 1.906,
+        "hist": 0.158,
         "goldenCross": false,
         "deathCross": false,
         "aboveEma52": true
       },
       "series": [
-        {
-          "date": "12-08 13:00",
-          "close": 162.77,
-          "ema52": 162.69,
-          "ema104": 164.78,
-          "dif": 0.231,
-          "dea": 0.25,
-          "hist": -0.019
-        },
         {
           "date": "12-08 14:30",
           "close": 162.95,
@@ -38687,13 +38678,22 @@
           "hist": 0.204
         },
         {
-          "date": "12-29 12:39",
-          "close": 163.13,
+          "date": "12-29 13:00",
+          "close": 163.08,
           "ema52": 157.85,
           "ema104": 159.16,
-          "dif": 2.067,
-          "dea": 1.868,
-          "hist": 0.2
+          "dif": 2.063,
+          "dea": 1.867,
+          "hist": 0.196
+        },
+        {
+          "date": "12-29 13:43",
+          "close": 162.98,
+          "ema52": 158.04,
+          "ema104": 159.23,
+          "dif": 2.064,
+          "dea": 1.906,
+          "hist": 0.158
         }
       ]
     }
